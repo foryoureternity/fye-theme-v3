@@ -1,4 +1,8 @@
 {%- comment -%}
+This file has been modified by the Yoast SEO for Shopify app.
+You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
+{%- comment -%}
   schema-article, Article structured data for one blog post.
 
   Added 03/09/2026 (audit 02/09/2026, D4). Every post is by Edward Marno in
@@ -37,6 +41,9 @@
     assign author_name = a.author | default: shop.name
     assign words = a.content | strip_html | split: ' ' | size
   -%}
+{%- comment -%}Yoast SEO schema control block: start.{%- endcomment -%}
+{%- assign yoast_seo_settings = shop.metafields.yoast_seo.settings.value | default: shop.metafields.yoast_seo.settings -%}
+{%- if disabled_by_yoast_seo or yoast_seo_settings.schema.useTheme.schema or yoast_seo_settings.schema.useTheme.article -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -60,7 +67,9 @@
   "inLanguage": {{ request.locale.iso_code | default: 'en' | json }},
   "isAccessibleForFree": true
 }
+{%- comment -%}Yoast SEO schema control block: end.{%- endcomment -%}
 </script>
+{%- endif -%}
 {%- liquid
   assign faq = a.metafields.fye.faq.value | default: a.metafields.fye.faq
   assign faq_ok = false
@@ -69,6 +78,9 @@
   endif
 -%}
 {%- if faq_ok -%}
+{%- comment -%}Yoast SEO schema control block: start.{%- endcomment -%}
+{%- assign yoast_seo_settings = shop.metafields.yoast_seo.settings.value | default: shop.metafields.yoast_seo.settings -%}
+{%- if disabled_by_yoast_seo or yoast_seo_settings.schema.useTheme.schema or yoast_seo_settings.schema.useTheme.webpage -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -98,6 +110,8 @@
     {%- endfor -%}
   ]
 }
+{%- comment -%}Yoast SEO schema control block: end.{%- endcomment -%}
 </script>
+{%- endif -%}
 {%- endif -%}
 {%- endif -%}

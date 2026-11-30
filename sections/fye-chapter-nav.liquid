@@ -1,4 +1,8 @@
 {%- comment -%}
+This file has been modified by the Yoast SEO for Shopify app.
+You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
+{%- comment -%}
   fye-chapter-nav — breadcrumb, chapter number and previous/next. 102 uses,
   the second most-used section in the theme.
 
@@ -219,14 +223,19 @@
   </div>
 
   {%- if s.emit_breadcrumbs -%}
-    <script type="application/ld+json">
+    {%- comment -%}Yoast SEO schema control block: start.{%- endcomment -%}
+{%- assign yoast_seo_settings = shop.metafields.yoast_seo.settings.value | default: shop.metafields.yoast_seo.settings -%}
+{%- if disabled_by_yoast_seo or yoast_seo_settings.schema.useTheme.schema or yoast_seo_settings.schema.useTheme.breadcrumb -%}
+<script type="application/ld+json">
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"Home","item":{{ shop.url | json }}},
         {"@type":"ListItem","position":2,"name":"Guides & Advice","item":{{ shop.url | append: '/pages/jewellery-guides' | json }}},
         {"@type":"ListItem","position":3,"name":{{ d_name | json }},"item":{{ shop.url | append: d_url | json }}},
         {"@type":"ListItem","position":4,"name":{{ page.title | json }},"item":{{ shop.url | append: '/pages/' | append: page.handle | json }}}
       ]}
-    </script>
+    {%- comment -%}Yoast SEO schema control block: end.{%- endcomment -%}
+</script>
+{%- endif -%}
   {%- endif -%}
 {%- endif -%}
 

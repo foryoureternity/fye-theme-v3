@@ -1,4 +1,8 @@
 {%- comment -%}
+This file has been modified by the Yoast SEO for Shopify app.
+You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
+{%- comment -%}
   schema-page-article — Article structured data for a guide or education page.
 
   Added 23/09/2026 (W333). The Searchable AI-visibility audit rated the
@@ -21,6 +25,9 @@
     assign updated = page.metafields.fye.updated_on.value | default: page.metafields.fye.updated_on
     assign published = page.published_at | default: updated
   -%}
+{%- comment -%}Yoast SEO schema control block: start.{%- endcomment -%}
+{%- assign yoast_seo_settings = shop.metafields.yoast_seo.settings.value | default: shop.metafields.yoast_seo.settings -%}
+{%- if disabled_by_yoast_seo or yoast_seo_settings.schema.useTheme.schema or yoast_seo_settings.schema.useTheme.article -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,5 +45,7 @@
   "inLanguage": "en-GB",
   "isAccessibleForFree": true
 }
+{%- comment -%}Yoast SEO schema control block: end.{%- endcomment -%}
 </script>
+{%- endif -%}
 {%- endif -%}

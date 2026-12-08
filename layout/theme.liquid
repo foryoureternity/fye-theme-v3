@@ -17,7 +17,7 @@
   Resolve the page type ONCE, before anything is emitted. Every consumer uses
   this variable, never request.page_type directly, which is blank on
   /a/search proxy pages. It used to be captured after </head>; it moved up on
-  03/09/2026 because the robots block in <head>{% render 'yoast-seo' %} needs it.
+  03/09/2026 because the robots block in <head> needs it.
 {%- endcomment -%}
 {%- capture fye_page_type -%}{%- render 'fye-page-type' -%}{%- endcapture -%}
 {%- assign fye_page_type = fye_page_type | strip -%}

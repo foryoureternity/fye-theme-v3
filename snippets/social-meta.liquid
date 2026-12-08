@@ -1,8 +1,4 @@
 {%- comment -%}
-This file has been modified by the Yoast SEO for Shopify app.
-You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
-{%- endcomment -%}
-{%- comment -%}
   social-meta, Open Graph and Twitter card tags for every page.
 
   Added 03/09/2026 (audit 02/09/2026, D2). The layout emitted no og: or
@@ -41,62 +37,22 @@ You can learn more about this (and learn how to cleanly revert these changes) at
     assign og_type = 'article'
   endif
 -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:site_name" content="{{ shop.name | escape }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:url" content="{{ canonical_url }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:title" content="{{ og_title | escape }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:type" content="{{ og_type }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:description" content="{{ og_description | escape }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
 {%- if page_image -%}
   {%- assign og_img = page_image | image_url: width: 1200 -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:image" content="https:{{ og_img }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:image:secure_url" content="https:{{ og_img }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
   {%- if page_image.width -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:image:width" content="{{ page_image.width | at_most: 1200 }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
     {%- if page_image.width > 1200 -%}
       {%- assign og_h = page_image.height | times: 1200 | divided_by: page_image.width -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:image:height" content="{{ og_h }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
     {%- else -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="og:image:height" content="{{ page_image.height }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
     {%- endif -%}
   {%- endif -%}
   {%- if page_image.alt != blank -%}
@@ -104,57 +60,25 @@ You can learn more about this (and learn how to cleanly revert these changes) at
   {%- endif -%}
 {%- endif -%}
 {%- if request.page_type == 'product' and product != blank -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="product:price:amount" content="{{ product.price_min | divided_by: 100.0 }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="product:price:currency" content="{{ shop.currency }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
 {%- endif -%}
 {%- if request.page_type == 'article' and article != blank -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="article:published_time" content="{{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%z' }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
   {%- if article.author != blank -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta property="article:author" content="{{ article.author | escape }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
   {%- endif -%}
 {%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta name="twitter:card" content="summary_large_image">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta name="twitter:title" content="{{ og_title | escape }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta name="twitter:description" content="{{ og_description | escape }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
 {%- comment -%}
   22/09/2026 (W388): twitter:image added. X falls back to og:image, but other
   card readers (and SEO/AEO audit tools) look for the explicit tag. Same
   1200px image as og:image, so the two can never disagree.
 {%- endcomment -%}
 {%- if og_img -%}
-{%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
 <meta name="twitter:image" content="https:{{ og_img }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
   {%- if page_image.alt != blank -%}
 <meta name="twitter:image:alt" content="{{ page_image.alt | escape }}">
   {%- endif -%}

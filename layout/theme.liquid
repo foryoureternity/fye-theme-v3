@@ -1,8 +1,4 @@
 {%- comment -%}
-This file has been modified by the Yoast SEO for Shopify app.
-You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
-{%- endcomment -%}
-{%- comment -%}
   FYE v3 — layout/theme.liquid
   Rebuilt from scratch August 2026. No T4S inheritance.
 
@@ -76,17 +72,9 @@ You can learn more about this (and learn how to cleanly revert these changes) at
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#233D47">
-  {%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
-<link rel="canonical" href="{{ canonical_url }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
+  <link rel="canonical" href="{{ canonical_url }}">
   {%- if fye_noindex -%}
-    {%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
-<meta name="robots" content="noindex, follow">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
+    <meta name="robots" content="noindex, follow">
   {%- endif -%}
   {%- if settings.favicon != blank -%}
     <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
@@ -138,11 +126,7 @@ You can learn more about this (and learn how to cleanly revert these changes) at
       endif
     endunless
   -%}
-  {%- comment -%}Auto-disabled. Yoast plugin is taking care of SEO output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
-<title>{{ fye_doc_title }}</title>
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
+  <title>{{ fye_doc_title }}</title>
   {%- comment -%}
     W335, 10/09/2026 — the description is COMPUTED, not printed straight from
     the metafield.
@@ -244,11 +228,7 @@ You can learn more about this (and learn how to cleanly revert these changes) at
     assign fye_description = fye_description | replace: ' — ', ', ' | replace: '—', ', '
   -%}
   {%- if fye_description != blank -%}
-    {%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
-{%- if disabled_by_yoast_seo -%}
-<meta name="description" content="{{ fye_description | escape }}">
-{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
-{%- endif -%}
+    <meta name="description" content="{{ fye_description | escape }}">
   {%- endif -%}
   {% render 'social-meta', description: fye_description, title: fye_title %}
 

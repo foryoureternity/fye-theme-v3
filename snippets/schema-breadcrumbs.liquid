@@ -1,8 +1,4 @@
 {%- comment -%}
-This file has been modified by the Yoast SEO for Shopify app.
-You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
-{%- endcomment -%}
-{%- comment -%}
   schema-breadcrumbs, BreadcrumbList structured data for one visible trail.
 
   Added 03/09/2026 (audit 02/09/2026, D3). The product page, the collection
@@ -49,9 +45,6 @@ You can learn more about this (and learn how to cleanly revert these changes) at
   endif
 -%}
 {%- if last_name != blank -%}
-{%- comment -%}Yoast SEO schema control block: start.{%- endcomment -%}
-{%- assign yoast_seo_settings = shop.metafields.yoast_seo.settings.value | default: shop.metafields.yoast_seo.settings -%}
-{%- if disabled_by_yoast_seo or yoast_seo_settings.schema.useTheme.schema or yoast_seo_settings.schema.useTheme.breadcrumb -%}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
   {"@type":"ListItem","position":{{ pos }},"name":"Home","item":{{ root | json }}}
@@ -66,7 +59,5 @@ You can learn more about this (and learn how to cleanly revert these changes) at
   {%- assign pos = pos | plus: 1 -%}
   ,{"@type":"ListItem","position":{{ pos }},"name":{{ last_name | strip_html | json }},"item":{{ u_last | json }}}
 ]}
-{%- comment -%}Yoast SEO schema control block: end.{%- endcomment -%}
 </script>
-{%- endif -%}
 {%- endif -%}

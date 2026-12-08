@@ -1,8 +1,4 @@
 {%- comment -%}
-This file has been modified by the Yoast SEO for Shopify app.
-You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
-{%- endcomment -%}
-{%- comment -%}
   accordion — a two-column FAQ: a short pitch on the left, the questions on the
   right. 6 uses: page.engagement-rings, page.eternity-rings,
   page.wedding-rings, page.faq-2, collection.engagment, collection.wedding.
@@ -109,14 +105,9 @@ You can learn more about this (and learn how to cleanly revert these changes) at
   {%- endcapture -%}
   {%- assign faq_json = faq_json | strip -%}
   {%- if faq_json != blank -%}
-    {%- comment -%}Yoast SEO schema control block: start.{%- endcomment -%}
-{%- assign yoast_seo_settings = shop.metafields.yoast_seo.settings.value | default: shop.metafields.yoast_seo.settings -%}
-{%- if disabled_by_yoast_seo or yoast_seo_settings.schema.useTheme.schema or yoast_seo_settings.schema.useTheme.webpage -%}
-<script type="application/ld+json">
+    <script type="application/ld+json">
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{{ faq_json }}]}
-    {%- comment -%}Yoast SEO schema control block: end.{%- endcomment -%}
-</script>
-{%- endif -%}
+    </script>
   {%- endif -%}
 {%- endif -%}
 

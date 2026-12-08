@@ -38,6 +38,11 @@
   endif
 -%}
 <meta property="og:site_name" content="{{ shop.name | escape }}">
+{%- comment -%}
+  08/12/2026: og:locale added. UK store, GBP only, British English copy, so
+  en_GB is fixed rather than derived (request.locale gives only "en").
+{%- endcomment -%}
+<meta property="og:locale" content="en_GB">
 <meta property="og:url" content="{{ canonical_url }}">
 <meta property="og:title" content="{{ og_title | escape }}">
 <meta property="og:type" content="{{ og_type }}">

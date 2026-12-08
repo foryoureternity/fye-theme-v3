@@ -73,8 +73,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#233D47">
   <link rel="canonical" href="{{ canonical_url }}">
+  {%- comment -%}
+    08/12/2026: indexable pages say max-image-preview:large, so Google may
+    show full-width product photography in Images and Discover rather than a
+    thumbnail. Without it the default is "standard". Taken from the Yoast
+    trial (30/11 to 08/12/2026); the rest of Yoast's output was reverted.
+  {%- endcomment -%}
   {%- if fye_noindex -%}
     <meta name="robots" content="noindex, follow">
+  {%- else -%}
+    <meta name="robots" content="max-image-preview:large">
   {%- endif -%}
   {%- if settings.favicon != blank -%}
     <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">

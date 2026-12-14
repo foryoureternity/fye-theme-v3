@@ -370,7 +370,7 @@
             {%- render 'fye-wishlist-button', product: p, context: 'form', size: 'lg' -%}
           </div>
           {%- if p.media.size > 0 -%}
-            {%- for media in p.media limit: 8 -%}
+            {%- for media in p.media limit: 12 -%}
               {%- comment -%}
                 Loading and alt are computed HERE, not chained inside the
                 image_tag arguments. A filter after a named argument applies to
@@ -395,6 +395,28 @@
                 endif
                 assign img_alt = media.alt | default: p.title
               -%}
+              {%- comment -%}
+                Video media (Gemex engagement designs, 14/12/2026). Muted,
+                looping and inline, with NO autoplay attribute: a hidden panel
+                is display:none, which does not stop an autoplaying video from
+                downloading and running. preload="none" keeps it off the
+                network until shown; showPanel() in fye-ui.js plays the video
+                in the panel it opens and pauses every other. The poster is
+                Shopify's preview frame. External (YouTube/Vimeo) and 3D media
+                are not used on this store and fall through to the image path.
+              {%- endcomment -%}
+              {%- if media.media_type == 'video' -%}
+                <div class="pdp__panel{% if forloop.first %} is-on{% endif %}" data-fye-panel="{{ forloop.index0 }}">
+                  {{ media | video_tag:
+                     image_size: '1400x',
+                     muted: true,
+                     loop: true,
+                     playsinline: true,
+                     preload: 'none',
+                     class: 'pdp__img pdp__video' }}
+                </div>
+                {%- continue -%}
+              {%- endif -%}
               <div class="pdp__panel{% if forloop.first %} is-on{% endif %}" data-fye-panel="{{ forloop.index0 }}">
                 {{ media | image_url: width: 1400 | image_tag:
                    loading: img_loading,
@@ -426,17 +448,20 @@
 
         {%- if p.media.size > 1 or cf.spin_360 != blank -%}
           <ul class="pdp__thumbs">
-            {%- for media in p.media limit: 8 -%}
+            {%- for media in p.media limit: 12 -%}
               <li>
                 <button class="pdp__thumb{% if forloop.first %} is-on{% endif %}"
                         type="button"
                         data-fye-thumb="{{ forloop.index0 }}"
-                        aria-label="View image {{ forloop.index }}">
+                        aria-label="{% if media.media_type == 'video' %}Play video{% else %}View image {{ forloop.index }}{% endif %}">
                   {{ media | image_url: width: 220 | image_tag:
                      loading: 'lazy',
                      widths: '110,220',
                      sizes: '96px',
                      alt: '' }}
+                  {%- if media.media_type == 'video' -%}
+                    <span class="pdp__spinbadge" aria-hidden="true">Video</span>
+                  {%- endif -%}
                 </button>
               </li>
             {%- endfor -%}
@@ -806,6 +831,13 @@
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
+}
+
+/* <video> is inline by default; block removes the baseline gap under it. */
+.fye .pdp__video {
+  display: block;
+  height: auto;
+  background: var(--white);
 }
 
 .fye .pdp__panel--empty {

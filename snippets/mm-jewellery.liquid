@@ -118,6 +118,7 @@
                 {%- if as_signets -%}
                   <ul class="mm__shapes">
                     {%- for l in group.links -%}
+                      {%- assign _mh = l.url | split: '/collections/' | last | split: '?' | first -%}{%- if l.url contains '/collections/' and collections[_mh].products_count < 4 -%}{%- continue -%}{%- endif -%}
                       {%- assign face = l.url | split: '/' | last | split: '?' | first | remove: 'signet-rings-' -%}
                       <li>
                         <a href="{{ l.url }}">
@@ -150,6 +151,7 @@
                 {%- else -%}
                   <ul class="mm__list">
                     {%- for l in group.links -%}
+                      {%- assign _mh = l.url | split: '/collections/' | last | split: '?' | first -%}{%- if l.url contains '/collections/' and collections[_mh].products_count < 4 -%}{%- continue -%}{%- endif -%}
                       <li><a href="{{ l.url }}"><span>{{ l.title }}</span></a></li>
                     {%- endfor -%}
                   </ul>

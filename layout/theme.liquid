@@ -72,7 +72,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#233D47">
-  <link rel="canonical" href="{{ canonical_url }}">
+  {%- comment -%}
+    08/12/2026 (SEO audit 12/11, decision 3, approved by Ed): every
+    wedding-<cut> collection holds exactly the same products as its
+    eternity-<cut> twin (checked 08/12: 11 pairs, identical counts), and the
+    eternity version is the one Search Console shows earning impressions.
+    So the wedding twin names the eternity one as canonical. The rule checks
+    the twin exists and has the same product count, so wedding-rings and the
+    wedding-rings-<metal> collections are untouched, and it never fires on
+    page 2+. Both collections stay live and in the menu.
+  {%- endcomment -%}
+  {%- liquid
+    assign fye_canonical = canonical_url
+    if fye_page_type == 'collection' and collection != blank
+      assign fye_h8 = collection.handle | slice: 0, 8
+      unless canonical_url contains 'page='
+        if fye_h8 == 'wedding-'
+          assign fye_twin_handle = collection.handle | slice: 8, 100 | prepend: 'eternity-'
+          assign fye_twin = collections[fye_twin_handle]
+          if fye_twin != blank and fye_twin.products_count > 0 and fye_twin.products_count == collection.products_count
+            assign fye_canonical = shop.url | append: fye_twin.url
+          endif
+        endif
+      endunless
+    endif
+  -%}
+  <link rel="canonical" href="{{ fye_canonical }}">
   {%- comment -%}
     08/12/2026: indexable pages say max-image-preview:large, so Google may
     show full-width product photography in Images and Discover rather than a

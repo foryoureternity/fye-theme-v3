@@ -900,6 +900,19 @@
       var on = panel.getAttribute('data-fye-panel') === key;
       panel.classList.toggle('is-on', on);
       if (on && panel.querySelector('[data-fye-spin]')) loadSirv();
+
+      /* Video panels (14/12/2026): play the one being shown, pause the rest.
+         The <video> carries no autoplay, so nothing downloads until here.
+         play() returns a promise that rejects if the browser refuses (low
+         power mode, data saver); the poster frame then simply stays. */
+      var video = panel.querySelector('video.pdp__video');
+      if (!video) return;
+      if (on) {
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      } else if (!video.paused) {
+        video.pause();
+      }
     });
 
     gallery.querySelectorAll('[data-fye-thumb]').forEach(function (thumb) {

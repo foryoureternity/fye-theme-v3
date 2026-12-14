@@ -49,6 +49,12 @@
         if u == '-'
           continue
         endif
+        comment
+          08/12/2026: under 4 products, left out of the menu (SEO audit decision 4).
+        endcomment
+        if collections[u].products_count < 4
+          continue
+        endif
         assign hex = hexes[forloop.index0]
       -%}
       <li>

@@ -46,6 +46,8 @@
   <p class="mm__label">{{ label | default: 'Shop by Shape' }}</p>
   <ul class="mm__shapes">
     {%- for name in names -%}
+      {%- comment -%} 08/12/2026: collections with under 4 products are left out of the menu (SEO audit decision 4). They come back on their own once stocked. {%- endcomment -%}
+      {%- if collections[urls[forloop.index0]].products_count < 4 -%}{%- continue -%}{%- endif -%}
       <li>
         <a href="/collections/{{ urls[forloop.index0] }}">
           <img src="https://foryoureternity.com/cdn/shop/files/{{ icons[forloop.index0] }}.svg" alt="" width="44" height="44" loading="lazy">

@@ -228,6 +228,7 @@
                             <p class="mm__label">{{ child.title }}</p>
                             <ul class="mm__list{% if as_dots %} mm__list--dots{% endif %}">
                               {%- for gc in child.links -%}
+                    {%- assign _mh = gc.url | split: '/collections/' | last | split: '?' | first -%}{%- if gc.url contains '/collections/' and collections[_mh].products_count < 4 -%}{%- continue -%}{%- endif -%}
                                 {%- liquid
                                   assign m = gc.title | downcase
                                   assign hex = '#C8CDC7'
@@ -303,6 +304,7 @@
                               <p class="mm__label">{{ child.title }}</p>
                               <ul class="mm__list">
                                 {%- for gc in child.links -%}
+                    {%- assign _mh = gc.url | split: '/collections/' | last | split: '?' | first -%}{%- if gc.url contains '/collections/' and collections[_mh].products_count < 4 -%}{%- continue -%}{%- endif -%}
                                   <li><a href="{{ gc.url }}">{{ gc.title }}</a></li>
                                 {%- endfor -%}
                               </ul>
@@ -426,12 +428,13 @@
                         {%- for group in tmenu.links -%}
                           <li><span class="drawer__sub-head">{{ group.title }}</span></li>
                           {%- for gc in group.links -%}
+                            {%- assign _mh = gc.url | split: '/collections/' | last | split: '?' | first -%}{%- if gc.url contains '/collections/' and collections[_mh].products_count < 4 -%}{%- continue -%}{%- endif -%}
                             <li class="drawer__sub-deep"><a href="{{ gc.url }}">{{ gc.title }}</a></li>
                           {%- endfor -%}
                           {%- if ts.icons == 'bracelet' and forloop.first -%}
                             <li><span class="drawer__sub-head">{{ ts.shape_label | default: 'Shop by Shape' }}</span></li>
                             {%- assign shp = 'Round|round-diamond-bracelets,Oval|oval-diamond-bracelets,Emerald|emerald-cut-diamond-bracelets,Princess|princess-cut-diamond-bracelets,Pear|pear-diamond-bracelets,Cushion|cushion-diamond-bracelets' | split: ',' -%}
-                            {%- for sh in shp -%}{%- assign sb = sh | split: '|' -%}<li class="drawer__sub-deep"><a href="/collections/{{ sb[1] }}">{{ sb[0] }}</a></li>{%- endfor -%}
+                            {%- for sh in shp -%}{%- assign sb = sh | split: '|' -%}{%- if collections[sb[1]].products_count < 4 -%}{%- continue -%}{%- endif -%}<li class="drawer__sub-deep"><a href="/collections/{{ sb[1] }}">{{ sb[0] }}</a></li>{%- endfor -%}
                           {%- endif -%}
                         {%- endfor -%}
                         {%- if t_edu.links.size > 0 or t_jew.links.size > 0 -%}
@@ -471,13 +474,14 @@
                 {%- for child in dsub.links -%}
                   <li><a href="{{ child.url }}">{{ child.title }}</a></li>
                   {%- for gc in child.links -%}
+                    {%- assign _mh = gc.url | split: '/collections/' | last | split: '?' | first -%}{%- if gc.url contains '/collections/' and collections[_mh].products_count < 4 -%}{%- continue -%}{%- endif -%}
                     <li class="drawer__sub-deep"><a href="{{ gc.url }}">{{ gc.title }}</a></li>
                   {%- endfor -%}
                   {%- if block.settings.drawer_full and block.settings.shapes_second and forloop.first and block.settings.shape_set == 'bracelet' -%}
                     {%- comment -%} Shapes, in the same place as on desktop (parity rule). {%- endcomment -%}
                     <li><span class="drawer__sub-head">{{ block.settings.shape_label | default: 'Shop by Shape' }}</span></li>
                     {%- assign shp = 'Round|round-diamond-bracelets,Oval|oval-diamond-bracelets,Emerald|emerald-cut-diamond-bracelets,Princess|princess-cut-diamond-bracelets,Pear|pear-diamond-bracelets,Cushion|cushion-diamond-bracelets' | split: ',' -%}
-                    {%- for s in shp -%}{%- assign sb = s | split: '|' -%}<li class="drawer__sub-deep"><a href="/collections/{{ sb[1] }}">{{ sb[0] }}</a></li>{%- endfor -%}
+                    {%- for s in shp -%}{%- assign sb = s | split: '|' -%}{%- if collections[sb[1]].products_count < 4 -%}{%- continue -%}{%- endif -%}<li class="drawer__sub-deep"><a href="/collections/{{ sb[1] }}">{{ sb[0] }}</a></li>{%- endfor -%}
                   {%- endif -%}
                 {%- endfor -%}
                 {%- if block.settings.drawer_full -%}

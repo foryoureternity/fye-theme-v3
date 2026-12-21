@@ -203,7 +203,11 @@
 
   if is_virtual
     assign virtual_words = s.virtual_eyebrow | default: 'Sourced to order'
-    assign eyebrow = mf.origin | append: ' diamond · ' | append: virtual_words
+    if is_fancy
+      assign eyebrow = mf.origin | append: ' fancy colour diamond · ' | append: virtual_words
+    else
+      assign eyebrow = mf.origin | append: ' diamond · ' | append: virtual_words
+    endif
   endif
 
   if lab_words == 'Independent' or lab_words == blank

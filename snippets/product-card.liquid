@@ -144,6 +144,8 @@
           <span class="pcard__now">Price on request</span>
         {%- elsif product.available == false -%}
           <span class="pcard__sold">Sold out</span>
+        {%- elsif is_virtual and product.price_varies -%}
+          <span class="pcard__now">{{ product.price_min | money }} – {{ product.price_max | money }}</span>
         {%- elsif is_virtual -%}
           <span class="pcard__now">From {{ product.price | money }}</span>
         {%- elsif on_sale -%}

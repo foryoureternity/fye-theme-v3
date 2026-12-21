@@ -41,7 +41,10 @@
     stock: lab-grown, 4.5ct to 10ct in 0.5ct steps, a colour band (D–F, G–H)
     and a clarity band (FL–IF … SI1 and below). Ed, 21/12/2026: the shopper
     asks, we source a stone to that specification and confirm the price.
-    So on these pages the price is a guide ("From"), a note says so, and the
+    21/12/2026 later: each has two variants, Low and High, priced from the
+    weakest and the best grade in its bands; the page shows the range
+    price_min – price_max (a single-variant one falls back to "From").
+    So on these pages the price is a guide, a note says so, and the
     button opens the product enquiry popup instead of adding to the bag.
     The tag is the one switch: product-card, collection.cdc-json (keeps them
     out of the ring picker) and schema-product (MadeToOrder) read it too.
@@ -403,9 +406,13 @@
           <p class="pdx__summary" data-pdx-summary>{{ sub }}</p>
         {%- endif -%}
         {%- if is_virtual -%}
-          <p class="pdx__price">{{ s.virtual_price_lead | default: 'From' }} {{ v.price | money }}</p>
+          {%- if p.price_varies -%}
+            <p class="pdx__price">{{ p.price_min | money }} – {{ p.price_max | money }}</p>
+          {%- else -%}
+            <p class="pdx__price">{{ s.virtual_price_lead | default: 'From' }} {{ v.price | money }}</p>
+          {%- endif -%}
           <p class="pdx__micro">VAT included · Guide price · {{ micro_cert }}</p>
-          <div class="pdx__pricenote" data-pdx-virtual-note>{{ s.virtual_note | default: '<p>We source this diamond to order. Send us a request and we will find stones that match this specification, then confirm the exact stone and price with you before you commit to anything.</p>' }}</div>
+          <div class="pdx__pricenote" data-pdx-virtual-note>{{ s.virtual_note | default: '<p>We source this diamond to order. The price range runs from the lowest to the highest grade in this colour and clarity band. Send us a request and we will find stones that match, then confirm the exact stone and price with you before you commit to anything.</p>' }}</div>
         {%- else -%}
           <p class="pdx__price">{{ v.price | money }}</p>
           <p class="pdx__micro">VAT included · {{ micro_cert }} · Free insured delivery</p>

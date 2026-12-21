@@ -91,6 +91,11 @@
     endcomment
     if p.tags contains 'Virtual Diamond'
       assign availability = 'https://schema.org/MadeToOrder'
+      comment
+        Its Low and High variants are the two ends of a guide range, not two
+        things to buy, so one AggregateOffer rather than an Offer each.
+      endcomment
+      assign per_variant = false
     endif
 
     assign sku = p.selected_or_first_available_variant.sku | default: p.first_available_variant.sku

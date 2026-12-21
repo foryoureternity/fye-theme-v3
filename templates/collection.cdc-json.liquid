@@ -33,6 +33,9 @@
   · Draft products never appear here, which is deliberate — a draft diamond is
     not for sale, and one in the picker is a stone we cannot deliver.
   · A trailing comma. The last-item guard below is load-bearing.
+  · 21/12/2026: a 'Virtual Diamond' (sourced to order, no stone in hand)
+    reports available false, so the picker, which skips unavailable stones,
+    never offers one to put in a ring.
 {%- endcomment -%}
 {%- paginate collection.products by 100 -%}
 {
@@ -64,7 +67,7 @@
       "variantId": {{ v.id }},
       "title": {{ product.title | json }},
       "price": {{ product.price | json }},
-      "available": {{ product.available }},
+      "available": {% if product.tags contains 'Virtual Diamond' %}false{% else %}{{ product.available }}{% endif %},
       "sku": {{ v.sku | json }},
       "url": {{ product.url | json }},
       "image": {% if product.featured_image %}{{ product.featured_image | image_url: width: 480 | json }}{% else %}null{% endif %},

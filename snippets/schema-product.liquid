@@ -85,6 +85,13 @@
     if p.available
       assign availability = 'https://schema.org/InStock'
     endif
+    comment
+      21/12/2026: a 'Virtual Diamond' is a specification sourced to order,
+      not a stone in stock, so it must not claim InStock.
+    endcomment
+    if p.tags contains 'Virtual Diamond'
+      assign availability = 'https://schema.org/MadeToOrder'
+    endif
 
     assign sku = p.selected_or_first_available_variant.sku | default: p.first_available_variant.sku
     comment

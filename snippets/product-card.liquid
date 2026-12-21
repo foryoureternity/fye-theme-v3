@@ -84,6 +84,15 @@
   endcomment
   assign ga_price = product.price | divided_by: 100.0
 
+  comment
+    21/12/2026: a 'Virtual Diamond' is sourced to order, so its single price
+    is a guide and reads "From", unlike every other loose stone.
+  endcomment
+  assign is_virtual = false
+  if product.tags contains 'Virtual Diamond'
+    assign is_virtual = true
+  endif
+
   assign price_lead = ''
   if prefix_mode == 'setting'
     assign price_lead = 'Setting from '
@@ -135,6 +144,8 @@
           <span class="pcard__now">Price on request</span>
         {%- elsif product.available == false -%}
           <span class="pcard__sold">Sold out</span>
+        {%- elsif is_virtual -%}
+          <span class="pcard__now">From {{ product.price | money }}</span>
         {%- elsif on_sale -%}
           <span class="pcard__now">{{ product.price | money }}</span>
           <s class="pcard__was">{{ product.compare_at_price | money }}</s>

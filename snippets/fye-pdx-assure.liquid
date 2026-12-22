@@ -6,11 +6,11 @@
   page grid moves the ONE copy; it is never rendered twice.
 
   Copy is the handoff's, and every claim on it is one FYE already makes
-  elsewhere: free insured UK delivery, a complimentary resize in the first
-  year (W399), handmade to order, UK hallmarked.
+  elsewhere: free insured UK delivery, free resizing for life
+  where the design allows (Ed, 22/12/2026), handmade to order, UK hallmarked.
 
   Full eternity rings swap the resize tile for the sizer, because they
-  cannot be resized. Loose stones get their own four.
+  usually cannot be resized. Loose stones get their own four.
 
   Parameters: kind: 'ring' (default) | 'full-eternity' | 'stone';
               cert: the lab name, stones only ("IGI" gives "IGI certified")
@@ -34,9 +34,9 @@
       endcomment
       assign rows = "shipping|Free insured delivery|Fully tracked across the UK~info|Dispatched from stock|No making time~refresh|14-day returns|Unworn, in original packaging~ethical|Genuine gold and platinum|Never plated"
     when 'full-eternity'
-      assign rows = "shipping|Free insured delivery|Fully tracked across the UK~refresh|Free ring sizer|Size carefully: full eternity rings cannot be resized~hand|Handmade to order|Crafted for you in the UK~certificate|UK hallmarked|With certificate of authenticity"
+      assign rows = "shipping|Free insured delivery|Fully tracked across the UK~refresh|Free ring sizer|Size carefully: full eternity rings usually cannot be resized~hand|Handmade to order|Crafted for you in the UK~certificate|UK hallmarked|With certificate of authenticity"
     else
-      assign rows = "shipping|Free insured delivery|Fully tracked across the UK~refresh|Free resize, first year|If the fit isn't right, we'll adjust it~hand|Handmade to order|Crafted for you in the UK~certificate|UK hallmarked|With certificate of authenticity"
+      assign rows = "shipping|Free insured delivery|Fully tracked across the UK~refresh|Free resizing for life|Where the design allows~hand|Handmade to order|Crafted for you in the UK~certificate|UK hallmarked|With certificate of authenticity"
   endcase
   assign tiles = rows | split: '~'
 -%}

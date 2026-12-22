@@ -191,7 +191,7 @@
         "narrow": true,
         "eyebrow": "Reusing Family Metal",
         "heading": "Possible, But Not Always Sensible",
-        "body": "<p>Old gold carries the wear, solder repairs and alloy inconsistencies of its whole life. Melting and reworking it can produce porosity and weak points that will not show until the ring is years old.</p><p>Where the metal can be used safely we will use it. Where it cannot, we will say so, and there are good alternatives: incorporating a small amount symbolically, or trading it against the new piece so it still contributes.</p>"
+        "body": "<p>Old gold carries the wear, solder repairs and alloy inconsistencies of its whole life. Melting and reworking it can produce porosity and weak points that will not show until the ring is years old.</p><p>Where the metal can be used safely we will use it. Where it cannot, we will say so, and there are good alternatives: incorporating a small amount symbolically, or trading it in against the new piece. We take old gold and platinum at our discretion, and we cannot guarantee a price.</p>"
       }
     },
     "xref": {
@@ -227,7 +227,7 @@
           "type": "qa",
           "settings": {
             "q": "Can you use my old gold in the new ring?",
-            "a": "<p>Sometimes. Old gold carries wear, solder and alloy inconsistencies, and reworking it can create weak points. Where it is not safe to use directly, we can incorporate a small amount symbolically or trade it against the new piece.</p>"
+            "a": "<p>Sometimes. Old gold carries wear, solder and alloy inconsistencies, and reworking it can create weak points. Where it is not safe to use directly, we can incorporate a small amount symbolically, or take old gold or platinum in part exchange at our discretion. We cannot guarantee a price.</p>"
           }
         },
         "q4": {

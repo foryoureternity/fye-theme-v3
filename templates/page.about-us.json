@@ -134,7 +134,7 @@
           "type": "service",
           "settings": {
             "heading": "Care & repairs",
-            "body": "One free resize in the first year, free inspection and cleaning for life, and a lifetime warranty against manufacturing defects.",
+            "body": "Free resizing for life where the design allows, free inspection and cleaning for life, and a lifetime warranty against manufacturing defects.",
             "link": ""
           }
         }
@@ -145,7 +145,7 @@
         "columns": "3",
         "eyebrow": "What we do",
         "heading": "A full-service jeweller",
-        "note": "Two workshops, one point of contact, from a first ring to the piece you inherit and want brought back to life."
+        "note": "One point of contact, from a first ring to the piece you inherit and want brought back to life."
       }
     },
 
@@ -161,7 +161,7 @@
         "caption": "Edward Marno, founder.",
         "eyebrow": "The person behind the work",
         "heading": "Meet Edward",
-        "intro": "<p>I'm Edward, and I run For Your Eternity. Every consultation, every stone, every quote: that's me. It means you get one person who knows your piece from the first conversation to the day it's collected.</p><p>Before starting For Your Eternity in 2024, I worked for and with a number of jewellers in London. Every piece we make is hand-finished in our workshops and independently hallmarked at the London or Birmingham Assay Office.</p><p>We start by talking: what you like, what gets worn day to day, what you want to spend. Then I explain the trade-offs honestly until the decision feels obvious. Natural or lab-grown, 1.5ct or 0.7ct, platinum or gold: there's no wrong answer, only the right one for you.</p><p>And I'm still the one you call in five years, when it needs a clean, a resize, or a matching band. That's rather the point.</p>",
+        "intro": "<p>I'm Edward, and I run For Your Eternity. Every consultation, every stone, every quote: that's me. It means you get one person who knows your piece from the first conversation to the day it's collected.</p><p>Before starting For Your Eternity in 2024, I worked for and with a number of jewellers in London. Our engagement and eternity rings are made in our London workshop, and every piece is independently hallmarked at the London or Birmingham Assay Office.</p><p>We start by talking: what you like, what gets worn day to day, what you want to spend. Then I explain the trade-offs honestly until the decision feels obvious. Natural or lab-grown, 1.5ct or 0.7ct, platinum or gold: there's no wrong answer, only the right one for you.</p><p>And I'm still the one you call in five years, when it needs a clean, a resize, or a matching band. That's rather the point.</p>",
         "sig": "Edward, Founder, For Your Eternity"
       }
     },
@@ -249,7 +249,7 @@
           "settings": {
             "number": "04",
             "heading": "Made & cared for",
-            "body": "<p>Hand-finished in our workshop in London or our workshop in Birmingham, hallmarked at the London or Birmingham Assay Office, then insured to your door, with one free resize in the first year, free inspection and cleaning for life, and a lifetime warranty against manufacturing defects.</p>"
+            "body": "<p>Hand-finished in our London workshop, hallmarked at the London or Birmingham Assay Office, then insured to your door, with free resizing for life where the design allows, free inspection and cleaning for life, and a lifetime warranty against manufacturing defects.</p>"
           }
         }
       },

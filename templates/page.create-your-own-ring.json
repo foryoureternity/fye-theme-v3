@@ -8,7 +8,7 @@
         "narrow": true,
         "eyebrow": "The short answer",
         "heading": "How long does a custom engagement ring take?",
-        "body": "<p>Once your design is confirmed, making normally takes 2 to 4 weeks. Design and sourcing come first, so allowing at least five weeks overall is ideal. You start with a free consultation, in person across London or by video, see sketches and renders until the design is right, and receive a fixed quote before anything is made.</p>"
+        "body": "<p>Once your design is confirmed, making takes 2 to 5 weeks depending on the job. Design and sourcing come first, so the earlier you start the better. You start with a free consultation, in person across London or by video, see sketches and renders until the design is right, and receive a fixed quote before anything is made.</p>"
       }
     },
     "heading": {
@@ -60,7 +60,7 @@
         "narrow": true,
         "eyebrow": "Two Routes",
         "heading": "Already Designed, or Made With You",
-        "body": "<p>You can choose an already-designed ring through the website when the design, size and fit are straightforward. Or you can work with us on a bespoke piece when the stone, setting, shape or proportions need more thought.</p><p>Both routes are made to order and hand-finished in our workshop in London or our workshop in Birmingham. What follows is what happens on the bespoke route, in order, with honest timings.</p>"
+        "body": "<p>You can choose an already-designed ring through the website when the design, size and fit are straightforward. Or you can work with us on a bespoke piece when the stone, setting, shape or proportions need more thought.</p><p>Both routes are made to order and hand-finished in our London workshop. What follows is what happens on the bespoke route, in order, with honest timings.</p>"
       }
     },
     "steps": {
@@ -106,9 +106,9 @@
           "type": "term",
           "settings": {
             "heading": "Casting and setting",
-            "body": "<p>Once you approve the design, the ring is cast in your chosen metal, hand-finished by our setters in our workshop in London or our workshop in Birmingham, and the stone is set.</p>",
+            "body": "<p>Once you approve the design, the ring is cast in your chosen metal, hand-finished by our setters in our London workshop, and the stone is set.</p>",
             "number": "05",
-            "meta": "2 to 4 weeks"
+            "meta": "2 to 5 weeks"
           }
         },
         "s6": {
@@ -224,7 +224,7 @@
           "type": "term",
           "settings": {
             "heading": "Propose first, design together",
-            "body": "<p>If choosing alone is paralysing, propose with a temporary band and design the real ring together afterwards. We do this routinely and credit the placeholder against the final purchase.</p>"
+            "body": "<p>If choosing alone is paralysing, propose with a temporary band and design the real ring together afterwards. We do this routinely and credit the placeholder against the final purchase. <a href=\"/pages/contact-us#popup-contact\">Ask us about a placeholder ring</a>.</p>"
           }
         }
       },
@@ -254,7 +254,7 @@
         "narrow": true,
         "eyebrow": "What Comes With It",
         "heading": "Beyond the Ring Itself",
-        "body": "<p>Every ring arrives with its grading report where applicable, an insurance valuation on headed paper, and a personalised maintenance schedule.</p><p>Afterwards you have free professional inspection for the life of the ring, and one complimentary resize within the first year on non-gemstone-set rings where the design allows. We are here for the long arc of the ring, not the moment of sale.</p>"
+        "body": "<p>Every ring arrives with its grading report where applicable, an insurance valuation sent as a PDF, and a personalised maintenance schedule.</p><p>Afterwards you have free professional inspection for the life of the ring, and free resizing for life where the design allows. We are here for the long arc of the ring, not the moment of sale.</p>"
       }
     },
     "edits": {
@@ -275,7 +275,7 @@
           "type": "qa",
           "settings": {
             "q": "How long does a bespoke ring take?",
-            "a": "<p>Once the design is confirmed, making normally takes between 2 and 4 weeks. Design and sourcing come first, so allowing at least five weeks overall is ideal, and up to two months is sensible for more complex work. Tell us your date at first contact and we will be honest about what is achievable.</p>"
+            "a": "<p>Once the design is confirmed, making takes 2 to 5 weeks depending on the job. Design and sourcing come first, so allow up to two months overall for more complex work. Tell us your date at first contact and we will be honest about what is achievable.</p>"
           }
         },
         "q2": {

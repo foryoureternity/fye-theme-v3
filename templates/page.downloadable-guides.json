@@ -147,11 +147,11 @@
         },
         "trust_resize": {
           "type": "shipping",
-          "settings": { "illustration": "resize", "text": "<p>Free resize in the first year</p>" }
+          "settings": { "illustration": "resize", "text": "<p>Free resizing for life</p>" }
         },
         "trust_warranty": {
           "type": "shipping",
-          "settings": { "illustration": "warranty", "text": "<p>Lifetime warranty*</p>" }
+          "settings": { "illustration": "warranty", "text": "<p>Lifetime warranty</p>" }
         },
         "trust_ethical": {
           "type": "shipping",

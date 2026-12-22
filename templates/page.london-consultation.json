@@ -87,9 +87,9 @@
           "type": "term",
           "settings": {
             "heading": "Making and handover",
-            "body": "<p>Once the design is confirmed, making normally takes two to four weeks. The finished ring comes by fully insured courier, or we can arrange to hand it to you in person.</p>",
+            "body": "<p>Once the design is confirmed, making takes 2 to 5 weeks depending on the job. The finished ring comes by fully insured courier, or we can arrange to hand it to you in person.</p>",
             "number": "05",
-            "meta": "2 to 4 weeks"
+            "meta": "2 to 5 weeks"
           }
         }
       },
@@ -170,7 +170,7 @@
         "narrow": true,
         "eyebrow": "Every Ring",
         "heading": "What Comes With It",
-        "body": "<p>Every centre diamond is certified by GIA or IGI, and our metals are recycled or come from suppliers certified to recognised responsible sourcing standards.</p><p>Every ring is covered by a lifetime warranty against manufacturing defects, with one free resize in the first year and free inspection and cleaning for life.</p>"
+        "body": "<p>Every centre diamond is certified by GIA or IGI, and our metals are recycled or come from suppliers certified to recognised responsible sourcing standards.</p><p>Every ring is covered by a lifetime warranty against manufacturing defects, with free resizing for life where the design allows, and free inspection and cleaning for life.</p>"
       }
     },
     "faq": {
@@ -208,7 +208,7 @@
           "type": "qa",
           "settings": {
             "q": "How long does a ring take?",
-            "a": "<p>Once the design is confirmed, making normally takes between two and four weeks. Allowing five weeks or more from first contact gives time for sourcing and design without any rush.</p>"
+            "a": "<p>Once the design is confirmed, making takes 2 to 5 weeks depending on the job. Sourcing and design come first, so the earlier you get in touch the better.</p>"
           }
         },
         "q6": {

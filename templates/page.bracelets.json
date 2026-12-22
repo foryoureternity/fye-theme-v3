@@ -10,7 +10,7 @@
         "logo_width": 250,
         "heading": "Bracelets by",
         "heading_style": "sentence",
-        "subheading": "Diamond tennis bracelets, bangles and cuffs, and gold chain and charm bracelets, made in our London workshop in solid gold or platinum, with natural or lab-grown diamonds.",
+        "subheading": "Diamond tennis bracelets, bangles and cuffs, and gold chain and charm bracelets, made to order in the UK in solid gold or platinum, with natural or lab-grown diamonds.",
         "button_label": "View all bracelets",
         "button_link": "shopify://collections/bracelets",
         "button2_label": "Start a bespoke enquiry",
@@ -365,7 +365,7 @@
           "type": "shipping",
           "settings": {
             "illustration": "custom",
-            "text": "<p>Made in our London workshop, or designed with you from scratch</p>"
+            "text": "<p>Made to order in the UK, or designed with you from scratch</p>"
           }
         },
         "why_6": {

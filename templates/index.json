@@ -15,7 +15,7 @@
         "eyebrow": "Ethical fine jewellery, London",
         "heading": "Your forever begins here",
         "heading_style": "display",
-        "subheading": "Engagement, wedding and eternity rings and diamond bracelets, designed with you and made to order in our London workshop, ethically sourced and hallmarked.",
+        "subheading": "Engagement, wedding and eternity rings and diamond bracelets, designed with you in London, made to order, ethically sourced and hallmarked.",
         "image": "shopify://shop_images/home_hero_39bd9050-faac-46b0-91e8-720cbd66a74a.webp",
         "image_alt": "Two hands with little fingers linked, one wearing an oval diamond engagement ring",
         "logo_url": "",
@@ -171,7 +171,7 @@
           "settings": {
             "col_dk": "8",
             "title": "",
-            "text": "<p>For Your Eternity is an independent London jeweller founded by Edward Marno in 2024 and a member of the National Association of Jewellers. We make engagement, wedding and eternity rings and diamond bracelets: more than 3,000 rings to configure online in platinum or gold, set with GIA or IGI certified natural or lab-grown diamonds, or coloured gemstones from sapphire and ruby to tanzanite and opal.</p><p>Every piece is made in our London workshop, ethically sourced, transparently priced with the price fixed before we make, and hallmarked. Consultations are free, by appointment, in person across London or by video, phone or WhatsApp.</p>",
+            "text": "<p>For Your Eternity is an independent London jeweller founded by Edward Marno in 2024 and a member of the National Association of Jewellers. We make engagement, wedding and eternity rings and diamond bracelets: more than 3,000 rings to configure online in platinum or gold, set with GIA or IGI certified natural or lab-grown diamonds, or coloured gemstones from sapphire and ruby to tanzanite and opal.</p><p>Engagement and eternity rings are made in our London workshop. Every piece is made to order, ethically sourced, transparently priced with the price fixed before we make, and hallmarked. Consultations are free, by appointment, in person across London or by video, phone or WhatsApp.</p>",
             "enable_image": false,
             "button_label": "",
             "button_link": "",
@@ -214,14 +214,14 @@
           "type": "point_a",
           "settings": {
             "text": "Free, tracked and insured UK delivery",
-            "short": "Free UK delivery, a free resize within 12 months, lifetime warranty",
+            "short": "Free UK delivery, free resizing for life, lifetime warranty",
             "hide_mobile": false
           }
         },
         "point_a_GET8UM": {
           "type": "point_a",
           "settings": {
-            "text": "One free resize within 12 months of delivery",
+            "text": "Free resizing for life, where the design allows",
             "short": "",
             "hide_mobile": true
           }
@@ -603,7 +603,7 @@
         "placeholder": "Hand with ring",
         "eyebrow": "",
         "heading": "The For Your Eternity guarantee",
-        "body": "<ul><li>GIA & IGI certified centre diamonds</li><li>Ethical, conflict free gemstones & precious metals</li><li>10% off wedding rings for clients whose engagement ring we made</li><li>Free, tracked and insured UK delivery</li><li>One free resize within 12 months of delivery (full eternity rings are sized before they are made)</li><li>Free inspection and cleaning for life</li><li>Lifetime warranty against manufacturing defects</li></ul>",
+        "body": "<ul><li>Every diamond over 0.15ct is GIA or IGI certified</li><li>Responsibly sourced gemstones & precious metals</li><li>10% off wedding rings for clients whose engagement ring we made</li><li>Free, tracked and insured UK delivery</li><li>Free resizing for life, where the design allows</li><li>Free inspection and cleaning for life, with postage at your cost</li><li>An insurance valuation with every ring, sent as a PDF</li><li>Lifetime warranty against manufacturing defects</li></ul>",
         "reverse": false,
         "full_bleed": true,
         "band": "mist",
@@ -786,7 +786,7 @@
           "settings": {
             "number": "3",
             "heading": "Made in London",
-            "body": "<p>Rings are made to order in our London workshop in 3 to 4 weeks (bespoke 2 to 5 weeks), then hallmarked at a UK Assay Office.</p>"
+            "body": "<p>Rings are made to order in 3 to 4 weeks (bespoke 2 to 5 weeks), engagement and eternity rings in our London workshop, then hallmarked at a UK Assay Office.</p>"
           }
         },
         "s4": {
@@ -836,7 +836,7 @@
           "type": "accor_item",
           "settings": {
             "title": "Who designs and makes the jewellery?",
-            "content": "<p>Every piece is designed with you, guided by our founder Edward Marno, made to order in our London workshop and hallmarked at the London or Birmingham Assay Office. We are a member of the National Association of Jewellers, and For Your Eternity Ltd is registered at Companies House, number 16261484.</p>"
+            "content": "<p>Every piece is designed with you, guided by our founder Edward Marno, made to order and hallmarked at the London or Birmingham Assay Office. Engagement and eternity rings are made in our London workshop. We are a member of the National Association of Jewellers, and For Your Eternity Ltd is registered at Companies House, number 16261484.</p>"
           }
         },
         "q3": {
@@ -864,7 +864,7 @@
           "type": "accor_item",
           "settings": {
             "title": "What if the ring does not fit?",
-            "content": "<p>We post a free UK ring sizer before you order, and every ring includes one free resize within 12 months of delivery. Full eternity rings are the exception, because they are set all the way round, so we confirm their size with extra care before they are made.</p>"
+            "content": "<p>We post a free UK ring sizer before you order, and every ring includes free resizing for life, where the design allows. Full eternity and shaped-to-fit rings are the exceptions, so we confirm their size with extra care before they are made.</p>"
           }
         },
         "q7": {

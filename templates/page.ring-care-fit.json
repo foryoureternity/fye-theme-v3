@@ -252,7 +252,7 @@
         "r1": {
           "type": "row",
           "settings": {
-            "cells": "One resize in the first year, non-gemstone-set rings, where the design allows | Complimentary"
+            "cells": "Resizing for life for the original wearer, up to two sizes each time, where the design allows | Complimentary"
           }
         },
         "r2": {
@@ -270,7 +270,7 @@
         "r4": {
           "type": "row",
           "settings": {
-            "cells": "Further resizes | Chargeable"
+            "cells": "Full eternity rings, shaped-to-fit bands, rings altered elsewhere and resizing for a new wearer | Not included: we explain the options"
           }
         },
         "r5": {
@@ -397,7 +397,7 @@
           "type": "qa",
           "settings": {
             "q": "Do you offer a free resize?",
-            "a": "<p>One complimentary resize within the first year of delivery on non-gemstone-set rings, where the design allows. Further resizes, and resizing of gemstone-set rings, are chargeable. Any cost is explained and approved before work begins.</p>"
+            "a": "<p>Yes. Resizing is free for the life of the ring, where the design allows, by up to two sizes up or down each time, for the person the ring was originally made for. You pay for insured postage. If the ring passes to someone else, we can still resize it and will quote first. Free resizing does not cover full eternity rings, shaped-to-fit bands or rings another jeweller has altered.</p>"
           }
         },
         "q4": {

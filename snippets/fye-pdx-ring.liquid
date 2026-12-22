@@ -1039,13 +1039,13 @@
               {%- render 'icon', name: 'info', size: 20 -%}
               <div>
                 <p class="pdx__sizeboxtitle">Please choose your size carefully</p>
-                <p>Full eternity rings cannot be resized because stones are set around the entire band. If you're unsure of your size, order a free ring sizer before placing your order.</p>
+                <p>Full eternity rings usually cannot be resized because stones are set around the entire band. If you're unsure of your size, order a free ring sizer before placing your order.</p>
                 <a class="pdx__caps" href="{{ sizer_url }}">Order a free ring sizer</a>
               </div>
             </div>
           {%- else -%}
             <div class="pdx__sizebox">
-              <p>Not sure of your size? We'll send you a <strong>free ring sizer</strong>. Every ring also includes one complimentary resize within the first year.</p>
+              <p>Not sure of your size? We'll send you a <strong>free ring sizer</strong>. Resizing is also free for life, where the design allows.</p>
               <a class="pdx__caps" href="{{ sizer_url }}">Order sizer</a>
             </div>
           {%- endif -%}
@@ -1410,7 +1410,7 @@
           elsif is_full_eternity
             assign deliv_sub = 'Free insured UK delivery · Free ring sizer before you order'
           else
-            assign deliv_sub = 'Free insured UK delivery · Free first resize within 12 months'
+            assign deliv_sub = 'Free insured UK delivery · Free resizing for life'
           endif
         -%}
         {%- render 'fye-pdx-delivery', lead_min: lead_min, lead_max: lead_max, unit: deliv_unit, sub: deliv_sub -%}
@@ -1482,10 +1482,10 @@
           <details class="pdx__acc">
             {%- if is_full_eternity -%}
               <summary class="pdx__accsum">Sizing</summary>
-              <div class="pdx__accbody">{{ s.pdx_acc_sizing_full | default: '<p>Full eternity rings cannot be resized, because stones are set around the entire band. Please confirm your size with a free ring sizer before ordering.</p>' }}</div>
+              <div class="pdx__accbody">{{ s.pdx_acc_sizing_full | default: '<p>Full eternity rings usually cannot be resized, because stones are set around the entire band. Please confirm your size with a free ring sizer before ordering.</p>' }}</div>
             {%- else -%}
               <summary class="pdx__accsum">Sizing &amp; resizing</summary>
-              <div class="pdx__accbody">{{ s.pdx_acc_sizing | default: '<p>Order a free ring sizer if you are unsure. Every ring includes a complimentary resize within the first year.</p>' }}</div>
+              <div class="pdx__accbody">{{ s.pdx_acc_sizing | default: '<p>Order a free ring sizer if you are unsure. Resizing is free for life, where the design allows.</p>' }}</div>
             {%- endif -%}
           </details>
           {%- endunless -%}

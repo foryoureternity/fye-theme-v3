@@ -4371,3 +4371,17 @@ Plan and approved wording: project docs claude/content-review-action-plan.md and
 - Copy leftovers: Baguette note, Africana, Wedding Rings links and guide name, Eternity Rings list and
   settings, em dashes on the ring finder and wishlist.
 Ship: `./tools/fye push "Content review stage 1"`.
+
+## 22/12/2026: Content review, one wording for resizing, workshop, servicing and offers
+Decided by Ed 22/12/2026; the approved sentences are in the project doc claude/site-facts-sheet.md.
+- Resizing is free for life where the design allows (was one resize in 12 months). Conditions: up to two
+  sizes each time; not full eternity or shaped-to-fit; client pays postage; not if altered elsewhere; only for the original intended wearer.
+  Changed on templates, product pages (fye-pdx-assure, fye-pdx-ring, product.*.json), cart and llms.txt.
+- "our London workshop" everywhere, Birmingham removed (Assay Office mentions stay). Exceptions, "made to
+  order in the UK": bracelets, signet rings, plain wedding rings. So copy that says "every piece" does not
+  claim London; it names engagement and eternity rings.
+- Servicing: inspection and a clean are free for life; polishing, replating, repairs and postage are not.
+- One offer list on Home, the ring pages, Contact, blog and article (the older list and "Lifetime warranty*" are gone).
+- Bespoke making time is 2 to 5 weeks. Placeholder ring and moissanite have enquiry links; sample rings are
+  in person only; old gold and platinum at our discretion; valuations sent as a PDF with every ring.
+Ship: `./tools/fye push "Content review: resizing, workshop, servicing, offers"`.

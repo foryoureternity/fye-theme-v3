@@ -4392,3 +4392,11 @@ Ship: `./tools/fye push "Content review: resizing, workshop, servicing, offers"`
   plain mounts, where Gemex lists H Si £11.50 under the other grades. The ring opens and sells on the
   cheapest natural grade, as before. Hidden halos and rings without weights keep the W803 price test.
 Ship: `./tools/fye push "Hide diamond quality on plain mounts"`.
+
+## 22/12/2026: Natural diamond sourcing wording (Ed)
+- "Guaranteed conflict-free" removed from Diamond Education, Ethical Sourcing and Lab-Grown Diamonds, because the
+  Kimberley Process covers rough stones and rebel finance only. Use "sourced through the Kimberley Process" and
+  "Ask us about any stone and we'll tell you what is known about its origin". 49 natural diamond collections match.
+- fye-pdx-assure: the loose stone tile said "Traceable origin", now "Ask us about its origin". Loose Diamonds &
+  Gems: "Kimberley Process certified" is now "Sourced through the Kimberley Process".
+Ship: `./tools/fye push "Diamond sourcing wording"`.

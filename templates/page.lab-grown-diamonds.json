@@ -359,7 +359,7 @@
           "type": "qa",
           "settings": {
             "q": "Are lab-grown diamonds more ethical?",
-            "a": "<p>They avoid mining entirely, which for many people is the deciding factor. They are not automatically greener in every respect, because growing diamonds uses significant energy. All our natural diamonds are guaranteed conflict-free under the Kimberley Process. It is a personal judgement rather than a simple right answer.</p>"
+            "a": "<p>They avoid mining entirely, which for many people is the deciding factor. They are not automatically greener in every respect, because growing diamonds uses significant energy. All our natural diamonds are sourced through the Kimberley Process. It is a personal judgement rather than a simple right answer.</p>"
           }
         },
         "q6": {
@@ -459,7 +459,7 @@
           "settings": {
             "kicker": "Shop",
             "title": "Natural Diamonds",
-            "desc": "Kimberley Process certified, by shape and grade.",
+            "desc": "Sourced through the Kimberley Process, by shape and grade.",
             "cta": "Browse natural",
             "link": "/collections/natural-diamonds"
           }

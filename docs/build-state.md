@@ -4385,3 +4385,10 @@ Decided by Ed 22/12/2026; the approved sentences are in the project doc claude/s
 - Bespoke making time is 2 to 5 weeks. Placeholder ring and moissanite have enquiry links; sample rings are
   in person only; old gold and platinum at our discretion; valuations sent as a PDF with every ring.
 Ship: `./tools/fye push "Content review: resizing, workshop, servicing, offers"`.
+
+## 22/12/2026: Diamond quality choice hidden on plain mounts (Ed)
+- snippets/fye-pdx-ring.liquid: a plain-shouldered ring whose gemex total_diamond_weight equals its
+  centre_stone_weight has no set diamonds, so the grade picker goes regardless of price. Fixes the 364 new
+  plain mounts, where Gemex lists H Si £11.50 under the other grades. The ring opens and sells on the
+  cheapest natural grade, as before. Hidden halos and rings without weights keep the W803 price test.
+Ship: `./tools/fye push "Hide diamond quality on plain mounts"`.

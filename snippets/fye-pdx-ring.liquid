@@ -444,10 +444,24 @@
     AND tagged with plain shoulders (has_plain_shoulders, W480: the old
     `solitaire` + `plain shoulders` pair never matched the store's tags, so
     170 plain-shoulder solitaires showed a choice that changed nothing).
+
+    Or, on its own (Ed, 22/12/2026): a plain-shouldered ring whose total
+    diamond weight IS its centre stone has no set diamonds to grade, so the
+    choice goes whatever the prices say. Gemex lists H Si £11.50 under the
+    other grades on 364 such mounts. Rings with no weights on file, and
+    hidden halos (total above centre), still take the two tests.
   endcomment
+  assign no_set_stones = false
+  if has_plain_shoulders
+    assign w_centre = gx.centre_stone_weight | append: '' | times: 1.0
+    assign w_total = gx.total_diamond_weight | append: '' | times: 1.0
+    if w_centre > 0 and w_centre == w_total
+      assign no_set_stones = true
+    endif
+  endif
   assign hide_quality = false
   if quality_opt != nil
-    if quality_opt.values.size < 2
+    if quality_opt.values.size < 2 or no_set_stones
       assign hide_quality = true
     elsif has_plain_shoulders
       assign flat = true

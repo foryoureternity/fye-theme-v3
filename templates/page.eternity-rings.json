@@ -21,7 +21,7 @@
         "logo_width": 250,
         "heading": "Eternity rings by",
         "heading_style": "sentence",
-        "subheading": "Half and full eternity rings in platinum or gold, claw, channel or bar set with diamonds, sapphires, rubies or emeralds, made to order in our London workshop and sized to sit beside your other rings.",
+        "subheading": "Half and full eternity rings in platinum or gold, claw, grain, channel, bar or rub-over set with diamonds, sapphires, rubies or emeralds, made to order in our London workshop and sized to sit beside your other rings.",
         "button_label": "View our eternity rings",
         "button_link": "shopify://collections/eternity-rings",
         "button2_label": "Eternity ring guide",
@@ -112,7 +112,7 @@
           "type": "shipping",
           "settings": {
             "illustration": "rings",
-            "text": "<p>Matching wedding rings</p>"
+            "text": "<p>Made to sit beside your other rings</p>"
           }
         },
         "shipping_UJihwF": {

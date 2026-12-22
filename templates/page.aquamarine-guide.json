@@ -714,7 +714,7 @@
         "t2": {
           "type": "term",
           "settings": {
-            "heading": "Santa Maria Afriçana",
+            "heading": "Santa Maria Africana",
             "body": "<p>Deep blue material of comparable saturation from African deposits, chiefly Mozambique. The name borrows the Brazilian reputation and, like the original, describes a colour rather than a mine.</p>"
           }
         },
@@ -819,7 +819,7 @@
         "r5": {
           "type": "row",
           "settings": {
-            "cells": "Mozambique | Deep saturated blue | Most material sold as Santa Maria Afriçana comes from here"
+            "cells": "Mozambique | Deep saturated blue | Most material sold as Santa Maria Africana comes from here"
           }
         },
         "r6": {
@@ -1088,7 +1088,7 @@
         "q5": {
           "type": "qa",
           "settings": {
-            "q": "So is Santa Maria Afriçana from Brazil?",
+            "q": "So is Santa Maria Africana from Brazil?",
             "a": "<p>No. It refers to deep blue aquamarine from African sources, principally Mozambique, described by reference to the Brazilian colour. A colour name that happens to contain a place name, which is a fair summary of most aquamarine terminology.</p>"
           }
         },

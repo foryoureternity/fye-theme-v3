@@ -4355,3 +4355,19 @@ Ship: `./tools/fye ship "Signet rings hub: drop cast and die-struck sections, sp
   unused.
 - node --check fye-ui.js passes; validator clean.
 Ship: `./tools/fye ship "Signets: artwork upload for motif and seal engraving"`.
+
+## 22/12/2026: Content review, stage 1 live faults
+Plan and approved wording: project docs claude/content-review-action-plan.md and claude/site-facts-sheet.md.
+- footer-group.json: policy_menu was blank, now footer-legal (Terms, Privacy, Cookies, Affiliate Programme).
+- header-group.json: "All 25 Cuts" and "Gemset" labels, the gemstone guide card opens the guide, and the
+  Wedding and Eternity panels use mega-signet-rings-guide (size, metal, care) in place of mega-jewellery,
+  which offered "Find the Perfect Engagement Ring". That menu is now shared by three panels.
+- mm-guide-card: "Download PDF" is now "Read the guide", because every caller passes the online guide.
+- mm-stones: new 'gemstones' set. header-bottom uses it when tab 2's view-all is /collections/gemstones;
+  the stones there used to lead to engagement rings. No schema change.
+- Five guide pages: consultation link added to "Talk It Through With Us".
+- Interest-free payment removed from Budget and Proposing in Secret (no finance is offered).
+- fye-affiliate-terms v1.4: registered office corrected, drafting label removed.
+- Copy leftovers: Baguette note, Africana, Wedding Rings links and guide name, Eternity Rings list and
+  settings, em dashes on the ring finder and wishlist.
+Ship: `./tools/fye push "Content review stage 1"`.

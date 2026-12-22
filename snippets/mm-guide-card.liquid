@@ -12,6 +12,9 @@
   Blurbs default from live's own guide cards when the caller passes none, so
   the panels read correctly before the section blocks gain a blurb setting.
   Pass `blurb` explicitly to override.
+
+  22/12/2026: the link label was 'Download PDF' with a download icon, but every
+  caller passes the online guide page, so it now says what it does.
 {%- endcomment -%}
 {%- if title != blank -%}
   {%- liquid
@@ -44,8 +47,8 @@
       {%- endif -%}
       {%- if link != blank -%}
         <a class="mm__card-dl" href="{{ link }}">
-          {% render 'icon', name: 'download', size: 16 %}
-          <span>{{ pdf_label | default: 'Download PDF' }}</span>
+          {% render 'icon', name: 'arrow-right', size: 16 %}
+          <span>{{ pdf_label | default: 'Read the guide' }}</span>
         </a>
       {%- endif -%}
     </div>

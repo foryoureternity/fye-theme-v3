@@ -139,8 +139,8 @@
         "c5": {
           "type": "item",
           "settings": {
-            "label": "Payment options",
-            "note": "We offer transparent, interest-free payment on most rings. Ask before you narrow the budget."
+            "label": "How payment works",
+            "note": "Rings are paid for when you order. Bespoke work starts with a 50% deposit, with the balance before we send it."
           }
         },
         "c6": {
@@ -259,8 +259,8 @@
         "q2": {
           "type": "qa",
           "settings": {
-            "q": "Do you offer payment plans?",
-            "a": "<p>Yes. We offer transparent, interest-free payment options on most rings. Tell us the budget you are working to and we will show you what is possible across it.</p>"
+            "q": "How does payment work?",
+            "a": "<p>Rings from the collection are paid for when you order. Bespoke work starts with a 50% deposit, with the balance before we send the ring. Tell us the budget you are working to and we will show you what is possible across it.</p>"
           }
         },
         "q3": {

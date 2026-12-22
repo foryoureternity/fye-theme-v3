@@ -92,8 +92,8 @@
         "heading": "Two wedding ring guides",
         "body": "<p>One for plain bands: profiles, metals, widths and sizing. One for diamond and gem-set rings: settings, stone choices and how they wear alongside an engagement ring. Read online or take the free PDFs.</p>",
         "covers_layout": "side",
-        "cover2_alt": "The Diamond & Gem-Set Wedding Ring Guide",
-        "cover2_caption": "The Diamond & Gem-Set Guide"
+        "cover2_alt": "The Diamond and Gemstone Wedding Ring Guide",
+        "cover2_caption": "The Diamond and Gemstone Wedding Ring Guide"
       }
     },
     "shipping_why_wed": {
@@ -206,7 +206,7 @@
           "type": "accor_item",
           "settings": {
             "title": "Which wedding ring profile is the most comfortable?",
-            "content": "<p>Court, rounded on the inside and the outside, is the most popular for that reason: it slides over the knuckle and does not catch. D-shape is flat inside and domed outside, slimmer on the finger. Flat and flat court are more modern and suit wider rings. Our Plain Wedding Ring Guide shows all nine in cross-section.</p>"
+            "content": "<p>Court, rounded on the inside and the outside, is the most popular for that reason: it slides over the knuckle and does not catch. D-shape is flat inside and domed outside, slimmer on the finger. Flat and flat court are more modern and suit wider rings. Our <a href=\"/pages/ring-profiles-and-widths\">guide to profiles, width and feel</a> shows all nine in cross-section.</p>"
           }
         },
         "q2": {
@@ -248,7 +248,7 @@
           "type": "accor_item",
           "settings": {
             "title": "Can you engrave our wedding rings?",
-            "content": "<p>Yes: initials, a date, a short phrase or a signature on the inside of the band. We send a proof before anything is engraved, and hand engraving adds about a week. See our ring engraving page for the options.</p>"
+            "content": "<p>Yes: initials, a date, a short phrase or a signature on the inside of the band. We send a proof before anything is engraved, and hand engraving adds about a week. See our <a href=\"/pages/ring-engraving\">ring engraving page</a> for the options.</p>"
           }
         },
         "q8": {
@@ -444,7 +444,7 @@
         "col1_width": 0,
         "narrow": true,
         "band": "white",
-        "note": "Full detail is in the Plain Wedding Ring Guide."
+        "note": "Full detail is in <a href=\"/pages/plain-wedding-ring-guide\">The Plain Wedding Ring Guide</a>."
       }
     },
     "metal_wed": {
@@ -496,7 +496,7 @@
         "col1_width": 0,
         "narrow": true,
         "band": "ivory",
-        "note": "The full comparison is in our Find the Right Metal guide."
+        "note": "The full comparison is in our guide to <a href=\"/pages/find-the-right-metal\">finding the right metal</a>."
       }
     }
   },

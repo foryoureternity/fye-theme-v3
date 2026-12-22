@@ -1,7 +1,9 @@
 {%- comment -%}
   mm-stones — the coloured-stone grid. Seventeen stones, live's order.
 
-  Params: set ('engagement' | 'wedding' | 'eternity'), label, all_url, all_label.
+  Params: set ('engagement' | 'wedding' | 'eternity' | 'gemstones'), label,
+  all_url, all_label. 'gemstones' (22/12/2026) leads to the loose stone
+  collections, for the Gemstones tab.
 
   Handles per set. Engagement has a collection per stone. Eternity has five
   (ruby, sapphire, pink sapphire, emerald, black diamond) and wedding shares
@@ -27,6 +29,10 @@
 
   if set == 'engagement'
     assign urls = 'ruby-engagement-rings,sapphire-engagement-rings,pink-sapphire-engagement-rings,yellow-sapphire-engagement-rings,emerald-engagement-rings,tanzanite-engagement-rings,aquamarine-engagement-rings,morganite-engagement-rings,peridot-engagement-rings,amethyst-engagement-rings,garnet-engagement-rings,citrine-engagement-rings,blue-topaz-engagement-rings,opal-engagement-rings,fire-opal-engagement-rings,pink-tourmaline-engagement-rings,-' | split: ','
+  elsif set == 'gemstones'
+    assign names = 'Ruby,Sapphire,Emerald,Tanzanite,Aquamarine,Morganite,Peridot,Amethyst,Garnet,Citrine,Topaz,Tourmaline,Spinel,Alexandrite,Opal' | split: ','
+    assign hexes = '#9E2B2B,#1F4E79,#1E7A4C,#5B5AA0,#8FC7D8,#E3ADA6,#94A83E,#7E5AA2,#8B2E2E,#E0A33E,#4E93C4,#D9629B,#C0395B,#3F7F6E,#EAE6D9' | split: ','
+    assign urls = 'ruby-gemstones,sapphire-gemstones,emerald-gemstones,tanzanite-gemstones,aquamarine-gemstones,morganite-gemstones,peridot-gemstones,amethyst-gemstones,garnet-gemstones,citrine-gemstones,topaz-gemstones,tourmaline-gemstones,spinel-gemstones,alexandrite-gemstones,opal-gemstones' | split: ','
   else
     assign urls = 'eternity-ruby,eternity-sapphire,pink-sapphire-eternity-rings,-,eternity-emerald,-,-,-,-,-,-,-,-,-,-,-,black-diamond-eternity-rings' | split: ','
   endif

@@ -85,11 +85,11 @@
             "guide1_blurb": "",
             "guide1_link": "/pages/plain-wedding-ring-guide",
             "guide2_cover": "https://foryoureternity.com/cdn/shop/files/Diamond_Ring_Guide.png?v=1783603372&width=300",
-            "guide2_title": "The Diamond & Gemset Wedding Ring Guide",
+            "guide2_title": "The Diamond & Gemstone Wedding Ring Guide",
             "guide2_blurb": "",
             "guide2_link": "/pages/diamond-gemstone-wedding-ring-guide",
             "edu_menu": "mega-edu",
-            "jewel_menu": "mega-jewellery",
+            "jewel_menu": "mega-signet-rings-guide",
             "shape_set": "wedding",
             "shapes_first": true,
             "stone_set": "wedding",
@@ -97,7 +97,7 @@
             "stone_all_label": "View All Coloured Stone Rings",
             "show_cuts": false,
             "edu_label": "Diamond Education",
-            "jewel_label": "Jewellery Guide",
+            "jewel_label": "Size, Metal & Care",
             "tab2_label": "",
             "side_note": "",
             "feature_label": "Shaped to Fit",
@@ -129,7 +129,7 @@
             "guide1_blurb": "",
             "guide1_link": "/pages/eternity-ring-guide",
             "edu_menu": "mega-edu",
-            "jewel_menu": "mega-jewellery",
+            "jewel_menu": "mega-signet-rings-guide",
             "shape_set": "eternity",
             "shapes_first": false,
             "stone_set": "eternity",
@@ -141,7 +141,7 @@
             "guide2_blurb": "",
             "guide2_link": "",
             "edu_label": "Diamond Education",
-            "jewel_label": "Jewellery Guide",
+            "jewel_label": "Size, Metal & Care",
             "tab2_label": "",
             "side_note": ""
           }
@@ -163,7 +163,7 @@
             "guide1_cover": "https://foryoureternity.com/cdn/shop/files/diamond-and-gemstone-guide-cover.png?v=1786408513&width=300",
             "guide1_title": "The Diamond & Gemstone Guide",
             "guide1_blurb": "",
-            "guide1_link": "/pages/downloadable-guides",
+            "guide1_link": "/pages/diamond-and-gemstone-guide",
             "edu_menu": "mega-learn",
             "edu_label": "Learn",
             "jewel_menu": "",
@@ -177,7 +177,7 @@
             "shapes_first": false,
             "stone_set": "",
             "show_cuts": true,
-            "cuts_label": "Shop by Shape: All 25 Cuts",
+            "cuts_label": "Shop by Shape",
             "tab2_stone_set": "engagement",
             "tab2_stone_label": "Shop by Stone",
             "tab2_stone_all_url": "/collections/gemstones",
@@ -235,7 +235,7 @@
             "edu_menu": "mega-bracelets-edu",
             "edu_label": "Diamond Education",
             "jewel_menu": "mega-bracelets-guide",
-            "jewel_label": "Jewellery Guide"
+            "jewel_label": "Metal & Care"
           }
         },
         "jtype_signets": {
@@ -253,7 +253,7 @@
             "all_url": "/collections/signet-rings",
             "edu_label": "Diamond Education",
             "jewel_menu": "mega-signet-rings-guide",
-            "jewel_label": "Jewellery Guide"
+            "jewel_label": "Size, Metal & Care"
           }
         }
       },

@@ -311,8 +311,19 @@
                             </div>
                           {%- endfor -%}
                         </div>
+                        {%- comment -%}
+                          22/12/2026: under a "loose gemstones" heading each stone must lead
+                          to loose stones, not to engagement rings. Decided from the view-all
+                          link so no schema option changes.
+                        {%- endcomment -%}
+                        {%- liquid
+                          assign t2_set = b.tab2_stone_set
+                          if b.tab2_stone_all_url == '/collections/gemstones'
+                            assign t2_set = 'gemstones'
+                          endif
+                        -%}
                         {%- render 'mm-stones',
-                            set: b.tab2_stone_set,
+                            set: t2_set,
                             label: b.tab2_stone_label,
                             all_url: b.tab2_stone_all_url,
                             all_label: b.tab2_stone_all_label -%}

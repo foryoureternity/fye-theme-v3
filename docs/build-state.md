@@ -4424,3 +4424,16 @@ confirmation and "If origin matters to you, tell us...", and no longer promises 
 "Both are real diamonds" on Lab-Grown Diamonds is now "Both are diamond. One formed in the earth, the other was grown in a laboratory".
 Edward kept "ethically sourced", "responsibly sourced" and the recycled metals wording as they are.
 Ship: `./tools/fye push "Sourcing statements after supplier audit"`.
+
+## 22/12/2026: Content review, shared parts of the site (Ed)
+- snippets/fye-chapter-exits (new), rendered by fye-chapter-nav under previous and next: matching collection, range
+  page, free consultation. The link table is in the snippet, one line per page handle.
+- fye-chapter-nav: 12 shared chapters now open under the guide whose PDF they offer (`prefer`). ?guide= still wins.
+- Buttons that say "Book a free consultation" go to /pages/london-consultation, which now opens with a "See available
+  times" band linking to the Google diary. Not embedded: Google would set cookies before consent, and the
+  book_consultation click event reads the diary link. "Contact us" buttons keep the popup, and the header, contact
+  page, popup and product pages keep the direct diary link (Ed, 25/09/2026 and 22/12/2026).
+- Names: The Ring Curator (was Ring Matchmaker and Design Your Own Ring; URL unchanged), Past Pieces (was Gallery),
+  Guides & Advice, The Diamond and Gemstone Wedding Ring Guide. The popup's email subject is unchanged on purpose.
+- Phone shown as 020 8178 6687. Same number, dialled the same.
+Ship: `./tools/fye push "Guide chapter links, consultation buttons and names"`.

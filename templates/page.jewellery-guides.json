@@ -13,7 +13,7 @@
       "type": "heading-template",
       "blocks": {
         "crumbs": { "type": "3", "settings": {} },
-        "title": { "type": "1", "settings": { "heading": "Ring, Jewellery and Gemstone Educational Guides" } },
+        "title": { "type": "1", "settings": { "heading": "Guides & Advice" } },
         "sub": {
           "type": "2",
           "settings": {
@@ -101,7 +101,7 @@
     "cta": {
       "type": "fye-consultation",
       "blocks": {
-        "phone": { "type": "contact", "settings": { "type": "phone", "label": "0208 178 6687", "link": "tel:+442081786687" } },
+        "phone": { "type": "contact", "settings": { "type": "phone", "label": "020 8178 6687", "link": "tel:+442081786687" } },
         "email": { "type": "contact", "settings": { "type": "email", "label": "enquiries@foryoureternity.com", "link": "mailto:enquiries@foryoureternity.com" } },
         "whatsapp": { "type": "contact", "settings": { "type": "whatsapp", "label": "WhatsApp", "link": "https://wa.me/447840042922" } }
       },

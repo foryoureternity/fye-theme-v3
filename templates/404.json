@@ -26,7 +26,7 @@
         },
         "l_gallery": {
           "type": "link",
-          "settings": { "label": "The gallery", "url": "shopify://pages/jewellery-gallery" }
+          "settings": { "label": "Past pieces", "url": "shopify://pages/jewellery-gallery" }
         },
         "l_guides": {
           "type": "link",

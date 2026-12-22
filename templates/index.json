@@ -25,7 +25,7 @@
         "button_label": "Shop all jewellery",
         "button_link": "shopify://collections/all",
         "button2_label": "Book a free consultation",
-        "button2_link": "/pages/contact-us#popup-contact",
+        "button2_link": "/pages/london-consultation",
         "link_label": "",
         "link_url": "",
         "align": "left",
@@ -396,7 +396,7 @@
         "tile_2"
       ],
       "settings": {
-        "eyebrow": "Ring Matchmaker",
+        "eyebrow": "The Ring Curator",
         "heading": "Find or design your perfect ring",
         "intro": "Answer a few questions and we will show you the rings that match, or start a design with us instead.",
         "page_url": "",
@@ -589,7 +589,7 @@
         "eyebrow": "From our workshop",
         "heading": "<p>Pieces we've <br/>already made</p>",
         "body": "<p>Engagement rings, wedding pairs and pendants we've made for our clients: some chosen from our collections, some designed from scratch, most somewhere in between. Use the gallery to see what's possible, then tell us where you'd like to start.</p>",
-        "cta_label": "View the gallery",
+        "cta_label": "See our past pieces",
         "cta_link": "shopify://pages/jewellery-gallery",
         "rotate_seconds": 5,
         "ground": "white"
@@ -642,7 +642,7 @@
           "settings": {
             "show": true,
             "cover": "shopify://shop_images/Diamond_Ring_Guide.png",
-            "title": "The Diamond Wedding Ring Guide",
+            "title": "The Diamond and Gemstone Wedding Ring Guide",
             "blurb": "Eternity rings, setting styles, shaped-to-fit bands and everyday wear.",
             "klaviyo_form_id": "Rch5bG",
             "file_url": ""
@@ -714,7 +714,7 @@
           "type": "contact",
           "settings": {
             "type": "phone",
-            "label": "0208 178 6687",
+            "label": "020 8178 6687",
             "link": ""
           }
         },
@@ -801,7 +801,7 @@
           "type": "cta",
           "settings": {
             "label": "Book a free consultation",
-            "link": "/pages/contact-us#popup-contact",
+            "link": "/pages/london-consultation",
             "style": "btn"
           }
         }

@@ -19,13 +19,13 @@
         "title": {
           "type": "1",
           "settings": {
-            "heading": "Find or Design Your Perfect Ring"
+            "heading": "The Ring Curator"
           }
         },
         "sub": {
           "type": "2",
           "settings": {
-            "content": "<p>Answer a few questions and we will show you the rings that match, or design one with you. Skip anything you would rather leave open.</p>"
+            "content": "<p>Find or design your perfect ring. Answer a few questions and we will show you the rings that match, or design one with you. Skip anything you would rather leave open.</p>"
           }
         }
       },

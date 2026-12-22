@@ -64,7 +64,7 @@
   comment
     ── Speak to us: numbers as read, links derived (as fye-popups does) ──
   endcomment
-  assign phone = s.pdx_phone | default: '0208 178 6687'
+  assign phone = s.pdx_phone | default: '020 8178 6687'
   assign mobile = s.pdx_whatsapp | default: '07840 042922'
   assign tel = phone | remove: ' '
   assign tel_first = tel | slice: 0

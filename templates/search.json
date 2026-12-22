@@ -41,7 +41,7 @@
         },
         "sugg_gallery": {
           "type": "suggestion",
-          "settings": { "label": "The gallery", "url": "shopify://pages/jewellery-gallery" }
+          "settings": { "label": "Past pieces", "url": "shopify://pages/jewellery-gallery" }
         },
         "sugg_contact": {
           "type": "suggestion",

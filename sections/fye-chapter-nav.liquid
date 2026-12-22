@@ -69,6 +69,26 @@
 
   assign here = page.handle
   assign found_any = false
+
+  comment
+    DEFAULT GUIDE (22/12/2026). A chapter shared by several guides opens under
+    the guide whose PDF it offers at the foot of the page, not simply the first
+    list it appears in. Chapters not named here belong to one guide only, or
+    already matched. ?guide= still wins in the browser.
+  endcomment
+  assign prefer = ''
+  case here
+    when 'diamond-4cs', 'diamond-shapes', 'lab-grown-diamonds', 'gemstone-education', 'heirloom-stones'
+      assign prefer = 'dg-master'
+    when 'find-the-right-metal'
+      assign prefer = 'plain-wedding'
+    when 'wedding-band-pairing', 'shaped-to-fit-rings'
+      assign prefer = 'dg-wedding'
+    when 'stone-settings', 'eternity-ring-coverage', 'stone-layout'
+      assign prefer = 'eternity'
+    when 'ring-care-servicing'
+      assign prefer = 'care'
+  endcase
   assign nav_json = ''
 -%}
 
@@ -142,6 +162,8 @@
         assign nav_json = nav_json | append: ',' | append: entry
       else
         assign nav_json = entry
+      endif
+      if found_any == false or gk == prefer
         assign d_gk = gk
         assign d_name = gname
         assign d_url = gurl
@@ -193,6 +215,7 @@
               {%- render 'icon', name: 'arrow-right', class: 'icon--sm' -%}
             </a>
           </div>
+          {%- render 'fye-chapter-exits', handle: here -%}
         {%- endif -%}
 
         {%- comment -%}
@@ -281,6 +304,15 @@
 }
 .fye .chnav__ttl { font-size: var(--fs-small); line-height: 1.35; overflow-wrap: anywhere; }
 
+/* Three ways out, under previous and next (snippets/fye-chapter-exits). */
+.fye .chnav__exits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s4);
+  margin-top: var(--s4);
+}
+.fye .chnav__exit { justify-content: space-between; }
+
 .fye .chnav__toc { margin-top: var(--s5); padding-top: var(--s4); border-top: var(--hairline); }
 .fye .chnav__tocsum {
   display: flex;
@@ -319,7 +351,7 @@
 .fye .chnav__toclist a:hover { color: var(--sage); }
 
 @media (max-width: 560px) {
-  .fye .chnav__pn { grid-template-columns: 1fr; }
+  .fye .chnav__pn, .fye .chnav__exits { grid-template-columns: 1fr; }
   .fye .chnav__link--next { flex-direction: row-reverse; justify-content: flex-start; text-align: left; }
   .fye .chnav__toclist { columns: 1; }
 }

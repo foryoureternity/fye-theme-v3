@@ -10,7 +10,7 @@
         "title": {
           "type": "1",
           "settings": {
-            "heading": "Engagement Ring Consultations in London"
+            "heading": "Ring and Jewellery Consultations in London"
           }
         },
         "sub": {
@@ -31,6 +31,39 @@
         "overlay": 32,
         "content_align": "t4s-text-center",
         "heading_fullwidth": false
+      }
+    },
+    "book_top": {
+      "type": "fye-consultation",
+      "blocks": {
+        "phone": {
+          "type": "contact",
+          "settings": {
+            "type": "phone",
+            "label": "020 8178 6687",
+            "link": "tel:+442081786687"
+          }
+        },
+        "whatsapp": {
+          "type": "contact",
+          "settings": {
+            "type": "whatsapp",
+            "label": "WhatsApp",
+            "link": "https://wa.me/447840042922"
+          }
+        }
+      },
+      "block_order": [
+        "phone",
+        "whatsapp"
+      ],
+      "settings": {
+        "band": "teal",
+        "eyebrow": "Free, No Obligation",
+        "heading": "Choose a Time That Suits You",
+        "lead": "Pick a slot in our calendar for a face-to-face meeting in London, a video call or a phone call. We help with engagement, wedding and eternity rings, bracelets, signet rings, bespoke pieces and remodelling.",
+        "btn_label": "See available times",
+        "btn_link": "https://calendar.app.google/UKFkGvMLzAYEviqy8"
       }
     },
     "intro": {
@@ -78,7 +111,7 @@
           "type": "term",
           "settings": {
             "heading": "Design",
-            "body": "<p>For a bespoke piece we prepare a 3D render so you can see the ring from every angle. Changes are free, and we keep refining until it is right.</p>",
+            "body": "<p>For a bespoke piece we prepare a 3D render so you can see it from every angle. Changes are free, and we keep refining until it is right.</p>",
             "number": "04",
             "meta": "5 to 10 working days"
           }
@@ -87,7 +120,7 @@
           "type": "term",
           "settings": {
             "heading": "Making and handover",
-            "body": "<p>Once the design is confirmed, making takes 2 to 5 weeks depending on the job. The finished ring comes by fully insured courier, or we can arrange to hand it to you in person.</p>",
+            "body": "<p>Once the design is confirmed, making takes 2 to 5 weeks depending on the job. The finished piece comes by fully insured courier, or we can arrange to hand it to you in person.</p>",
             "number": "05",
             "meta": "2 to 5 weeks"
           }
@@ -107,7 +140,7 @@
         "narrow": false,
         "show_head": true,
         "eyebrow": "How It Works",
-        "heading": "From First Call to Finished Ring",
+        "heading": "From First Call to Finished Piece",
         "intro": "",
         "note": ""
       }
@@ -253,7 +286,7 @@
           "type": "contact",
           "settings": {
             "type": "phone",
-            "label": "0208 178 6687",
+            "label": "020 8178 6687",
             "link": "tel:+442081786687"
           }
         },
@@ -284,8 +317,10 @@
         "eyebrow": "Free and Personal",
         "heading": "Book Your Consultation",
         "lead": "Pick a time that suits you, face to face in London or online. There is no charge and no obligation.",
-        "btn_label": "Contact us",
-        "btn_link": "/pages/contact-us#popup-contact"
+        "btn_label": "See available times",
+        "btn_link": "https://calendar.app.google/UKFkGvMLzAYEviqy8",
+        "btn2_label": "Contact us",
+        "btn2_link": "/pages/contact-us#popup-contact"
       }
     },
     "related": {
@@ -348,6 +383,7 @@
   },
   "order": [
     "heading",
+    "book_top",
     "intro",
     "steps",
     "ways",

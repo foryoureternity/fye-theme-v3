@@ -221,7 +221,7 @@
     "cta": {
       "type": "fye-consultation",
       "blocks": {
-        "contact_phone": { "type": "contact", "settings": { "type": "phone", "label": "0208 178 6687" } },
+        "contact_phone": { "type": "contact", "settings": { "type": "phone", "label": "020 8178 6687" } },
         "contact_email": { "type": "contact", "settings": { "type": "email", "label": "enquiries@foryoureternity.com" } },
         "contact_whatsapp": {
           "type": "contact",

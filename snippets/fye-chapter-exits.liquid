@@ -1,0 +1,107 @@
+{%- comment -%}
+  fye-chapter-exits: three ways out at the foot of every guide chapter
+  (content review, 22/12/2026). The matching collection, the range page, and
+  a free consultation. Rendered by fye-chapter-nav under previous and next,
+  so it sits directly above the PDF offer.
+
+  THE LINKS LIVE IN THIS FILE, one line per page handle:
+      shop title | shop url | range key
+  Range keys: eng, wed, ete, stone. A handle that is not listed falls back to
+  all engagement rings, so a new chapter is never a dead end.
+
+  Parameter: handle, the page handle, passed in by the section.
+{%- endcomment -%}
+{%- liquid
+  case handle
+    when 'engagement-ring-budget', 'engagement-ring-style', 'engagement-ring-mistakes', 'find-your-ring-size', 'create-your-own-ring', 'ring-care-servicing'
+      assign x = 'All Engagement Rings|/collections/engagement-rings|eng'
+    when 'engagement-ring-styles', 'proposing-in-secret', 'heirloom-stones'
+      assign x = 'Solitaire Engagement Rings|/collections/solitaire|eng'
+    when 'diamond-4cs', 'diamond-certification'
+      assign x = 'Loose Diamonds|/collections/loose-diamonds|eng'
+    when 'diamond-education', 'diamond-shapes'
+      assign x = 'Diamond Engagement Rings|/collections/diamond-engagement-rings|stone'
+    when 'lab-grown-diamonds'
+      assign x = 'Lab-Grown Diamonds|/collections/lab-diamonds|eng'
+    when 'ethical-sourcing'
+      assign x = 'Natural Diamonds|/collections/natural-diamonds|eng'
+    when 'fancy-diamonds'
+      assign x = 'Fancy Coloured Diamonds|/collections/fancy-diamonds|stone'
+    when 'fancy-lab-diamonds'
+      assign x = 'Lab-Grown Fancy Diamonds|/collections/fancy-lab-grown-diamonds|stone'
+    when 'diamond-alternatives', 'gemstone-durability'
+      assign x = 'Coloured Stone Engagement Rings|/collections/coloured-engagement-ring|stone'
+    when 'gemstone-education', 'other-gemstones', 'birthstones'
+      assign x = 'Coloured Stone Rings|/collections/coloured-stone-rings|stone'
+    when 'gemstone-treatments'
+      assign x = 'Loose Gemstones|/collections/gemstones|stone'
+    when 'sapphire-guide', 'ring-care-gemstones'
+      assign x = 'Sapphire Engagement Rings|/collections/sapphire-engagement-rings|stone'
+    when 'ruby-guide'
+      assign x = 'Ruby Engagement Rings|/collections/ruby-engagement-rings|stone'
+    when 'emerald-guide'
+      assign x = 'Emerald Engagement Rings|/collections/emerald-engagement-rings|stone'
+    when 'aquamarine-guide'
+      assign x = 'Aquamarine Engagement Rings|/collections/aquamarine-engagement-rings|stone'
+    when 'tanzanite-guide'
+      assign x = 'Tanzanite Engagement Rings|/collections/tanzanite-engagement-rings|stone'
+    when 'morganite-guide'
+      assign x = 'Morganite Engagement Rings|/collections/morganite-engagement-rings|stone'
+    when 'opal-guide'
+      assign x = 'Opal Engagement Rings|/collections/opal-engagement-rings|stone'
+    when 'ring-profiles-and-widths', 'find-the-right-metal', 'ring-finishes', 'ring-care-everyday'
+      assign x = 'Plain Wedding Rings|/collections/plain-wedding-rings|wed'
+    when 'ring-care-metals'
+      assign x = 'Platinum Wedding Rings|/collections/platinum|wed'
+    when 'ring-engraving'
+      assign x = 'Signet Rings|/collections/signet-rings|wed'
+    when 'matched-or-independent', 'ring-care-fit'
+      assign x = 'All Wedding Rings|/collections/wedding-rings|wed'
+    when 'wedding-band-pairing'
+      assign x = 'Engagement Match Wedding Rings|/collections/engagement-match|wed'
+    when 'shaped-to-fit-rings'
+      assign x = 'Diamond Wedding Rings|/collections/diamond-wedding-rings|wed'
+    when 'stone-settings', 'eternity-ring-stacking', 'ring-care-storage'
+      assign x = 'All Eternity Rings|/collections/eternity-rings|ete'
+    when 'eternity-ring-coverage'
+      assign x = 'Half Eternity Rings|/collections/half-eternity|ete'
+    when 'stone-layout'
+      assign x = 'Diamond Eternity Rings|/collections/eternity-diamond|ete'
+    when 'ring-care-when-to-remove', 'ring-care-settings'
+      assign x = 'Bezel-Set Engagement Rings|/collections/bezel-set|eng'
+    when 'ring-care-cleaning'
+      assign x = 'Diamond Engagement Rings|/collections/diamond-engagement-rings|eng'
+    else
+      assign x = 'All Engagement Rings|/collections/engagement-rings|eng'
+  endcase
+  assign x = x | split: '|'
+
+  case x[2]
+    when 'wed'
+      assign range_t = 'Our Wedding Rings'
+      assign range_h = '/pages/wedding-rings'
+    when 'ete'
+      assign range_t = 'Our Eternity Rings'
+      assign range_h = '/pages/eternity-rings'
+    when 'stone'
+      assign range_t = 'Diamonds and Gemstones'
+      assign range_h = '/pages/loose-diamonds-gems'
+    else
+      assign range_t = 'Our Engagement Rings'
+      assign range_h = '/pages/engagement-rings'
+  endcase
+-%}
+<nav class="chnav__exits" aria-label="Where to go next">
+  <a class="chnav__link chnav__exit" href="{{ x[1] }}">
+    <span><span class="chnav__lbl">Shop</span><span class="chnav__ttl">{{ x[0] }}</span></span>
+    {%- render 'icon', name: 'arrow-right', class: 'icon--sm' -%}
+  </a>
+  <a class="chnav__link chnav__exit" href="{{ range_h }}">
+    <span><span class="chnav__lbl">About the range</span><span class="chnav__ttl">{{ range_t }}</span></span>
+    {%- render 'icon', name: 'arrow-right', class: 'icon--sm' -%}
+  </a>
+  <a class="chnav__link chnav__exit" href="/pages/london-consultation">
+    <span><span class="chnav__lbl">Talk to us</span><span class="chnav__ttl">Book a free consultation</span></span>
+    {%- render 'icon', name: 'arrow-right', class: 'icon--sm' -%}
+  </a>
+</nav>

@@ -261,7 +261,7 @@
         "btn_build": {
           "type": "button",
           "settings": {
-            "label": "Use the Ring Matchmaker",
+            "label": "Use the Ring Curator",
             "link": "/pages/design-your-own-ring?j=eng",
             "style": "btn"
           }
@@ -486,7 +486,7 @@
           "type": "accor_item",
           "settings": {
             "title": "Can I design my own engagement ring?",
-            "content": "<p>Yes, two ways. The Ring Matchmaker narrows our collection to the rings that fit what you describe. A bespoke commission starts with a conversation, then a CAD design you approve before anything is made, guided personally by our founder.</p>"
+            "content": "<p>Yes, two ways. The Ring Curator narrows our collection to the rings that fit what you describe. A bespoke commission starts with a conversation, then a CAD design you approve before anything is made, guided personally by our founder.</p>"
           }
         }
       },
@@ -529,7 +529,7 @@
           "type": "contact",
           "settings": {
             "type": "phone",
-            "label": "0208 178 6687"
+            "label": "020 8178 6687"
           }
         },
         "contact_email": {
@@ -594,7 +594,7 @@
           "type": "card",
           "settings": {
             "heading": "Design it with us",
-            "body": "<p>A bespoke ring, from sketch to CAD to the finished piece. <a href=\"/pages/design-your-own-ring?j=eng\">Use the Ring Matchmaker</a>.</p>"
+            "body": "<p>A bespoke ring, from sketch to CAD to the finished piece. <a href=\"/pages/design-your-own-ring?j=eng\">Use the Ring Curator</a>.</p>"
           }
         }
       },

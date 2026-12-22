@@ -170,7 +170,7 @@
           "type": "button",
           "settings": {
             "label": "Book a free consultation",
-            "link": "/pages/contact-us#popup-contact",
+            "link": "/pages/london-consultation",
             "style": "btn"
           }
         }
@@ -284,7 +284,7 @@
           "type": "contact",
           "settings": {
             "type": "phone",
-            "label": "0208 178 6687"
+            "label": "020 8178 6687"
           }
         },
         "contact_email": {
@@ -314,7 +314,7 @@
         "heading": "Still unsure where to start?",
         "lead": "Book a free consultation in person across London, or by video, phone or WhatsApp.",
         "btn_label": "Book a free consultation",
-        "btn_link": "/pages/contact-us#popup-contact"
+        "btn_link": "/pages/london-consultation"
       }
     }
   },

@@ -334,7 +334,7 @@
           "settings": {
             "show": true,
             "cover": "shopify://shop_images/Diamond_Ring_Guide.png",
-            "title": "The Diamond Wedding Ring Guide",
+            "title": "The Diamond and Gemstone Wedding Ring Guide",
             "blurb": "Eternity rings, setting styles, shaped-to-fit bands and everyday wear.",
             "klaviyo_form_id": "Rch5bG"
           }
@@ -423,7 +423,7 @@
         "eyebrow": "From our workshop",
         "heading": "<p>Pieces we've<br/>already made</p>",
         "body": "<p>Engagement rings, wedding pairs and pendants we've made for our clients: some chosen from our collections, some designed from scratch, most somewhere in between. Use the gallery to see what's possible, then tell us where you'd like to start.</p>",
-        "cta_label": "View the gallery",
+        "cta_label": "See our past pieces",
         "cta_link": "shopify://pages/jewellery-gallery",
         "rotate_seconds": 5,
         "ground": "white"
@@ -433,7 +433,7 @@
     "cta": {
       "type": "fye-consultation",
       "blocks": {
-        "contact_phone": { "type": "contact", "settings": { "type": "phone", "label": "0208 178 6687" } },
+        "contact_phone": { "type": "contact", "settings": { "type": "phone", "label": "020 8178 6687" } },
         "contact_email": { "type": "contact", "settings": { "type": "email", "label": "enquiries@foryoureternity.com" } },
         "contact_whatsapp": {
           "type": "contact",

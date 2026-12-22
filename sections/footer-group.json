@@ -60,7 +60,7 @@
       ],
       "settings": {
         "talk_heading": "Talk to us",
-        "phone": "0208 178 6687",
+        "phone": "020 8178 6687",
         "hours": "Mon–Fri, 9am–6pm",
         "email": "enquiries@foryoureternity.com",
         "whatsapp_url": "https://wa.me/447840042922",
@@ -131,7 +131,7 @@
             "image": "shopify://shop_images/Ring_211_5.png",
             "image_alt": "Diamond wedding ring by For Your Eternity",
             "eyebrow": "For Your Eternity · Free guide",
-            "heading": "The Diamond Wedding Ring Guide",
+            "heading": "The Diamond and Gemstone Wedding Ring Guide",
             "intro": "<p>Eternity rings, setting styles, shaped-to-fit bands and everyday wear: what holds up, what sparkles, and what suits the ring it sits beside. Tell us where to send your copy.</p>",
             "button_label": "Send me the guide",
             "show_message": false,
@@ -212,7 +212,7 @@
           "settings": {
             "key": "contact",
             "show_contact": true,
-            "phone": "0208 178 6687",
+            "phone": "020 8178 6687",
             "mobile": "07840 042922",
             "email": "enquiries@foryoureternity.com",
             "book_label": "Book consultation",

@@ -4433,7 +4433,8 @@ Ship: `./tools/fye push "Sourcing statements after supplier audit"`.
   times" band linking to the Google diary. Not embedded: Google would set cookies before consent, and the
   book_consultation click event reads the diary link. "Contact us" buttons keep the popup, and the header, contact
   page, popup and product pages keep the direct diary link (Ed, 25/09/2026 and 22/12/2026).
-- Names: The Ring Curator (was Ring Matchmaker and Design Your Own Ring; URL unchanged), Past Pieces (was Gallery),
-  Guides & Advice, The Diamond and Gemstone Wedding Ring Guide. The popup's email subject is unchanged on purpose.
+- Names: Past Pieces (was Gallery), Guides & Advice, The Diamond and Gemstone Wedding Ring Guide. The popup's email subject is unchanged on purpose.
 - Phone shown as 020 8178 6687. Same number, dialled the same.
 Ship: `./tools/fye push "Guide chapter links, consultation buttons and names"`.
+- Ed, same day: no "The Ring Curator" and no renaming of News. The header button stays Design Your Own Ring and the tool
+  stays Ring Matchmaker. Restored word for word straight after the first push. Do not rename either again.

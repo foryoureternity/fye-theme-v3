@@ -407,14 +407,14 @@
     "featured_collection_PHLfPD": {
       "type": "featured-collection",
       "settings": {
-        "top_heading": "Our most popular rings",
-        "collection": "featured-engagement-rings",
+        "top_heading": "A few of our favourites",
+        "collection": "home-favourites",
         "limit": 4,
-        "head_btn_label": "View all",
+        "head_btn_label": "Shop all jewellery",
         "col_dk": "4",
         "col_mb": "2",
         "band": "white",
-        "head_btn_link": "/collections/all"
+        "head_btn_link": "/collections/all#popup-shop"
       }
     },
     "fye_testimonials_WTRaAj": {
@@ -702,7 +702,7 @@
       "settings": {
         "heading": "Free expert guides",
         "subtext": "<p>Six expert guides: read online or take the free PDF, whatever stage you're at.</p>",
-        "button_label": "View guide",
+        "button_label": "Get the PDF",
         "background": "teal"
       }
     },

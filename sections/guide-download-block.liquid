@@ -74,11 +74,38 @@
               <p class="guides__blurb">{{ b.blurb }}</p>
             {%- endif -%}
 
-            {%- if b.file_url != blank -%}
-              <a class="btn btn--outline btn--sm" href="{{ b.file_url }}">{{ label }}</a>
-            {%- elsif b.klaviyo_form_id != blank -%}
-              <button type="button" class="btn btn--outline btn--sm" data-fye-popup="{{ b.klaviyo_form_id }}">{{ label }}</button>
-            {%- endif -%}
+            {%- comment -%}
+              TWO BUTTONS OF EQUAL WEIGHT (Ed, 22/12/2026): every guide is a
+              set of web pages and a PDF. The page comes from the popup key,
+              because that is the one thing every template already saves.
+            {%- endcomment -%}
+            {%- liquid
+              assign read_url = ''
+              case b.klaviyo_form_id
+                when 'V9eDYg'
+                  assign read_url = '/pages/engagement-ring-guide'
+                when 'XMzNMS'
+                  assign read_url = '/pages/plain-wedding-ring-guide'
+                when 'Rch5bG'
+                  assign read_url = '/pages/diamond-gemstone-wedding-ring-guide'
+                when 'TNb26i'
+                  assign read_url = '/pages/eternity-ring-guide'
+                when 'UbTxH7'
+                  assign read_url = '/pages/diamond-and-gemstone-guide'
+                when 'RINGCARE'
+                  assign read_url = '/pages/ring-and-jewellery-care-guide'
+              endcase
+            -%}
+            <div class="guides__ways">
+              {%- if read_url != blank -%}
+                <a class="btn btn--outline btn--sm" href="{{ read_url }}" aria-label="Read online: {{ b.title | escape }}">Read online</a>
+              {%- endif -%}
+              {%- if b.file_url != blank -%}
+                <a class="btn btn--outline btn--sm" href="{{ b.file_url }}" aria-label="{{ label | escape }}: {{ b.title | escape }}">{{ label }}</a>
+              {%- elsif b.klaviyo_form_id != blank -%}
+                <button type="button" class="btn btn--outline btn--sm" data-fye-popup="{{ b.klaviyo_form_id }}" aria-label="{{ label | escape }}: {{ b.title | escape }}">{{ label }}</button>
+              {%- endif -%}
+            </div>
           </div>
         </li>
       {%- endfor -%}
@@ -136,8 +163,10 @@
   /* 22/12/2026: one title now runs to three lines, so the button sits at the
      foot of the column rather than under its own title. */
   .fye .guides__words { flex: 1; }
-  .fye .guides__words .btn { margin-top: auto; }
+  .fye .guides__ways { margin-top: auto; }
 }
+.fye .guides__ways { display: flex; flex-direction: column; gap: var(--s2); width: 100%; }
+.fye .guides__ways .btn { width: 100%; }
 .fye .guides__blurb {
   margin: 0;
   font-size: var(--fs-fine);
@@ -192,45 +221,12 @@
   /* The blurb goes: on a row there is no space for it. */
   .fye .guides__blurb { display: none; }
 
-  /* THE ROW IS THE BUTTON (fixed 03/10/2026). This used to say "the row
-     itself is the link" and hide the button with display:none, but nothing
-     ever made the row a link, so on a phone no guide could be opened at all
-     (Ed, on an iPhone). Now the real button stays in the page, stretched over
-     the whole row and made invisible: the tap target is the full 68px row,
-     the button keeps its label for screen readers, and the popup script
-     needs no change because it is still the [data-fye-popup] element that is
-     tapped. The focus ring moves to the row. */
-  .fye .guides__item { position: relative; }
-  .fye .guides__words .btn {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    width: 100%;
-    min-height: 0;
-    margin: 0;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    opacity: 0;
-    cursor: pointer;
-  }
-  .fye .guides__item:has(.btn:focus-visible) {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-  }
-
-  /* Decoration, so a mask rather than an icon — it must not become a second
-     focus stop or be announced. */
-  .fye .guides__item::after {
-    content: "";
-    flex: 0 0 16px;
-    width: 16px;
-    height: 16px;
-    opacity: 0.8;
-    background: currentColor;
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='square'%3E%3Cpath d='M4 12h15'/%3E%3Cpath d='M13.5 6l6 6-6 6'/%3E%3C/svg%3E") center / 16px 16px no-repeat;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='square'%3E%3Cpath d='M4 12h15'/%3E%3Cpath d='M13.5 6l6 6-6 6'/%3E%3C/svg%3E") center / 16px 16px no-repeat;
-  }
+  /* TWO BUTTONS IN THE ROW (22/12/2026). The row used to be one invisible
+     button stretched over everything. With two ways to read each guide, both
+     buttons show, side by side under the title. */
+  .fye .guides__words { align-items: stretch; text-align: left; gap: var(--s2); }
+  .fye .guides__ways { flex-direction: row; }
+  .fye .guides__ways .btn { flex: 1 1 0; min-width: 0; padding-inline: var(--s2); letter-spacing: 0.08em; white-space: nowrap; }
 }
 
 /* The 44px minimum. These measured 136×40 on 02/09/2026 — .btn--sm is a 40px

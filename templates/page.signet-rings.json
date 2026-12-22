@@ -288,14 +288,23 @@
         "btn": {
           "type": "button",
           "settings": {
-            "label": "View the guide",
+            "label": "Read online",
             "link": "shopify://pages/ring-and-jewellery-care-guide",
+            "style": "btn"
+          }
+        },
+        "btn_pdf": {
+          "type": "button",
+          "settings": {
+            "label": "Get the PDF",
+            "klaviyo_form": "RINGCARE",
             "style": "btn"
           }
         }
       },
       "block_order": [
-        "btn"
+        "btn",
+        "btn_pdf"
       ],
       "settings": {
         "band": "teal",

@@ -74,14 +74,23 @@
         "btn_download": {
           "type": "button",
           "settings": {
-            "label": "View the guides",
+            "label": "Read online",
             "link": "shopify://pages/jewellery-guides",
+            "style": "btn"
+          }
+        },
+        "btn_pdf": {
+          "type": "button",
+          "settings": {
+            "label": "Get the PDF",
+            "link": "/pages/downloadable-guides",
             "style": "btn"
           }
         }
       },
       "block_order": [
-        "btn_download"
+        "btn_download",
+        "btn_pdf"
       ],
       "settings": {
         "band": "teal",
@@ -255,7 +264,7 @@
           "type": "accor_item",
           "settings": {
             "title": "When should we order our wedding rings?",
-            "content": "<p>Rings are made to order and normally take 3 to 4 weeks from the next working day; allow time for a <a href=\"/pages/order-a-free-ring-sizer\">ring sizer</a> to reach you and for any engraving. Ordering eight weeks before the wedding leaves room for everything, including a resize if a size needs adjusting.</p>"
+            "content": "<p>Rings are made to order and normally take 3 to 4 weeks from the next working day. Ordering about eight weeks before the wedding leaves room for a <a href=\"/pages/order-a-free-ring-sizer\">ring sizer</a> to reach you, any engraving and a resize if a size needs adjusting. If your date is sooner, tell us: we can often work faster.</p>"
           }
         }
       },

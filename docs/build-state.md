@@ -4449,5 +4449,14 @@ Ship: `./tools/fye push "Guide chapter links, consultation buttons and names"`.
 - Contact says no showroom "helps keep our prices down". Ed asked for that line; it is a deliberate exception to never
   selling on price. Consultations keeps "Edward and the team".
 - guide-download-block: buttons line up when one title runs to three lines.
-- STILL OPEN with Ed: the "Our most popular rings" block, the guide buttons, when to order wedding rings.
 Ship: `./tools/fye push "Page pass: home, ring pages, about, contact, consultations"`.
+
+## 22/12/2026: The three points left open by the page pass (Ed)
+- Guides: "Read online" and "Get the PDF", two buttons of equal weight, on the guide shelf (home, about, blog, articles,
+  Downloadable Guides) and the guide panel on Engagement, Wedding, Eternity, Bracelets and Signet Rings. On a phone the
+  row is no longer one stretched button. The page link comes from the popup key in guide-download-block.
+- Home: "Our most popular rings" is now "A few of our favourites", from the collection home-favourites (manual order,
+  hidden from search). Swap a piece there, not in the theme. Its button opens the shop window.
+- Wedding Rings, when to order: 3 to 4 weeks, about eight weeks ahead, "we can often work faster". No quickest time is
+  promised anywhere (Ed).
+Ship: `./tools/fye push "Guides: read online and PDF buttons, home favourites"`.

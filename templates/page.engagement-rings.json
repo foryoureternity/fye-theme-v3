@@ -309,14 +309,23 @@
         "btn_download": {
           "type": "button",
           "settings": {
-            "label": "View the guide",
+            "label": "Read online",
             "link": "shopify://pages/engagement-ring-guide",
+            "style": "btn"
+          }
+        },
+        "btn_pdf": {
+          "type": "button",
+          "settings": {
+            "label": "Get the PDF",
+            "klaviyo_form": "V9eDYg",
             "style": "btn"
           }
         }
       },
       "block_order": [
-        "btn_download"
+        "btn_download",
+        "btn_pdf"
       ],
       "settings": {
         "band": "teal",

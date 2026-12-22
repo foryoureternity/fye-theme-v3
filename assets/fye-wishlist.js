@@ -49,6 +49,20 @@
     return '£' + (Number(pennies) / 100).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
   }
 
+  /* 22/12/2026: /products/<handle>.js gives tags as an array. */
+  function hasTag(product, tag) {
+    return !!(product && product.tags && product.tags.indexOf(tag) !== -1);
+  }
+
+  /* The Low variant of a sourced-to-order stone, by option value. */
+  function lowPrice(product) {
+    var low = product.price_min;
+    (product.variants || []).forEach(function (v) {
+      if (v.option1 === 'Low') low = v.price;
+    });
+    return low;
+  }
+
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
@@ -195,6 +209,17 @@
       priceHtml = '<p class="wcard__gone">This option is no longer made.</p>';
     } else if (!variant.available) {
       priceHtml = '<p class="wcard__gone">Currently unavailable.</p>';
+    } else if (hasTag(product, 'Price on Request')) {
+      /* 22/12/2026: no figure at all, the same rule as the product page. */
+      priceHtml = '<p class="wcard__price">Price on request</p>';
+    } else if (hasTag(product, 'Virtual Diamond')) {
+      /* A sourced-to-order stone: its saved variant may be the hidden High
+         end, so the card says what the product page says, never that. */
+      var low = lowPrice(product);
+      priceHtml = '<p class="wcard__price">' +
+        (hasTag(product, 'Price from') ? 'From ' + money(low)
+          : (product.price_max > low ? money(low) + ' – ' + money(product.price_max) : money(low))) +
+        '</p>';
     } else {
       priceHtml = '<p class="wcard__price">' + money(variant.price) + '</p>';
       if (configured) {

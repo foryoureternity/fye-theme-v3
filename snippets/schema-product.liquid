@@ -96,6 +96,21 @@
         things to buy, so one AggregateOffer rather than an Offer each.
       endcomment
       assign per_variant = false
+      comment
+        22/12/2026: a 'Price from' stone has only its Low end fit to show,
+        so the offer is a single price at the Low variant, not a range whose
+        top is an internal figure. 'Price on Request' has no offers at all
+        (the branch below, shared with rings).
+      endcomment
+      if p.tags contains 'Price from'
+        for pv in p.variants
+          if pv.option1 == 'Low'
+            assign price_min = pv.price | divided_by: 100.0
+            break
+          endif
+        endfor
+        assign single_price = true
+      endif
     endif
 
     assign sku = p.selected_or_first_available_variant.sku | default: p.first_available_variant.sku

@@ -64,7 +64,9 @@
 <meta property="og:image:alt" content="{{ page_image.alt | escape }}">
   {%- endif -%}
 {%- endif -%}
-{%- if request.page_type == 'product' and product != blank -%}
+{%- comment -%} 22/12/2026: no price at all on a 'Price on Request' product. {%- endcomment -%}
+{%- if request.page_type == 'product' and product != blank and product.tags contains 'Price on Request' -%}
+{%- elsif request.page_type == 'product' and product != blank -%}
 <meta property="product:price:amount" content="{{ product.price_min | divided_by: 100.0 }}">
 <meta property="product:price:currency" content="{{ shop.currency }}">
 {%- endif -%}

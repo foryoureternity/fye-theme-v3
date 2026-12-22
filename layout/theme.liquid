@@ -259,6 +259,20 @@
       copy itself is a separate data pass.
     endcomment
     assign fye_description = fye_description | replace: ' — ', ', ' | replace: '—', ', '
+
+    comment
+      22/12/2026: a 'Virtual Diamond' has no description_tag, so Shopify
+      would build the snippet from its body copy, whose second paragraph
+      talks about a price range. Most of these stones no longer show a range
+      (see fye-pdx-stone), so the snippet takes the first paragraph only,
+      which is the specification, plus a fixed sentence with no price in it.
+    endcomment
+    if fye_page_type == 'product' and product != blank and product.tags contains 'Virtual Diamond'
+      assign fye_virtual_lead = product.description | split: '</p>' | first | strip_html | strip
+      if fye_virtual_lead != blank
+        assign fye_description = fye_virtual_lead | append: ' We source it to order and confirm the exact stone and price before you commit.'
+      endif
+    endif
   -%}
   {%- if fye_description != blank -%}
     <meta name="description" content="{{ fye_description | escape }}">

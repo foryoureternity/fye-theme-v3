@@ -93,6 +93,28 @@
     assign is_virtual = true
   endif
 
+  comment
+    22/12/2026: which price a sourced-to-order stone may show is set by tag
+    (the header of fye-pdx-stone says why). 'Price on Request' is caught by
+    the first branch below, as it is for rings, and sends no price to GA4.
+    'Price from' shows only the Low variant, found by its option value. With
+    neither tag the Low and High ends are both shown, or one price if equal.
+  endcomment
+  assign virtual_low = product.price_min
+  if is_virtual
+    for pv in product.variants
+      if pv.option1 == 'Low'
+        assign virtual_low = pv.price
+        break
+      endif
+    endfor
+  endif
+  if product.tags contains 'Price on Request'
+    assign ga_price = 0
+  elsif is_virtual
+    assign ga_price = virtual_low | divided_by: 100.0
+  endif
+
   assign price_lead = ''
   if prefix_mode == 'setting'
     assign price_lead = 'Setting from '
@@ -144,10 +166,12 @@
           <span class="pcard__now">Price on request</span>
         {%- elsif product.available == false -%}
           <span class="pcard__sold">Sold out</span>
+        {%- elsif is_virtual and product.tags contains 'Price from' -%}
+          <span class="pcard__now">From {{ virtual_low | money }}</span>
         {%- elsif is_virtual and product.price_varies -%}
           <span class="pcard__now">{{ product.price_min | money }} – {{ product.price_max | money }}</span>
         {%- elsif is_virtual -%}
-          <span class="pcard__now">From {{ product.price | money }}</span>
+          <span class="pcard__now">{{ virtual_low | money }}</span>
         {%- elsif on_sale -%}
           <span class="pcard__now">{{ product.price | money }}</span>
           <s class="pcard__was">{{ product.compare_at_price | money }}</s>

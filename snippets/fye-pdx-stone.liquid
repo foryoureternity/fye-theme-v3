@@ -50,6 +50,20 @@
     out of the ring picker) and schema-product (MadeToOrder) read it too.
     Wording comes from the section's "Sourced to order" settings.
 
+  ── WHICH PRICE A SOURCED-TO-ORDER STONE SHOWS (22/12/2026) ──────────────
+
+    Ed, 22/12/2026: only reliable supplier costs may set a price the customer
+    sees, so each virtual stone carries one of two tags (or neither):
+      'Price on Request'  no number anywhere; the request wording instead.
+                          The same tag the theme already uses for rings.
+      'Price from'        only the Low end is reliable: "From £Low".
+      neither             both ends reliable: the range, or one price if the
+                          Low and High variants are equal.
+    The Low variant is read by its option value, not by position, so a
+    hidden High can never stand in for it. The variant prices of a 'Price on
+    Request' stone are internal numbers and must never be printed: the buy
+    box, the enquiry popup and the micro line all check virtual_mode.
+
   Parameters: product, settings
 {%- endcomment -%}
 {%- liquid
@@ -61,6 +75,26 @@
   assign is_virtual = false
   if p.tags contains 'Virtual Diamond'
     assign is_virtual = true
+  endif
+
+  assign virtual_mode = ''
+  assign low_v = v
+  if is_virtual
+    for pv in p.variants
+      if pv.option1 == 'Low'
+        assign low_v = pv
+        break
+      endif
+    endfor
+    if p.tags contains 'Price on Request'
+      assign virtual_mode = 'request'
+    elsif p.tags contains 'Price from'
+      assign virtual_mode = 'from'
+    elsif p.price_varies
+      assign virtual_mode = 'range'
+    else
+      assign virtual_mode = 'single'
+    endif
   endif
 
   assign family = mf.stone_family
@@ -410,13 +444,24 @@
           <p class="pdx__summary" data-pdx-summary>{{ sub }}</p>
         {%- endif -%}
         {%- if is_virtual -%}
-          {%- if p.price_varies -%}
-            <p class="pdx__price">{{ p.price_min | money }} – {{ p.price_max | money }}</p>
-          {%- else -%}
-            <p class="pdx__price">{{ s.virtual_price_lead | default: 'From' }} {{ v.price | money }}</p>
-          {%- endif -%}
-          <p class="pdx__micro">VAT included · Guide price · {{ micro_cert }}</p>
-          <div class="pdx__pricenote" data-pdx-virtual-note>{{ s.virtual_note | default: '<p>We source this diamond to order. The price range runs from the lowest to the highest grade in this colour and clarity band. Send us a request and we will find stones that match, then confirm the exact stone and price with you before you commit to anything.</p>' }}</div>
+          {%- case virtual_mode -%}
+            {%- when 'request' -%}
+              <p class="pdx__price">{{ s.virtual_request_label | default: 'Price on request' }}</p>
+              <p class="pdx__micro">Sourced to order · {{ micro_cert }}</p>
+              <div class="pdx__pricenote" data-pdx-virtual-note>{{ s.virtual_request_note | default: '<p>We source each diamond individually to match your requirements. Please send us an enquiry and we’ll confirm current availability, certification and pricing before you commit to anything.</p>' }}</div>
+            {%- when 'from' -%}
+              <p class="pdx__price">{{ s.virtual_price_lead | default: 'From' }} {{ low_v.price | money }}</p>
+              <p class="pdx__micro">VAT included · Guide price · {{ micro_cert }}</p>
+              <div class="pdx__pricenote" data-pdx-virtual-note>{{ s.virtual_from_note | default: '<p>The final price depends on the exact diamond selected. We source this diamond to order: send us a request and we will find stones that match, then confirm the exact stone and price with you before you commit to anything.</p>' }}</div>
+            {%- when 'single' -%}
+              <p class="pdx__price">{{ low_v.price | money }}</p>
+              <p class="pdx__micro">VAT included · Guide price · {{ micro_cert }}</p>
+              <div class="pdx__pricenote" data-pdx-virtual-note>{{ s.virtual_from_note | default: '<p>The final price depends on the exact diamond selected. We source this diamond to order: send us a request and we will find stones that match, then confirm the exact stone and price with you before you commit to anything.</p>' }}</div>
+            {%- else -%}
+              <p class="pdx__price">{{ p.price_min | money }} – {{ p.price_max | money }}</p>
+              <p class="pdx__micro">VAT included · Guide price · {{ micro_cert }}</p>
+              <div class="pdx__pricenote" data-pdx-virtual-note>{{ s.virtual_note | default: '<p>We source this diamond to order. The price range runs from the lowest to the highest grade in this colour and clarity band. Send us a request and we will find stones that match, then confirm the exact stone and price with you before you commit to anything.</p>' }}</div>
+          {%- endcase -%}
         {%- else -%}
           <p class="pdx__price">{{ v.price | money }}</p>
           <p class="pdx__micro">VAT included · {{ micro_cert }} · Free insured delivery</p>
@@ -489,7 +534,12 @@
             <summary class="pdx__accsum">About this {{ noun }}</summary>
             <div class="pdx__accbody">
               {%- if p.description != blank -%}
-                <div class="pdx__story rte">{{ p.description }}</div>
+                {%- comment -%} 22/12/2026: a virtual stone's second paragraph describes a price range the buy box may no longer show; its price wording is in the buy box instead. {%- endcomment -%}
+                {%- if is_virtual -%}
+                  <div class="pdx__story rte">{{ p.description | split: '</p>' | first | append: '</p>' }}</div>
+                {%- else -%}
+                  <div class="pdx__story rte">{{ p.description }}</div>
+                {%- endif -%}
               {%- else -%}
                 <p>{{ p.title }}.{% if mf.origin == 'Lab-grown' and is_gem == false %} Chemically and optically identical to a mined diamond.{% endif %}</p>
               {%- endif -%}
@@ -512,5 +562,19 @@
     </div>
   </div>
 
-  {%- render 'fye-pdx-enquire', product: p, noun: noun, price: v.price, ask: 'stone' -%}
+  {%- liquid
+    assign enq_price_text = ''
+    assign enq_low = low_v.price | money
+    case virtual_mode
+      when 'request'
+        assign enq_price_text = 'Price on request'
+      when 'from'
+        assign enq_price_text = 'From ' | append: enq_low
+      when 'range'
+        assign enq_min = p.price_min | money
+        assign enq_max = p.price_max | money
+        assign enq_price_text = enq_min | append: ' – ' | append: enq_max
+    endcase
+  -%}
+  {%- render 'fye-pdx-enquire', product: p, noun: noun, price: low_v.price, price_text: enq_price_text, ask: 'stone' -%}
 </section>

@@ -35,7 +35,13 @@
   ticked as they were there, and sends them as one line. Opened from anywhere
   else ("Need it sooner?", an offer) the choices stay hidden and empty.
 
+  price_text (22/12/2026): when set, it is printed in place of the price and
+  WITHOUT data-pdx-enq-price, so fye-ui.js cannot paint a number over it.
+  fye-pdx-stone passes 'Price on request', 'From £X' or the range for a
+  sourced-to-order stone, whose variant prices are not all fit to show.
+
   Parameters: product, noun ('ring' | 'diamond' | …), price (pennies),
+    price_text (optional words shown instead of the price),
     ask ('ring' | 'stone', or blank for no choices), is_plain, is_engagement,
     is_signet
 {%- endcomment -%}
@@ -103,7 +109,7 @@
               {{ p.featured_image | image_url: width: 128 | image_tag: loading: 'lazy', width: 64, height: 64, alt: '', class: 'pdx-enq__thumb' }}
             {%- endif -%}
             <span class="pdx-enq__words">
-              <span class="pdx-enq__name"><span data-pdx-enq-title>{{ p.title }}</span> · <span data-pdx-enq-price>{{ price | money }}</span></span>
+              <span class="pdx-enq__name"><span data-pdx-enq-title>{{ p.title }}</span> · {% if price_text != blank %}<span>{{ price_text }}</span>{% else %}<span data-pdx-enq-price>{{ price | money }}</span>{% endif %}</span>
               <span class="pdx-enq__sel" data-pdx-enq-sel></span>
             </span>
           </div>

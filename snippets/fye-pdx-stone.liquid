@@ -220,6 +220,8 @@
 
   comment
     ── Settings collection for this shape ──
+    Only to know whether "See rings it fits" has a section to go to:
+    fye-stone-rings, below, makes the same test.
   endcomment
   assign shape_down = mf.shape | append: '' | downcase
   if shape_down == 'round'
@@ -228,12 +230,10 @@
     assign set_handle = shape_down | handle | append: '-cut-engagement-rings'
   endif
   assign set_col = collections[set_handle]
-  if set_col != blank and set_col.products_count > 0
-    assign offer_url = set_col.url
-  else
-    assign offer_url = s.setting_link
+  assign fits_url = ''
+  if shape_down != blank and mf.carat != blank and set_col != blank and set_col.products_count > 0
+    assign fits_url = '#fits'
   endif
-  assign stone_words = sub | split: ' · ' | first | append: ' ' | append: shape_down
 
   comment
     ── Similar stones: neighbouring colours, by handle ──
@@ -425,6 +425,24 @@
 
         <hr class="pdx__rule">
 
+        <div class="pdx__buyfoot">
+        {%- if is_virtual -%}
+          <button class="btn btn--block pdx__atc" type="button" data-fye-popup="pdx-enquire" data-pdx-enquire-topic="Sourced to order request">
+            {{ s.virtual_cta | default: 'Request this diamond' }}
+          </button>
+        {%- else -%}
+        <button class="btn btn--block pdx__atc" type="submit" name="add"{% unless v.available %} disabled{% endunless %}>
+          {%- if v.available -%}
+            {{ s.atc_label | default: 'Add to bag' }} · {{ v.price | money }}
+          {%- else -%}
+            {{ s.mto_label | default: 'Reserved, ask about similar stones' }}
+          {%- endif -%}
+        </button>
+        {%- endif -%}
+
+        {%- render 'fye-pdx-delivery', lead_min: lead_min, lead_max: lead_max, unit: 'weeks', soon: 'stone', sub: deliv_sub -%}
+        </div>
+
         {%- comment -%} EXPLICIT ROWS ONLY. See the header. {%- endcomment -%}
         <div class="pdx__field">
         <table class="pdx__spec">
@@ -460,27 +478,11 @@
           </nav>
         {%- endif -%}
 
-        <div class="pdx__buyfoot">
-        {%- if is_virtual -%}
-          <button class="btn btn--block pdx__atc" type="button" data-fye-popup="pdx-enquire" data-pdx-enquire-topic="Sourced to order request">
-            {{ s.virtual_cta | default: 'Request this diamond' }}
-          </button>
-        {%- else -%}
-        <button class="btn btn--block pdx__atc" type="submit" name="add"{% unless v.available %} disabled{% endunless %}>
-          {%- if v.available -%}
-            {{ s.atc_label | default: 'Add to bag' }} · {{ v.price | money }}
-          {%- else -%}
-            {{ s.mto_label | default: 'Reserved, ask about similar stones' }}
-          {%- endif -%}
-        </button>
-        {%- endif -%}
-
-        {%- render 'fye-pdx-delivery', lead_min: lead_min, lead_max: lead_max, unit: 'weeks', soon: 'stone', sub: deliv_sub -%}
-        </div>
+        {%- render 'fye-pdx-ask', settings: s, kind: 'stone', noun: noun, is_virtual: is_virtual, fits_url: fits_url -%}
       {%- endform -%}
 
       <div class="pdx__buy pdx__buy--b">
-        {%- render 'fye-pdx-engage', product: p, settings: s, context: 'card', noun: noun, offer: 'stone', stone_words: stone_words, offer_url: offer_url -%}
+        {%- render 'fye-pdx-engage', product: p, settings: s, context: 'card', noun: noun, offer: 'none', talk: false -%}
 
         <div class="pdx__accs">
           <details class="pdx__acc" open>
@@ -510,5 +512,5 @@
     </div>
   </div>
 
-  {%- render 'fye-pdx-enquire', product: p, noun: noun, price: v.price -%}
+  {%- render 'fye-pdx-enquire', product: p, noun: noun, price: v.price, ask: 'stone' -%}
 </section>

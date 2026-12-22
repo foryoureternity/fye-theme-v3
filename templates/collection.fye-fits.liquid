@@ -1,0 +1,39 @@
+{%- comment -%}
+  collection.fye-fits: fragment template, NOT a customer-facing page.
+
+  Feeds "Rings this diamond fits" on the loose stone pages (Ed, 22/12/2026).
+  sections/fye-stone-rings.liquid asks the stone's own shape collection:
+
+    /collections/oval-cut-engagement-rings?view=fye-fits&page=1
+
+  and fye-ui.js keeps the rings whose carat window (fye.carat_min to
+  fye.carat_max) holds the stone. The matching cannot be done here: Liquid
+  cannot read a query parameter, and the two carat fields are not storefront
+  filters. The same reason fye-options emits every key.
+
+  Short keys because a page is 250 rings. id, t title, h handle, u url, i image,
+  p lowest price, o orderable, s shape(s), a and b the carat window, y style,
+  d shoulders.
+
+  Do not link to this. With no layout it renders as bare JSON.
+{%- endcomment -%}
+{%- layout none -%}
+{%- paginate collection.products by 250 -%}
+{"page":{{ paginate.current_page }},"pages":{{ paginate.pages }},"rings":[
+{%- assign wrote = 0 -%}
+{%- for p in collection.products -%}
+  {%- assign mf = p.metafields.fye -%}
+  {%- if mf.centre_shape == blank or mf.carat_min == blank or mf.carat_max == blank or p.featured_image == nil -%}{%- continue -%}{%- endif -%}
+  {%- liquid
+    assign ok = p.available
+    if p.tags contains 'Price on Request' or p.tags contains 'fye-addon'
+      assign ok = false
+    endif
+    assign sh = p.metafields.filters.shoulder_style.value | join: '|'
+  -%}
+  {%- if wrote > 0 -%},{%- endif -%}
+  {%- assign wrote = wrote | plus: 1 -%}
+  {"id":{{ p.id }},"t":{{ p.title | json }},"h":{{ p.handle | json }},"u":{{ '/products/' | append: p.handle | json }},"i":{{ p.featured_image | image_url: width: 600 | json }},"p":{{ p.price_min | json }},"o":{{ ok }},"s":{{ mf.centre_shape.value | json }},"a":{{ mf.carat_min.value | json }},"b":{{ mf.carat_max.value | json }},"y":{{ p.metafields.filters.ring_style.value | json }},"d":{{ sh | json }}}
+{%- endfor -%}
+]}
+{%- endpaginate -%}

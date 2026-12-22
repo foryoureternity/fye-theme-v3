@@ -4486,6 +4486,8 @@
     var v = t ? String(t.value || '') : '';
     if (v.indexOf('Offer claim') === 0) return 'Offer claim';
     if (v === 'Faster delivery') return 'Faster delivery enquiry';
+    if (v.indexOf('Something similar') === 0) return 'Made to order enquiry';
+    if (v.indexOf('Have this stone set') === 0) return 'Stone setting enquiry';
     return base;
   }
 
@@ -5016,6 +5018,30 @@
     return bits.join(' · ');
   }
 
+  /* The made-to-order choices sit in two places, the panel under the buy box
+     and the popup. One press sets both, so there is nothing to copy across
+     when the popup opens. The email line is empty while the popup's choices
+     are hidden, so a "Need it sooner?" enquiry never carries them. */
+  function pressChip(root, chip) {
+    var name = chip.getAttribute('data-pdx-chip');
+    var on = chip.getAttribute('aria-pressed') !== 'true';
+    root.querySelectorAll('[data-pdx-chip]').forEach(function (c) {
+      if (c.getAttribute('data-pdx-chip') === name) c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    writeChips(root);
+  }
+
+  function writeChips(root) {
+    root.querySelectorAll('[data-pdx-enq-ask]').forEach(function (box) {
+      var line = box.querySelector('[data-pdx-chips-line]');
+      if (!line) return;
+      var on = box.hidden ? [] : Array.prototype.map.call(
+        box.querySelectorAll('[data-pdx-chip][aria-pressed="true"]'),
+        function (c) { return c.getAttribute('data-pdx-chip'); });
+      line.value = on.join(', ');
+    });
+  }
+
   function fillEnquiry(root, trigger) {
     var words = selectionWords(root);
     root.querySelectorAll('[data-pdx-enq-sel]').forEach(function (el) { el.textContent = words; });
@@ -5035,7 +5061,28 @@
       el.textContent = claim ? (trigger.getAttribute('data-pdx-claim-title') || 'Claim your offer') : el.getAttribute('data-default');
     });
     if (claim) topic = 'Offer claim. ' + claim;
+
+    /* The made-to-order enquiry (Ed, 22/12/2026): any data-pdx-ask button.
+       Its own title and "About" line, the choices shown and sent, and, when
+       it came from a card in "Rings this diamond fits", the ring's name and
+       address. Opened from anywhere else all of that is put away again. */
+    var ask = !!(trigger && !claim && trigger.hasAttribute('data-pdx-ask'));
+    root.querySelectorAll('[data-pdx-enq-ask]').forEach(function (el) { el.hidden = !ask; });
+    if (ask) {
+      root.querySelectorAll('[data-pdx-enq-heading][data-ask]').forEach(function (el) { el.textContent = el.getAttribute('data-ask'); });
+      root.querySelectorAll('[data-pdx-enq-topic][data-ask]').forEach(function (el) { topic = el.getAttribute('data-ask'); });
+      var ring = trigger.getAttribute('data-pdx-ask-ring');
+      if (ring) {
+        topic += ' in this ring: ' + ring + ' (' + trigger.getAttribute('data-pdx-ask-url') + ')';
+        root.querySelectorAll('[data-pdx-enq-sel]').forEach(function (el) { el.textContent = (words ? words + ' \u00b7 ' : '') + 'For: ' + ring; });
+      }
+    }
+    root.querySelectorAll('[data-pdx-enq-hint]').forEach(function (el) {
+      if (!el.hasAttribute('data-default')) el.setAttribute('data-default', el.getAttribute('placeholder') || '');
+      el.setAttribute('placeholder', el.getAttribute(ask ? 'data-pdx-enq-hint' : 'data-default'));
+    });
     root.querySelectorAll('[data-pdx-enq-topic]').forEach(function (el) { el.value = topic || ''; });
+    writeChips(root);
   }
 
   /* ---- share ------------------------------------------------------------ */
@@ -5110,6 +5157,11 @@
     }
 
     if (!root) return;
+
+    if ((el = e.target.closest('[data-pdx-chip]'))) {
+      pressChip(root, el);
+      return;
+    }
 
     if ((el = e.target.closest('[data-pdx-qual]'))) {
       var form = el.closest('form');
@@ -5650,3 +5702,162 @@
   });
 })();
 
+
+/* ============================================================================
+   RINGS THIS STONE FITS: 22/12/2026
+   ----------------------------------------------------------------------------
+   sections/fye-stone-rings.liquid holds the reasoning. In short: read the
+   shape's settings from templates/collection.fye-fits.liquid, keep those whose
+   carat window holds this stone, show up to 12, one per design with the
+   styles mixed. Nothing fits: show the "Let us design a ring" band instead.
+
+   Fetched only when the row is within 800px of the screen. Every page of the
+   feed is needed before choosing, or the choice would favour whatever the
+   collection happens to list first; round is the largest at four pages.
+
+   NO Accept HEADER, for the reason given at the diamond picker's feed above.
+   ========================================================================== */
+(function stoneRings() {
+  'use strict';
+
+  /* solitaire, solitaire with set shoulders, halo, trilogy, hidden halo, rest */
+  function bucketOf(r) {
+    var style = String(r.y || '').toLowerCase();
+    var set = /diamond|pav|channel|accent|grain/i.test(String(r.d || ''));
+    if (style.indexOf('trilogy') > -1) return 3;
+    if (style.indexOf('hidden') > -1) return 4;
+    if (style.indexOf('halo') > -1) return 2;
+    if (style.indexOf('solitaire') > -1) return set ? 1 : 0;
+    return 5;
+  }
+
+  /* A ring family is listed once per centre size, so the title up to its first
+     comma is the design. Within a design, the listing whose window sits
+     closest around the stone wins; most windows open at 0.8 of the size the
+     ring was drawn for. A second ring of the same design is used only when
+     there are not enough designs to fill the row. */
+  function pick(rings, shape, ct, yellow, limit) {
+    var groups = {};
+    var order = [];
+    rings.forEach(function (r) {
+      var lo = parseFloat(r.a);
+      var hi = parseFloat(r.b);
+      if (!r.o || !(lo > 0) || !(hi > 0) || ct < lo || ct > hi) return;
+      var shapes = String(r.s).toLowerCase().split(',').map(function (x) { return x.trim(); });
+      if (shapes.indexOf(shape) < 0) return;
+      /* -fy- is the yellow diamond version of a ring. */
+      if (!yellow && /-fy(-|$)/.test(r.h)) return;
+      var key = String(r.t).split(',')[0].trim().toLowerCase();
+      if (!groups[key]) { groups[key] = []; order.push(key); }
+      groups[key].push({ r: r, lo: lo, hi: hi, off: Math.abs(lo / 0.8 - ct) });
+    });
+
+    var buckets = [[], [], [], [], [], []];
+    order.forEach(function (key) {
+      var best = groups[key].reduce(function (a, b) { return b.off < a.off ? b : a; });
+      groups[key].filter(function (g) { return g.lo === best.lo && g.hi === best.hi; })
+        .forEach(function (g, i) { g.n = i; buckets[bucketOf(g.r)].push(g); });
+    });
+    buckets.forEach(function (b) { b.sort(function (x, y) { return (x.n - y.n) || (x.off - y.off); }); });
+
+    var out = [];
+    var left = true;
+    while (left && out.length < limit) {
+      left = false;
+      buckets.forEach(function (b) {
+        if (b.length && out.length < limit) { out.push(b.shift().r); left = true; }
+      });
+    }
+    return out;
+  }
+
+  function page(feed, n) {
+    return fetch(feed + '?view=fye-fits&page=' + n).then(function (r) {
+      if (!r.ok) throw new Error('feed ' + r.status);
+      return r.json();
+    });
+  }
+
+  function everyRing(feed) {
+    return page(feed, 1).then(function (first) {
+      var rest = [];
+      for (var n = 2; n <= first.pages; n++) rest.push(page(feed, n));
+      return Promise.all(rest).then(function (pages) {
+        return pages.reduce(function (all, p) { return all.concat(p.rings); }, first.rings);
+      });
+    });
+  }
+
+  function money(p) {
+    var pounds = p / 100;
+    return '\u00a3' + pounds.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  /* The same encoding fye-wishlist.js writes and CONFIGURED LINKS reads. */
+  function withStone(url, stone) {
+    var raw = window.btoa(unescape(encodeURIComponent(JSON.stringify({ centre: { mode: 'required', stone: stone } }))));
+    return url + '?fyec=' + raw.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function card(sect, r, stone) {
+    var el = sect.querySelector('[data-fye-fits-card]').content.firstElementChild.cloneNode(true);
+    var url = stone ? withStone(r.u, stone) : r.u;
+    var link = el.querySelector('[data-fits-link]');
+    link.href = url;
+    link.setAttribute('data-fye-item', r.id);
+    link.setAttribute('data-fye-item-name', r.t);
+    link.setAttribute('data-fye-item-price', r.p / 100);
+    el.querySelector('[data-fits-img]').src = r.i;
+    el.querySelector('[data-fits-name]').textContent = r.t;
+    el.querySelector('[data-fits-price]').textContent = money(r.p);
+    var add = el.querySelector('[data-fits-add]');
+    if (add) add.href = url;
+    var ask = el.querySelector('[data-fits-ask]');
+    if (ask) {
+      ask.setAttribute('data-pdx-ask-ring', r.t);
+      ask.setAttribute('data-pdx-ask-url', window.location.origin + r.u);
+    }
+    return el;
+  }
+
+  function nothingFits(sect) {
+    sect.hidden = true;
+    var band = document.querySelector('[data-fye-fits-none]');
+    if (band) band.hidden = false;
+    document.querySelectorAll('[data-fye-fits-jump]').forEach(function (a) { a.hidden = true; });
+  }
+
+  function fill(sect) {
+    if (sect.__fyeFits) return;
+    sect.__fyeFits = true;
+    everyRing(sect.getAttribute('data-feed')).then(function (rings) {
+      var found = pick(rings, sect.getAttribute('data-shape').toLowerCase(),
+        parseFloat(sect.getAttribute('data-carat')), sect.getAttribute('data-yellow') === 'true',
+        parseInt(sect.getAttribute('data-max'), 10) || 12);
+      if (!found.length) { nothingFits(sect); return; }
+      var island = sect.querySelector('[data-fye-fits-stone]');
+      var stone = island ? JSON.parse(island.textContent) : null;
+      var grid = sect.querySelector('[data-fye-fits-grid]');
+      found.forEach(function (r) { grid.appendChild(card(sect, r, stone)); });
+    }).catch(function () {
+      /* The heading, the stone and "See all oval settings" still stand. */
+      sect.__fyeFits = false;
+    });
+  }
+
+  function watch() {
+    document.querySelectorAll('[data-fye-fits]').forEach(function (sect) {
+      if (!('IntersectionObserver' in window)) { fill(sect); return; }
+      var io = new IntersectionObserver(function (seen) {
+        if (!seen.some(function (s) { return s.isIntersecting; })) return;
+        io.disconnect();
+        fill(sect);
+      }, { rootMargin: '800px 0px' });
+      io.observe(sect);
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watch);
+  else watch();
+  document.addEventListener('shopify:section:load', watch);
+})();

@@ -1585,6 +1585,113 @@ a.visually-hidden:focus-visible {
 .fye .pdx__talkways a { text-decoration: underline; text-underline-offset: 3px; }
 .fye .pdx__talkways span { color: var(--ink-soft); }
 
+/* ---- the made-to-order line and enquiry panel (Ed, 22/12/2026) ----------
+   snippets/fye-pdx-ask and fye-pdx-chips. The chips also sit in the enquiry
+   popup, so they are not scoped to .ask. */
+.fye .pdx__mto {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: var(--s3) var(--s4);
+  background: var(--sage-pale);
+}
+.fye .pdx__mto .icon { flex: 0 0 auto; width: 22px; height: 22px; }
+.fye .pdx__mto p { flex: 1 1 auto; margin: 0; font-size: var(--fs-small); line-height: 1.45; }
+.fye .pdx__mto strong { font-weight: var(--fw-medium); }
+
+.fye .ask {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  padding: var(--s7);
+  background: var(--ivory);
+  scroll-margin-top: 120px;   /* clears the sticky header */
+}
+.fye .ask p { margin: 0; }
+.fye .ask__title { margin: 0; font-size: var(--fs-h3); line-height: 1.25; }
+.fye .ask .ask__copy { font-size: var(--fs-pdx-lead); line-height: 1.55; }
+.fye .ask__set { margin: 0; padding: 0; border: 0; min-width: 0; }
+.fye .ask__legend {
+  margin: 0 0 var(--s3);
+  padding: 0;
+  font-size: var(--fs-pdx-meta);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tr-eyebrow);
+  text-transform: uppercase;
+}
+.fye .ask__chips { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.fye .ask__chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--s4);
+  border: 1px solid rgba(35, 61, 71, 0.45);   /* 3:1 on white for a control edge */
+  border-radius: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-regular);
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.fye .ask__chip:hover { border-color: var(--teal); }
+.fye .ask__chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--ivory); }
+.fye .ask .btn { min-height: 56px; margin-top: var(--s1); }
+.fye .ask .ask__ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2) var(--s5);
+  margin-top: var(--s1);
+  padding-top: var(--s4);
+  border-top: 1px solid var(--line);   /* not --hairline: that is fixed at :root and vanishes on teal */
+  font-size: var(--fs-fine);
+}
+.fye .ask__ways a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.fye .ask__ways a:hover { color: var(--sage-deep); }
+
+/* Stone pages: teal, because it is the main thing to do there. */
+.fye .ask--strong {
+  --ink-soft: var(--on-dark-soft);
+  --line: var(--line-on-dark);
+  background: var(--teal);
+  color: var(--on-dark);
+}
+.fye .ask--strong .ask__title { color: var(--on-dark); }
+.fye .ask--strong .ask__chip { background: transparent; border-color: rgba(242, 241, 232, 0.55); color: var(--ivory); }
+.fye .ask--strong .ask__chip:hover { border-color: var(--ivory); }
+.fye .ask--strong .ask__chip[aria-pressed="true"] { background: var(--ivory); border-color: var(--ivory); color: var(--teal); }
+.fye .ask--strong .btn { background: var(--ivory); border-color: var(--ivory); color: var(--teal); }
+.fye .ask--strong .btn:hover { background: var(--sage); border-color: var(--sage); color: var(--teal); }
+.fye .ask--strong .ask__ways a:hover { color: var(--sage-grey); }
+
+/* ---- the closing band: snippets/fye-made-band --------------------------- */
+.fye .mfy {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--s11);
+  align-items: center;
+}
+.fye .mfy__words { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s5); }
+.fye .mfy__words p { margin: 0; }
+.fye .mfy__title { margin: 0; text-wrap: balance; }
+.fye .mfy__btns { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s2); }
+.fye .mfy__steps { align-self: stretch; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.fye .mfy__steps li {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: var(--s4);
+  align-items: baseline;
+  margin: 0;
+  padding: var(--s5) 0;
+  border-bottom: 1px solid var(--line);
+}
+.fye .mfy__n { font-family: var(--font-display); font-size: var(--fs-pdx-price); line-height: 1; }
+.fye .mfy__steps strong { display: block; margin-bottom: 2px; font-size: var(--fs-body); font-weight: var(--fw-regular); }
+.fye .mfy__sub { display: block; font-size: var(--fs-pdx-lead); line-height: 1.5; color: var(--ink-soft); }
+.fye .mfy__img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--white); }
+
 /* ---- the offer box ------------------------------------------------------ */
 .fye .pdx__offer {
   display: flex;
@@ -1731,6 +1838,7 @@ a.visually-hidden:focus-visible {
     grid-template-rows: none;
     row-gap: var(--s7);
   }
+  .fye .mfy { grid-template-columns: minmax(0, 1fr); gap: var(--s8); }
 }
 
 @media (max-width: 560px) {
@@ -1744,6 +1852,10 @@ a.visually-hidden:focus-visible {
   .fye .pdx__sharebtn { font-size: var(--fs-eyebrow); letter-spacing: 0.12em; }
   .fye .pdx__share { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fye .pdx__talkbtn { align-self: stretch; }
+  .fye .ask { padding: var(--s6) var(--s5); }
+  .fye .ask .btn { padding: 0 var(--s3); letter-spacing: 0.14em; }
+  .fye .mfy__btns,
+  .fye .mfy__btns .btn { width: 100%; }
   .fye .pdx__offer { flex-direction: column; align-items: flex-start; }
   .fye .pdx__offerextra { display: none; }
   .fye .pdx__specs > div { grid-template-columns: 112px minmax(0, 1fr); }

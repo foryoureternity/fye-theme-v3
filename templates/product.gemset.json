@@ -46,6 +46,15 @@
         "link_url": ""
       }
     },
+    "made": {
+      "type": "fye-made-for-you",
+      "settings": {
+        "eyebrow": "Made to order for you",
+        "heading": "Not quite the ring you had in mind?",
+        "copy": "Every ring we sell is made to order in our London workshop. We can change the stone, the metal, the band or the setting, or design something new from your idea.",
+        "cta_label": "Tell us what you want"
+      }
+    },
     "band": {
       "type": "fye-matching-band",
       "settings": {
@@ -64,6 +73,7 @@
   "order": [
     "main",
     "related",
+    "made",
     "band"
   ]
 }

@@ -29,11 +29,30 @@
   No consent tickbox: the handoff drops it on this form, and nothing here
   subscribes anyone to anything.
 
-  Parameters: product, noun ('ring' | 'diamond' | …), price (pennies)
+  The made-to-order choices (Ed, 22/12/2026). When the popup is opened from a
+  data-pdx-ask button it takes the "something similar" or "have it set"
+  heading, shows the same choices as the panel under the buy box, already
+  ticked as they were there, and sends them as one line. Opened from anywhere
+  else ("Need it sooner?", an offer) the choices stay hidden and empty.
+
+  Parameters: product, noun ('ring' | 'diamond' | …), price (pennies),
+    ask ('ring' | 'stone', or blank for no choices), is_plain, is_engagement,
+    is_signet
 {%- endcomment -%}
 {%- liquid
   assign p = product
   assign label = 'Product enquiry: ' | append: p.title
+  if ask == 'stone'
+    assign ask_title = 'Have this ' | append: noun | append: ' set for you'
+    assign ask_line = 'Would like made'
+    assign ask_hint = 'For example: a yellow gold ring with a plain band, or a simple pendant'
+    assign ask_topic = 'Have this stone set'
+  elsif ask == 'ring'
+    assign ask_title = 'Something similar to this ring'
+    assign ask_line = 'Would change'
+    assign ask_hint = 'For example: a slimmer band, a different stone or a detail you have seen elsewhere'
+    assign ask_topic = 'Something similar'
+  endif
 -%}
 <dialog class="pop pdx-enq" id="fye-popup-pdx-enquire"
         data-fye-popup-panel="pdx-enquire"
@@ -54,7 +73,7 @@
             <button class="btn btn--outline" type="button" data-fye-popup-close>Close</button>
           </div>
         {%- else -%}
-          <p class="pop__title" role="heading" aria-level="2" data-pdx-enq-heading data-default="Enquire about this {{ noun }}">Enquire about this {{ noun }}</p>
+          <p class="pop__title" role="heading" aria-level="2" data-pdx-enq-heading data-default="Enquire about this {{ noun }}"{% if ask != blank %} data-ask="{{ ask_title | escape }}"{% endif %}>Enquire about this {{ noun }}</p>
           <div class="pop__intro"><p>One of our team will reply personally, usually within one working day.</p></div>
 
           {%- if form.errors -%}
@@ -91,7 +110,20 @@
 
           <input type="hidden" value="{{ p.title | escape }} ({{ shop.url }}{{ p.url }})" data-fye-popup-line="Product" data-pdx-enq-product>
           <input type="hidden" value="" data-fye-popup-line="Selection" data-pdx-enq-selection>
-          <input type="hidden" id="pdx-enq-topic" value="" data-fye-popup-line="About" data-pdx-enq-topic>
+          <input type="hidden" id="pdx-enq-topic" value="" data-fye-popup-line="About" data-pdx-enq-topic{% if ask != blank %} data-ask="{{ ask_topic | escape }}"{% endif %}>
+
+          {%- if ask != blank -%}
+            <div data-pdx-enq-ask hidden>
+              {%- render 'fye-pdx-chips', place: 'popup', kind: ask, is_plain: is_plain, is_engagement: is_engagement, is_signet: is_signet -%}
+              <input type="hidden" value="" data-fye-popup-line="{{ ask_line }}" data-pdx-chips-line>
+            </div>
+          {%- endif -%}
+
+          <div class="pop__field">
+            <label for="pdx-enq-message">Tell us more</label>
+            <textarea id="pdx-enq-message" name="contact[Message]" rows="3" data-fye-popup-message
+                      placeholder="Anything we should know: a date, a budget, a question about this {{ noun }}"{% if ask != blank %} data-pdx-enq-hint="{{ ask_hint | escape }}"{% endif %}></textarea>
+          </div>
 
           <fieldset class="pdx-enq__how">
             <legend class="pdx-enq__legend">How would you like to talk?</legend>
@@ -131,12 +163,6 @@
                 <option>6 months or more</option>
               </select>
             </div>
-          </div>
-
-          <div class="pop__field">
-            <label for="pdx-enq-message">Message</label>
-            <textarea id="pdx-enq-message" name="contact[Message]" rows="3" data-fye-popup-message
-                      placeholder="Anything we should know: a date, a budget, a question about this {{ noun }}"></textarea>
           </div>
 
           <input type="hidden" name="contact[body]" value="{{ label | escape }} (sent from {{ request.path }})" data-fye-popup-body>

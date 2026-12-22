@@ -1,0 +1,72 @@
+{%- comment -%}
+  fye-pdx-ask: the made-to-order enquiry panel on the product pages
+  (Ed, 22/12/2026). Rendered by fye-pdx-ring (kind 'ring') and
+  fye-pdx-stone (kind 'stone'), directly under the buy box.
+
+  It replaces the "Speak to us" panel on those pages, so there is one place
+  to ask rather than two: the phone, WhatsApp and diary links moved in here.
+  Bracelets and stock pieces keep "Speak to us" (fye-pdx-engage).
+
+  The choices are toggles, more than one allowed, and every one is optional.
+  fye-ui.js copies them into the same choices inside the product enquiry
+  popup when it opens (data-pdx-chips), and the popup sends them as one line
+  of the email. With JavaScript off the button is an ordinary link to the
+  contact page.
+
+  Ring wording never names a workshop, because plain wedding rings and
+  signets are "made to order in the UK" and the rest are made in London.
+
+  Parameters: settings, kind ('ring' | 'stone'), noun, is_plain,
+    is_engagement, is_signet (rings), is_virtual, fits_url (stones)
+{%- endcomment -%}
+{%- liquid
+  assign s = settings
+  assign phone = s.pdx_phone | default: '0208 178 6687'
+  assign mobile = s.pdx_whatsapp | default: '07840 042922'
+  assign tel = phone | remove: ' '
+  assign tel_first = tel | slice: 0
+  if tel_first == '0'
+    assign tel = tel | remove_first: '0' | prepend: '+44'
+  endif
+  assign wa = mobile | remove: ' '
+  assign wa_first = wa | slice: 0
+  if wa_first == '0'
+    assign wa = wa | remove_first: '0' | prepend: '44'
+  endif
+  assign wa = wa | remove: '+'
+  assign diary = s.pdx_diary_url | default: 'https://calendar.app.google/UKFkGvMLzAYEviqy8'
+
+  if kind == 'stone'
+    assign heading = 'Want this ' | append: noun | append: ' in a ring?'
+    if is_virtual
+      assign copy = 'Or a pendant, earrings or a bracelet. We make every piece to order, designed with you around the stone we source for you.'
+    else
+      assign copy = 'Or a pendant, earrings or a bracelet. We make every piece to order, designed with you around this exact stone.'
+    endif
+    assign cta = 'Enquire about this ' | append: noun
+  else
+    assign heading = s.pdx_ask_heading | default: 'Nearly the one?'
+    assign copy = s.pdx_ask_copy | default: 'All our rings are made to order, so this design can be your starting point. If you want something similar but not quite the same, tell us what you would change and we will make it for you.'
+    assign cta = 'Ask for something similar'
+  endif
+-%}
+<div class="ask{% if kind == 'stone' %} ask--strong{% endif %}" id="ask" data-pdx-ask-panel>
+  {%- if kind != 'stone' -%}
+    <p class="eyebrow">Made to order</p>
+  {%- endif -%}
+  <h2 class="ask__title">{{ heading }}</h2>
+  <p class="ask__copy">{{ copy }}</p>
+  {%- render 'fye-pdx-chips', place: 'panel', kind: kind, is_plain: is_plain, is_engagement: is_engagement, is_signet: is_signet -%}
+  <a class="btn btn--block" href="/pages/contact-us#popup-contact" data-fye-popup="pdx-enquire" data-pdx-ask>{{ cta }}</a>
+  <p class="ask__ways">
+    {%- if fits_url != blank -%}
+      <a href="{{ fits_url }}" data-fye-fits-jump>See rings it fits</a>
+    {%- endif -%}
+    <a href="tel:{{ tel }}">{{ phone }}</a>
+    <a href="https://wa.me/{{ wa }}" target="_blank" rel="noopener">Message on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></a>
+    {%- if kind != 'stone' -%}
+      <a href="{{ diary }}" target="_blank" rel="noopener">Book a consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <span>{{ s.pdx_hours | default: 'Mon–Fri, 9am–6pm' }}</span>
+    {%- endif -%}
+  </p>
+</div>

@@ -1,0 +1,319 @@
+{%- comment -%}
+  fye-stone-rings: "Rings this diamond fits" on the loose stone pages
+  (Ed, 22/12/2026). Diamonds and gemstones, about 36,000 pages. It takes the
+  place of "More stones like this", which offered radiants and Asschers on an
+  oval diamond's page.
+
+  ── HOW A RING IS MATCHED ─────────────────────────────────────────────────
+
+  Same shape (fye.shape = fye.centre_shape) and the stone's weight inside the
+  ring's own carat window (fye.carat_min to fye.carat_max). fye-ui.js does
+  the matching from the shape collection's feed (templates/
+  collection.fye-fits.liquid), fetched only when the row is nearly on screen,
+  so the page itself is no slower. Up to 12, one per design, styles mixed.
+
+  A gemstone is a different density from a diamond, so its weight is turned
+  into the weight of a diamond of the same size first: a 1.16ct sapphire is
+  about as big as a 1.02ct diamond. Approximate, because cuts differ in
+  depth; the wording says "about this size" and the stone is measured before
+  anything is made.
+
+  ── WHAT THE BUTTON DOES ──────────────────────────────────────────────────
+
+  A white diamond in stock: "Add my diamond" opens the ring with this stone
+  already chosen, through the ring page's own ?fyec= link. Everything else (a
+  gemstone, a fancy colour, a diamond sourced to order) cannot be picked on
+  the ring page, so the button opens the enquiry popup naming the ring.
+
+  ── WHEN NOTHING FITS ─────────────────────────────────────────────────────
+
+  A shape no setting is made for (kite, hexagonal, half moon...) has no
+  collection, so the "Let us design a ring" band is drawn by Liquid. A shape
+  we do make, at a weight we do not, swaps to the same band in fye-ui.js. If
+  the feed fails, or JavaScript is off, the row keeps its heading and the
+  link to every setting for the shape.
+
+  The card is a <template> here rather than snippets/product-card because the
+  browser fills it. It uses the same .pcard classes, so it looks the same.
+
+  THE STONE'S DATA BELOW IS AN ALLOW-LIST, for the reason given at the top of
+  fye-stone-product: fye also holds trade cost and margin. Never loop it.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign p = product
+  assign mf = p.metafields.fye
+  assign v = p.selected_or_first_available_variant
+
+  assign is_virtual = false
+  if p.tags contains 'Virtual Diamond'
+    assign is_virtual = true
+  endif
+  assign is_gem = false
+  assign is_fancy = false
+  if mf.stone_family == 'Gemstone'
+    assign is_gem = true
+  elsif mf.stone_family == 'Fancy Colour Diamond'
+    assign is_fancy = true
+  endif
+
+  assign noun = 'diamond'
+  if is_gem
+    assign noun = 'gemstone'
+    if mf.gem_type != blank
+      assign noun = mf.gem_type | downcase
+    endif
+  endif
+
+  comment
+    ── The shape's settings collection, as fye-pdx-stone finds it ──
+  endcomment
+  assign shape_down = mf.shape | append: '' | downcase
+  if shape_down == 'round'
+    assign set_handle = 'round-brilliant-engagement-rings'
+  else
+    assign set_handle = shape_down | handle | append: '-cut-engagement-rings'
+  endif
+  assign set_col = collections[set_handle]
+  assign has_rings = false
+  if shape_down != blank and mf.carat != blank and set_col != blank and set_col.products_count > 0
+    assign has_rings = true
+  endif
+
+  comment
+    ── Weight of a diamond the same size ──
+    Specific gravities: diamond 3.52, then each stone's usual figure.
+  endcomment
+  assign ct_match = mf.carat.value | times: 1.0
+  if is_gem
+    assign sg = 3.52
+    case noun
+      when 'sapphire', 'ruby'
+        assign sg = 4.0
+      when 'emerald', 'aquamarine', 'morganite', 'beryl'
+        assign sg = 2.72
+      when 'tanzanite', 'peridot'
+        assign sg = 3.35
+      when 'tourmaline'
+        assign sg = 3.06
+      when 'spinel'
+        assign sg = 3.6
+      when 'garnet'
+        assign sg = 3.9
+      when 'alexandrite', 'chrysoberyl'
+        assign sg = 3.73
+      when 'amethyst', 'citrine', 'quartz'
+        assign sg = 2.65
+      when 'opal', 'fire opal'
+        assign sg = 2.1
+      when 'zircon'
+        assign sg = 4.6
+    endcase
+    assign ct_match = ct_match | times: 3.52 | divided_by: sg | round: 2
+  endif
+
+  assign yellow = false
+  assign hue_down = mf.fancy_hue | append: '' | downcase
+  if is_fancy and hue_down contains 'yellow'
+    assign yellow = true
+  endif
+
+  assign action = 'add'
+  if is_gem or is_fancy or is_virtual or v.available == false
+    assign action = 'ask'
+  endif
+
+  capture ct
+    render 'fye-carat-label', value: mf.carat.value
+  endcapture
+  assign ct = ct | strip
+
+  assign stone_line = ct | append: 'ct ' | append: shape_down
+  if mf.colour != blank
+    assign stone_line = stone_line | append: ' · ' | append: mf.colour
+  endif
+  if mf.clarity != blank and is_gem == false
+    assign stone_line = stone_line | append: ' · ' | append: mf.clarity
+  endif
+
+  assign an = 'a'
+  assign shape_first = shape_down | slice: 0
+  if shape_first != blank and 'aeiou' contains shape_first
+    assign an = 'an'
+  endif
+  if shape_down contains 'european'
+    assign an = 'a'
+  endif
+
+  if is_gem
+    assign intro = 'Each of these settings suits ' | append: an | append: ' ' | append: shape_down | append: ' of about this size. Tell us which you like and we will make it for your ' | append: noun | append: '.'
+  elsif action == 'add'
+    assign intro = 'Each of these settings is made for ' | append: an | append: ' ' | append: shape_down | append: ' diamond of this size. Choose the one you like and we will set your diamond in it.'
+  else
+    assign intro = 'Each of these settings is made for ' | append: an | append: ' ' | append: shape_down | append: ' diamond of this size. Tell us which you like and we will make it for your diamond.'
+  endif
+
+  assign heading = 'Rings this ' | append: noun | append: ' fits'
+  assign band_heading = 'Let us design a ring around this ' | append: noun
+  assign cut_words = 'A stone like this'
+  if shape_down contains 'cut'
+    assign cut_words = an | append: ' ' | append: shape_down
+  elsif shape_down != blank
+    assign cut_words = an | append: ' ' | append: shape_down | append: ' cut'
+  endif
+  assign band_copy = cut_words | capitalize | append: ' deserves a setting of its own, so we design each one from scratch. Tell us what you have in mind, whether that is a ring, a pendant or something else.'
+  assign band_cta = 'Enquire about this ' | append: noun
+-%}
+
+{%- if has_rings -%}
+<section class="band band--ivory fits" id="fits" data-screen-label="Rings this stone fits"
+         data-fye-fits
+         data-feed="{{ set_col.url }}"
+         data-shape="{{ mf.shape | escape }}"
+         data-carat="{{ ct_match }}"
+         data-yellow="{{ yellow }}"
+         data-gem="{{ is_gem }}"
+         data-action="{{ action }}"
+         data-max="{{ s.count | default: 12 }}">
+  <div class="wrap">
+    {%- render 'sect-head', show: true, eyebrow: s.eyebrow, heading: heading, intro: intro -%}
+
+    <div class="fits__stonewrap">
+      <div class="fits__stone">
+        {%- if p.featured_image != blank -%}
+          {{ p.featured_image | image_url: width: 120, height: 120, crop: 'center' | image_tag: loading: 'lazy', width: 60, height: 60, alt: '' }}
+        {%- endif -%}
+        <span>
+          <span class="fits__for">Your {{ noun }}</span>
+          <span class="fits__line">{{ stone_line }}</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="fits__grid" data-fye-fits-grid aria-live="polite"></div>
+
+    <div class="fits__foot">
+      <a class="btn" href="{{ set_col.url }}">See all {{ shape_down }} settings</a>
+      <p>Nothing quite right? <a class="pdx__caps" href="/pages/contact-us#popup-contact" data-fye-popup="pdx-enquire" data-pdx-ask>Ask us to design one</a></p>
+    </div>
+  </div>
+
+  <template data-fye-fits-card>
+    <div class="fits__card">
+      <div class="pcard">
+        <a class="pcard__link" data-fits-link>
+          <span class="pcard__media"><img class="pcard__img" alt="" width="600" height="600" loading="lazy" data-fits-img></span>
+          <span class="pcard__words">
+            <span class="pcard__type">Engagement Ring</span>
+            <span class="pcard__name" data-fits-name></span>
+            <span class="pcard__price"><span class="pcard__now">Setting from <span data-fits-price></span></span></span>
+            {%- if is_gem -%}<span class="fits__shown">Shown with a diamond</span>{%- endif -%}
+          </span>
+        </a>
+      </div>
+      {%- if action == 'add' -%}
+        <a class="btn btn--outline fits__add" data-fits-add>Add my diamond<span class="visually-hidden"> to this ring</span></a>
+      {%- else -%}
+        <a class="btn btn--outline fits__add" href="/pages/contact-us#popup-contact" data-fye-popup="pdx-enquire" data-pdx-ask data-fits-ask>Ask about this ring</a>
+      {%- endif -%}
+    </div>
+  </template>
+
+  {%- if action == 'add' -%}
+    {%- comment -%} The same keys as collection.cdc-json, because the ring page's picker reads this object as one of its own. {%- endcomment -%}
+    <script type="application/json" data-fye-fits-stone>
+      {"id":{{ p.id }},"variantId":{{ v.id }},"title":{{ p.title | json }},"price":{{ p.price | json }},"available":true,"sku":{{ v.sku | json }},"url":{{ p.url | json }},"image":{% if p.featured_image %}{{ p.featured_image | image_url: width: 480 | json }}{% else %}null{% endif %},"video":"","shape":{{ mf.shape | json }},"carat":{{ mf.carat | json }},"colour":{{ mf.colour | json }},"clarity":{{ mf.clarity | json }},"certLab":{{ mf.cert_lab | json }},"certNumber":{{ mf.cert_number | json }},"origin":{{ mf.origin | json }}}
+    </script>
+  {%- endif -%}
+</section>
+{%- endif -%}
+
+<section class="band band--teal" data-screen-label="Design a ring around this stone" data-fye-fits-none{% if has_rings %} hidden{% endif %}>
+  {%- render 'fye-made-band',
+        eyebrow: 'Made to order for you',
+        heading: band_heading,
+        copy: band_copy,
+        cta: band_cta,
+        thing: 'piece',
+        image: p.featured_image,
+        image_alt: p.title -%}
+</section>
+
+{% stylesheet %}
+/* The heading, the stone and the grid are one thought, so the head sits
+   closer than a section's usual 48px. */
+.fye .fits .sect-head { margin-bottom: var(--s6); }
+.fye .fits__stonewrap { display: flex; justify-content: center; margin-bottom: var(--s8); }
+.fye .fits__stone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s4);
+  padding: var(--s2) var(--s5) var(--s2) var(--s2);
+  background: var(--white);
+  border: var(--hairline);
+}
+.fye .fits__stone :where(img) { width: 60px; height: 60px; object-fit: cover; }   /* thumbnail, as pdx-enq__thumb */
+.fye .fits__for,
+.fye .fits__line { display: block; line-height: 1.4; }
+.fye .fits__for {
+  font-size: var(--fs-eyebrow);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tr-eyebrow);
+  text-transform: uppercase;
+}
+.fye .fits__line { font-size: var(--fs-small); }
+
+/* Four across, as every other product row. */
+.fye .fits__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s7) var(--s5);
+}
+.fye .fits__grid:empty { display: none; }
+.fye .fits__card { display: flex; flex-direction: column; gap: var(--s4); }
+.fye .fits__card .pcard { flex: 1 1 auto; }
+.fye .fits__card .pcard__media { background: var(--white); }
+.fye .fits__shown { font-size: var(--fs-fine); color: var(--ink-soft); }
+.fye .fits__add { width: 100%; padding-inline: var(--s3); letter-spacing: 0.12em; }
+.fye .fits__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s4) var(--s7);
+  margin-top: var(--s9);
+}
+.fye .fits__foot :where(p) { margin: 0; font-size: var(--fs-pdx-lead); }
+
+/* `.band` sets no display, but keep the swap honest whatever it gains. */
+.fye .band[data-fye-fits-none][hidden],
+.fye .fits[hidden] { display: none; }
+
+@media (max-width: 900px) {
+  .fye .fits__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s6) var(--s4);
+  }
+}
+
+@media (max-width: 560px) {
+  .fye .fits__stone { width: 100%; }
+  .fye .fits__add { font-size: var(--fs-pdx-meta); letter-spacing: 0.06em; }
+  .fye .fits__foot { flex-direction: column; text-align: center; }
+  .fye .fits__foot .btn { width: 100%; }
+}
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Rings this stone fits",
+  "tag": "section",
+  "class": "fye-stone-rings",
+  "settings": [
+    { "type": "paragraph", "content": "Loose stone pages only. Shows catalogue rings made for this shape and size, or an offer to design one when nothing fits." },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Choose a setting" },
+    { "type": "range", "id": "count", "label": "Most rings to show", "min": 4, "max": 12, "step": 4, "default": 12 }
+  ],
+  "presets": [{ "name": "Rings this stone fits" }]
+}
+{% endschema %}

@@ -4400,3 +4400,19 @@ Ship: `./tools/fye push "Hide diamond quality on plain mounts"`.
 - fye-pdx-assure: the loose stone tile said "Traceable origin", now "Ask us about its origin". Loose Diamonds &
   Gems: "Kimberley Process certified" is now "Sourced through the Kimberley Process".
 Ship: `./tools/fye push "Diamond sourcing wording"`.
+
+## 22/12/2026: Product pages, made-to-order enquiries and rings a stone fits (Ed)
+Design approved by Ed 22/12/2026; decisions and data notes in the project doc claude/product-page-enquiry-design.md.
+- Rings: a "Every ring is made to order" line under the price, a "Nearly the one?" panel under Add to bag
+  (snippets/fye-pdx-ask, fye-pdx-chips) and a closing band (sections/fye-made-for-you). Bracelets and stock pieces
+  keep Speak to us. The band's wording is a setting per template: London workshop, or "in the UK" on product.json,
+  plain and signet.
+- Loose stones: Add to bag first, then the characteristics, then a teal "Want this diamond in a ring?" panel. It
+  replaces Speak to us and the "Browse settings" box.
+- sections/fye-stone-rings replaces "More stones like this" on product.diamond.json: up to 12 rings whose carat window
+  holds the stone, read from templates/collection.fye-fits.liquid by fye-ui.js (RINGS THIS STONE FITS), or the
+  "Let us design a ring" band when nothing fits. White diamonds in stock: "Add my diamond" opens the ring with the
+  stone chosen (?fyec=). Gemstones, fancy colours and sourced-to-order diamonds: the button opens the enquiry popup.
+- fye-pdx-enquire: any data-pdx-ask button gives the popup its own title and the same choices, sent as one line.
+  The message box now sits above the contact choices. Lead names: "Made to order enquiry", "Stone setting enquiry".
+Ship: `./tools/fye ship "Product pages: made-to-order enquiries and rings this stone fits"`.

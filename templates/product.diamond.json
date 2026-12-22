@@ -22,27 +22,17 @@
         "reassurance": "Every stone is supplied with its certificate. Free insured UK delivery."
       }
     },
-    "related": {
-      "type": "fye-related-products",
+    "rings": {
+      "type": "fye-stone-rings",
       "settings": {
-        "source": "related",
-        "fallback": true,
-        "count": 4,
-        "eyebrow": "You may also like",
-        "heading": "Similar Rings",
-        "heading_fallback": "More stones like this",
-        "intro": "",
-        "align": "center",
-        "flank": true,
-        "ground": "ivory",
-        "link_label": "",
-        "link_url": ""
+        "eyebrow": "Choose a setting",
+        "count": 12
       }
     }
   },
   "order": [
     "main",
-    "related"
+    "rings"
   ]
 }
 

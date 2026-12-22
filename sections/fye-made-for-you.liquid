@@ -1,0 +1,43 @@
+{%- comment -%}
+  fye-made-for-you: the closing band on every ring page (Ed, 22/12/2026).
+  Sits after "Similar Rings": the shopper has seen the ring and its
+  neighbours, and this says plainly that we will make the one they have in
+  mind.
+
+  The copy is a setting because the workshop sentence differs by range.
+  Engagement, eternity and set wedding rings: "in our London workshop".
+  Plain wedding rings and signets: "in the UK", never London (site facts
+  sheet, 22/12/2026). The default is the UK line, so a template that forgets
+  to set it cannot claim too much.
+
+  Its first button opens the product enquiry popup, which main-product
+  renders on the same page.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+-%}
+<section class="band band--teal" data-screen-label="Made to order for you">
+  {%- render 'fye-made-band',
+        eyebrow: s.eyebrow,
+        heading: s.heading,
+        copy: s.copy,
+        cta: s.cta_label,
+        thing: 'ring',
+        diary: s.diary_url -%}
+</section>
+
+{% schema %}
+{
+  "name": "Made to order band",
+  "tag": "section",
+  "class": "fye-made-for-you",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Made to order for you" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Not quite the ring you had in mind?" },
+    { "type": "textarea", "id": "copy", "label": "Wording", "default": "Every ring we sell is made to order in the UK. We can change the details, or design something new from your idea.", "info": "Say London workshop only for engagement, eternity and set wedding rings." },
+    { "type": "text", "id": "cta_label", "label": "Button label", "default": "Tell us what you want" },
+    { "type": "url", "id": "diary_url", "label": "Consultation link" }
+  ],
+  "presets": [{ "name": "Made to order band" }]
+}
+{% endschema %}

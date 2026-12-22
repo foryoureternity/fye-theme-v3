@@ -773,6 +773,14 @@
         <p class="pdx__micro">{{ s.pdx_micro | default: 'VAT included · Handmade to order in the UK · Free insured delivery' }}</p>
         </div>
 
+        {%- unless is_bracelet or is_stock -%}
+          <div class="pdx__mto">
+            {%- render 'icon', name: 'edit', size: 22 -%}
+            <p><strong>Every ring is made to order.</strong> Like this one, but want something changed?</p>
+            <a class="pdx__caps" href="#ask">Ask us</a>
+          </div>
+        {%- endunless -%}
+
         <hr class="pdx__rule">
 
         {%- comment -%} ---- Metal ---- {%- endcomment -%}
@@ -1429,17 +1437,30 @@
         -%}
         {%- render 'fye-pdx-delivery', lead_min: lead_min, lead_max: lead_max, unit: deliv_unit, sub: deliv_sub -%}
         </div>
+
+        {%- comment -%}
+          "Nearly the one?" (Ed, 22/12/2026). Inside the form only so that it
+          stays above the reassurance tiles on a phone; its chips are plain
+          buttons and post nothing. Rings only.
+        {%- endcomment -%}
+        {%- unless is_bracelet or is_stock -%}
+          {%- render 'fye-pdx-ask', settings: s, kind: 'ring', noun: noun, is_plain: is_plain, is_engagement: is_engagement, is_signet: size_variant -%}
+        {%- endunless -%}
       {%- endform -%}
 
       {%- comment -%} ---- Buy box, part two: reassurance and reference ---- {%- endcomment -%}
       <div class="pdx__buy pdx__buy--b">
         {%- liquid
           assign offer_kind = 'ring'
+          assign show_talk = false
           if is_bracelet
             assign offer_kind = 'none'
           endif
+          if is_bracelet or is_stock
+            assign show_talk = true
+          endif
         -%}
-        {%- render 'fye-pdx-engage', product: p, settings: s, context: 'form', noun: noun, offer: offer_kind, is_plain: is_plain, is_engagement: is_engagement -%}
+        {%- render 'fye-pdx-engage', product: p, settings: s, context: 'form', noun: noun, offer: offer_kind, is_plain: is_plain, is_engagement: is_engagement, talk: show_talk -%}
 
         {%- assign details_heading = noun | capitalize | append: ' details' -%}
         <div class="pdx__accs">
@@ -1513,5 +1534,11 @@
     </div>
   </div>
 
-  {%- render 'fye-pdx-enquire', product: p, noun: noun, price: current.price -%}
+  {%- liquid
+    assign ask_kind = 'ring'
+    if is_bracelet or is_stock
+      assign ask_kind = ''
+    endif
+  -%}
+  {%- render 'fye-pdx-enquire', product: p, noun: noun, price: current.price, ask: ask_kind, is_plain: is_plain, is_engagement: is_engagement, is_signet: size_variant -%}
 </section>

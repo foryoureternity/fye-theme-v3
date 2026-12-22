@@ -34,9 +34,11 @@
   shorthand, not a name customers use (Ed, 25/09/2026).
 
   Parameters: product, settings, context ('form' on rings, 'card' on stones),
-    noun ('ring' | 'diamond' | 'sapphire' …), offer ('ring' | 'stone'),
-    is_plain, is_engagement, stone_words (stones: "0.31ct round"),
-    offer_url (stones: the settings collection for this shape)
+    noun ('ring' | 'diamond' | 'sapphire' …), offer ('ring' | 'none'),
+    is_plain, is_engagement,
+    talk (false on rings and stones since 22/12/2026: the made-to-order
+    panel, fye-pdx-ask, carries the enquiry button, phone, WhatsApp and
+    diary there. Bracelets and stock pieces still get Speak to us)
 {%- endcomment -%}
 {%- liquid
   assign s = settings
@@ -94,12 +96,6 @@
   endif
   if offer == 'none'
     assign show_offer = false
-  elsif offer == 'stone'
-    assign offer_title = 'Want this ' | append: noun | append: ' set in a ring?'
-    assign offer_line = 'Choose a handmade setting that suits a ' | append: stone_words | append: ' ' | append: noun | append: '.'
-    assign offer_cta = 'Browse settings'
-    assign offer_link = offer_url | default: s.setting_link | default: '/collections/engagement-rings'
-    assign show_offer = true
   elsif is_engagement
     assign offer_title = 'Planning your wedding rings too?'
     assign offer_line = 'Buy your engagement ring from us and enjoy ' | append: pct | append: '% off your wedding rings.'
@@ -169,6 +165,7 @@
 </div>
 </div>
 
+{%- unless talk == false -%}
 <div class="pdx__talk">
   <p class="pdx__talkeyebrow">{{ s.pdx_talk_eyebrow | default: 'Prefer to talk it through?' }}</p>
   <h2 class="pdx__talktitle">{{ s.pdx_talk_heading | default: 'Speak to us' }}</h2>
@@ -180,6 +177,7 @@
     <span>{{ s.pdx_hours | default: 'Mon–Fri, 9am–6pm' }}</span>
   </p>
 </div>
+{%- endunless -%}
 
 {%- if show_offer -%}
   <div class="pdx__offer" data-pdx-offer>

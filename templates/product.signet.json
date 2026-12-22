@@ -38,11 +38,21 @@
         "link_label": "",
         "link_url": ""
       }
+    },
+    "made": {
+      "type": "fye-made-for-you",
+      "settings": {
+        "eyebrow": "Made to order for you",
+        "heading": "Not quite the ring you had in mind?",
+        "copy": "Every signet ring we sell is made to order in the UK. We can change the face, the metal or the engraving, or design something new from your idea.",
+        "cta_label": "Tell us what you want"
+      }
     }
   },
   "order": [
     "main",
-    "related"
+    "related",
+    "made"
   ]
 }
 

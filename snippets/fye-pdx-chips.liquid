@@ -1,0 +1,39 @@
+{%- comment -%}
+  fye-pdx-chips: the choices on the made-to-order enquiry (Ed, 22/12/2026).
+  One list, rendered twice on purpose: in the panel under the buy box
+  (place 'panel') and inside the enquiry popup (place 'popup'). They are two
+  controls in two places, not one component hidden at a width, and fye-ui.js
+  keeps the popup's copy in step with the panel's when it opens.
+
+  Buttons with aria-pressed, not checkboxes: the ring page's own form reads
+  every field inside it, and the popup sends one written line, not five.
+
+  Parameters: place, kind ('ring' | 'stone'), is_plain, is_engagement,
+    is_signet
+{%- endcomment -%}
+{%- liquid
+  if kind == 'stone'
+    assign legend = 'What would you like made?'
+    assign list = 'An engagement ring|Another ring|A pendant|Earrings|A bracelet|Not sure yet'
+  else
+    assign legend = 'What would you change?'
+    if is_signet
+      assign list = 'The face size or shape|The metal|The engraving|Something else'
+    elsif is_plain
+      assign list = 'The width or weight|The profile|The metal|Add diamonds or stones|Something else'
+    elsif is_engagement
+      assign list = 'The centre stone|Size or shape|The metal|The band or shoulders|Something else'
+    else
+      assign list = 'The stones|The setting|The metal|The width|Something else'
+    endif
+  endif
+  assign chips = list | split: '|'
+-%}
+<fieldset class="ask__set" data-pdx-chips="{{ place }}">
+  <legend class="ask__legend">{{ legend }}</legend>
+  <div class="ask__chips">
+    {%- for c in chips -%}
+      <button type="button" class="ask__chip" aria-pressed="false" data-pdx-chip="{{ c }}">{{ c }}</button>
+    {%- endfor -%}
+  </div>
+</fieldset>

@@ -1,0 +1,37 @@
+{%- comment -%}
+  fye-made-band: the teal "we will make it for you" band (Ed, 22/12/2026).
+  Used by fye-made-for-you (ring pages) and fye-stone-rings (a stone no
+  catalogue ring fits). Its styles are in fye-core.css (.mfy).
+
+  Both buttons keep a real address: the first opens the product enquiry
+  popup, the second the consultation diary.
+
+  With a photograph, the three steps go between the words and the buttons
+  beside it; without one they take the second column.
+
+  Parameters: eyebrow, heading, copy, cta, thing ('ring' | 'piece'),
+    diary, image (optional), image_alt
+{%- endcomment -%}
+{%- capture steps -%}
+  <ol class="mfy__steps">
+    <li><span class="mfy__n" aria-hidden="true">1</span><span><strong>Tell us what you like</strong><span class="mfy__sub">{% if thing == 'ring' %}This ring, a photo, a sketch or a few words is enough to start.{% else %}A photo, a sketch or a few words is enough to start.{% endif %}</span></span></li>
+    <li><span class="mfy__n" aria-hidden="true">2</span><span><strong>We reply with ideas and a price</strong><span class="mfy__sub">One of our team replies personally, usually within one working day.</span></span></li>
+    <li><span class="mfy__n" aria-hidden="true">3</span><span><strong>We make your {{ thing }}</strong><span class="mfy__sub">Bespoke {{ thing }}s take 2 to 5 weeks, depending on the job.</span></span></li>
+  </ol>
+{%- endcapture -%}
+<div class="wrap mfy">
+  {%- if image != blank -%}
+    {{ image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400,600,900', sizes: '(max-width: 900px) 100vw, 50vw', alt: image_alt, class: 'mfy__img' }}
+  {%- endif -%}
+  <div class="mfy__words">
+    {%- if eyebrow != blank -%}<p class="eyebrow">{{ eyebrow }}</p>{%- endif -%}
+    <h2 class="mfy__title">{{ heading }}</h2>
+    <p class="lead">{{ copy }}</p>
+    {%- if image != blank -%}{{ steps }}{%- endif -%}
+    <div class="mfy__btns">
+      <a class="btn" href="/pages/contact-us#popup-contact" data-fye-popup="pdx-enquire" data-pdx-ask>{{ cta }}</a>
+      <a class="btn btn--outline" href="{{ diary | default: 'https://calendar.app.google/UKFkGvMLzAYEviqy8' }}" target="_blank" rel="noopener">Book a consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+  {%- if image == blank -%}{{ steps }}{%- endif -%}
+</div>

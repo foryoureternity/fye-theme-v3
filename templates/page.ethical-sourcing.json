@@ -71,7 +71,7 @@
           "settings": {
             "number": "01",
             "heading": "Natural diamonds and the question of origin",
-            "body": "<p>The concern most people have is avoiding stones connected to conflict or exploitation. All natural diamonds we supply are sourced through the Kimberley Process, the international certification scheme that keeps conflict diamonds out of the legitimate supply chain. It covers rough stones only, so we treat it as a starting point.</p><p>Beyond that baseline, some diamonds now come with stronger traceability, allowing their journey to be followed more closely from source to setting. Where that level of provenance matters to you it is worth asking for specifically, because it is not automatic for every stone.</p>"
+            "body": "<p>The concern most people have is avoiding stones connected to conflict or exploitation. All natural diamonds we supply are sourced through the Kimberley Process, the international certification scheme that keeps conflict diamonds out of the legitimate supply chain. It covers rough stones only, so we treat it as a starting point. Our diamond suppliers confirm in writing that their diamonds come from legitimate sources not involved in funding conflict.</p><p>Some diamonds also come with a record of where they were mined, but most do not. If origin matters to you, tell us before we choose your diamond and we will look for one with a documented source.</p>"
           }
         },
         "p2": {
@@ -79,7 +79,7 @@
           "settings": {
             "number": "02",
             "heading": "Why many people choose lab-grown",
-            "body": "<p>Lab-grown diamonds appeal to people who want to step around mining questions altogether. Because they are created in controlled conditions there is no mining, no extraction and a clearer chain of custody.</p><p>They are not automatically greener in every respect, since growing diamonds uses significant energy. For many buyers the absence of mining is nonetheless the deciding factor. It is a personal judgement rather than a simple right answer, and we will not pretend otherwise.</p>"
+            "body": "<p>Lab-grown diamonds appeal to people who want to step around mining questions altogether. Laboratory-grown diamonds are grown, not mined.</p><p>They are not automatically greener in every respect, since growing diamonds uses significant energy. For many buyers the absence of mining is nonetheless the deciding factor. It is a personal judgement rather than a simple right answer, and we will not pretend otherwise.</p>"
           }
         },
         "p3": {
@@ -125,7 +125,7 @@
         "narrow": true,
         "eyebrow": "Our Commitment",
         "heading": "Sourced to Your Specification, Documented",
-        "body": "<p>Every stone is sourced after you have told us cut, colour, clarity, carat, report and origin. Nothing is bought in bulk to clear, which is why we can almost always find a better stone for your budget than a stock-led retailer, and why we can source to an origin requirement rather than offering whatever happens to be in the case.</p><p>Natural diamonds come with clear stone information. Every lab-grown centre stone comes with its own grading report. Precious metals are recycled and responsibly sourced as standard. Every ring is built to order, and our engagement and eternity rings are made in our London workshop.</p>"
+        "body": "<p>Every stone is sourced after you have told us cut, colour, clarity, carat, report and origin. Nothing is bought in bulk to clear, which is why we can almost always find a better stone for your budget than a stock-led retailer, and why we can look for a stone with a documented source if origin matters to you, rather than offering whatever happens to be in the case.</p><p>Natural diamonds come with clear stone information. Every lab-grown centre stone comes with its own grading report. Precious metals are recycled and responsibly sourced as standard. Every ring is built to order, and our engagement and eternity rings are made in our London workshop.</p>"
       }
     },
     "ask": {
@@ -200,7 +200,7 @@
           "type": "qa",
           "settings": {
             "q": "What is the Kimberley Process?",
-            "a": "<p>An international certification scheme, established in 2003, that keeps conflict diamonds out of the legitimate supply chain by requiring shipments of rough diamonds to be certified as conflict-free. All natural diamonds we supply comply with it. It is the industry baseline rather than the ceiling.</p>"
+            "a": "<p>An international certification scheme, established in 2003, that keeps conflict diamonds out of the legitimate supply chain by requiring shipments of rough diamonds to be certified as conflict-free. All natural diamonds we supply are sourced through it. It is the industry baseline rather than the ceiling.</p>"
           }
         },
         "q2": {
@@ -214,7 +214,7 @@
           "type": "qa",
           "settings": {
             "q": "Can you tell me exactly which mine a diamond came from?",
-            "a": "<p>Sometimes. Some diamonds now carry stronger traceability that follows the stone from source to setting, and where that matters to you we can source specifically for it. For many stones the honest answer is that the supply chain does not support that level of detail, and we would rather say so than guess.</p>"
+            "a": "<p>Sometimes. Some diamonds come with a documented source. If origin matters to you, tell us before we choose your diamond and we will look for one. For many stones the honest answer is that the supply chain does not support that level of detail, and we would rather say so than guess.</p>"
           }
         },
         "q4": {

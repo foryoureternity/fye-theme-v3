@@ -8,7 +8,7 @@
         "narrow": true,
         "eyebrow": "The short answer",
         "heading": "Should I choose a lab-grown or a natural diamond?",
-        "body": "<p>Both are real diamonds, with the same chemical and optical nature, graded by the same laboratories on the same Four Cs. The differences that matter are origin and rarity: a natural diamond formed in the earth and carries geological scarcity, while a lab-grown diamond is grown in controlled conditions. We offer both, independently graded by GIA or IGI, and explain the trade-offs plainly so you can choose for yourself.</p>"
+        "body": "<p>Both are diamond. One formed in the earth, the other was grown in a laboratory. They share the same chemical and optical nature, and the same laboratories grade them on the same Four Cs. The differences that matter are origin and rarity. We offer both, independently graded by GIA or IGI, and explain the trade-offs plainly so you can choose for yourself.</p>"
       }
     },
     "heading": {
@@ -27,7 +27,7 @@
         "sub": {
           "type": "2",
           "settings": {
-            "content": "<p>Both are real diamonds. The differences that matter are origin, rarity and price</p>"
+            "content": "<p>Both are diamond. One formed in the earth, the other was grown in a laboratory. The differences that matter are origin, rarity and price</p>"
           }
         }
       },
@@ -130,7 +130,7 @@
         "show_head": true,
         "eyebrow": "Side by Side",
         "heading": "The Honest Comparison",
-        "intro": "Both are real diamonds and both can be beautiful. The differences that matter are origin, rarity and price, not appearance.",
+        "intro": "Both are diamond. One formed in the earth, the other was grown in a laboratory. Both can be beautiful. The differences that matter are origin, rarity and price, not appearance.",
         "headers": "Factor | Natural diamond | Lab-grown diamond",
         "first_col_bold": true,
         "note": "We are always clear about which a stone is, and we document the specification with your order so the piece is straightforward to insure and identify in future."
@@ -214,7 +214,7 @@
           "type": "term",
           "settings": {
             "heading": "Stepping around mining questions",
-            "body": "<p>No mining and a clearer chain of custody. Not automatically greener in every respect, since growing diamonds uses energy, but for many people the absence of mining is the deciding factor.</p>"
+            "body": "<p>Laboratory-grown diamonds are grown, not mined. They are not automatically greener in every respect, since growing diamonds uses energy, but for many people the absence of mining is the deciding factor.</p>"
           }
         }
       },

@@ -4416,3 +4416,11 @@ Design approved by Ed 22/12/2026; decisions and data notes in the project doc cl
 - fye-pdx-enquire: any data-pdx-ask button gives the popup its own title and the same choices, sent as one line.
   The message box now sits above the contact choices. Lead names: "Made to order enquiry", "Stone setting enquiry".
 Ship: `./tools/fye ship "Product pages: made-to-order enquiries and rings this stone fits"`.
+
+## 22/12/2026: Sourcing statements after the supplier audit (Ed)
+Approved lines are in the project doc claude/site-facts-sheet.md. "Clear chain of custody" removed from Ethical
+Sourcing, Lab-Grown Diamonds and Fancy Lab Diamonds: no supplier evidence. Ethical Sourcing now carries the supplier
+confirmation and "If origin matters to you, tell us...", and no longer promises to source to an origin.
+"Both are real diamonds" on Lab-Grown Diamonds is now "Both are diamond. One formed in the earth, the other was grown in a laboratory".
+Edward kept "ethically sourced", "responsibly sourced" and the recycled metals wording as they are.
+Ship: `./tools/fye push "Sourcing statements after supplier audit"`.

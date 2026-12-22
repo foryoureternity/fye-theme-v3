@@ -5839,6 +5839,12 @@
       var stone = island ? JSON.parse(island.textContent) : null;
       var grid = sect.querySelector('[data-fye-fits-grid]');
       found.forEach(function (r) { grid.appendChild(card(sect, r, stone)); });
+      if (found.length === 1) {
+        var h = sect.querySelector('h2');
+        var intro = sect.querySelector('h2 + p');
+        if (h) h.textContent = sect.getAttribute('data-one-heading');
+        if (intro) intro.textContent = sect.getAttribute('data-one-intro');
+      }
     }).catch(function () {
       /* The heading, the stone and "See all oval settings" still stand. */
       sect.__fyeFits = false;

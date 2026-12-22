@@ -4413,6 +4413,7 @@ Design approved by Ed 22/12/2026; decisions and data notes in the project doc cl
   holds the stone, read from templates/collection.fye-fits.liquid by fye-ui.js (RINGS THIS STONE FITS), or the
   "Let us design a ring" band when nothing fits. White diamonds in stock: "Add my diamond" opens the ring with the
   stone chosen (?fyec=). Gemstones, fancy colours and sourced-to-order diamonds: the button opens the enquiry popup.
+- Follow-up, same day: a row of fewer than four rings is centred, and when only one fits the heading and intro say so.
 - fye-pdx-enquire: any data-pdx-ask button gives the popup its own title and the same choices, sent as one line.
   The message box now sits above the contact choices. Lead names: "Made to order enquiry", "Stone setting enquiry".
 Ship: `./tools/fye ship "Product pages: made-to-order enquiries and rings this stone fits"`.

@@ -153,6 +153,18 @@
     assign intro = 'Each of these settings is made for ' | append: an | append: ' ' | append: shape_down | append: ' diamond of this size. Tell us which you like and we will make it for your diamond.'
   endif
 
+  comment
+    ── One ring only ──
+    A large cushion, for one, fits a single setting. fye-ui.js swaps these in
+    when the feed finds exactly one (Ed, 22/12/2026).
+  endcomment
+  assign one_heading = 'A ring this ' | append: noun | append: ' fits'
+  if is_gem
+    assign one_intro = 'This setting suits ' | append: an | append: ' ' | append: shape_down | append: ' of about this size. We can make it for your ' | append: noun | append: ', or design something new around it.'
+  else
+    assign one_intro = 'This setting is made for ' | append: an | append: ' ' | append: shape_down | append: ' diamond of this size. We can set your diamond in it, or design something new around it.'
+  endif
+
   assign heading = 'Rings this ' | append: noun | append: ' fits'
   assign band_heading = 'Let us design a ring around this ' | append: noun
   assign cut_words = 'A stone like this'
@@ -174,6 +186,8 @@
          data-yellow="{{ yellow }}"
          data-gem="{{ is_gem }}"
          data-action="{{ action }}"
+         data-one-heading="{{ one_heading | escape }}"
+         data-one-intro="{{ one_intro | escape }}"
          data-max="{{ s.count | default: 12 }}">
   <div class="wrap">
     {%- render 'sect-head', show: true, eyebrow: s.eyebrow, heading: heading, intro: intro -%}
@@ -263,14 +277,22 @@
 }
 .fye .fits__line { font-size: var(--fs-small); }
 
-/* Four across, as every other product row. */
+/* Four across, as every other product row. Flex, not grid, so a row with
+   fewer than four rings sits in the middle rather than on the left. */
 .fye .fits__grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: var(--s7) var(--s5);
 }
 .fye .fits__grid:empty { display: none; }
-.fye .fits__card { display: flex; flex-direction: column; gap: var(--s4); }
+.fye .fits__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  flex: 0 0 calc((100% - (3 * var(--s5))) / 4);
+  min-width: 0;
+}
 .fye .fits__card .pcard { flex: 1 1 auto; }
 .fye .fits__card .pcard__media { background: var(--white); }
 .fye .fits__shown { font-size: var(--fs-fine); color: var(--ink-soft); }
@@ -290,10 +312,8 @@
 .fye .fits[hidden] { display: none; }
 
 @media (max-width: 900px) {
-  .fye .fits__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--s6) var(--s4);
-  }
+  .fye .fits__grid { gap: var(--s6) var(--s4); }
+  .fye .fits__card { flex-basis: calc((100% - var(--s4)) / 2); }
 }
 
 @media (max-width: 560px) {

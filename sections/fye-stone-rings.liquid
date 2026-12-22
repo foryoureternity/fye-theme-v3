@@ -146,7 +146,7 @@
   endif
 
   if is_gem
-    assign intro = 'Each of these settings suits ' | append: an | append: ' ' | append: shape_down | append: ' of about this size. Tell us which you like and we will make it for your ' | append: noun | append: '.'
+    assign intro = 'These are examples of rings we can set your ' | append: noun | append: ' in. Each suits ' | append: an | append: ' ' | append: shape_down | append: ' of about this size. Tell us which you like and we will make it for you.'
   elsif action == 'add'
     assign intro = 'Each of these settings is made for ' | append: an | append: ' ' | append: shape_down | append: ' diamond of this size. Choose the one you like and we will set your diamond in it.'
   else
@@ -160,7 +160,7 @@
   endcomment
   assign one_heading = 'A ring this ' | append: noun | append: ' fits'
   if is_gem
-    assign one_intro = 'This setting suits ' | append: an | append: ' ' | append: shape_down | append: ' of about this size. We can make it for your ' | append: noun | append: ', or design something new around it.'
+    assign one_intro = 'This is an example of a ring we can set your ' | append: noun | append: ' in. It suits ' | append: an | append: ' ' | append: shape_down | append: ' of about this size, or we can design something new.'
   else
     assign one_intro = 'This setting is made for ' | append: an | append: ' ' | append: shape_down | append: ' diamond of this size. We can set your diamond in it, or design something new around it.'
   endif

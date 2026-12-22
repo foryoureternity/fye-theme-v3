@@ -1,0 +1,84 @@
+{%- comment -%}
+  fye-photo-note: says a coloured stone ring's photograph is an example
+  (Ed, 22/12/2026). 129 of the 442 coloured stone rings have no photograph of
+  their own stone: 113 show diamonds, 16 show another gem (eng40654 uses the
+  ruby photograph, eng40655 the sapphire one).
+
+  Driven by one product metafield, fye.photo_shows, holding what the
+  photograph shows: diamond, diamonds, ruby or sapphire. Blank means the
+  photograph is right and nothing is printed. When a true photograph is
+  added, clear the field and the wording goes.
+
+  What the ring is made with comes from its gem tag. Blue Sapphire is said as
+  "sapphire", as the titles say it.
+
+  Parameters: product, part ('tag' over the photograph, 'card' on a product
+    tile, 'sentence' under the thumbnails)
+{%- endcomment -%}
+{%- liquid
+  assign shows = product.metafields.fye.photo_shows.value | append: '' | strip
+  if shows != blank
+    if shows == 'diamonds'
+      assign shown = 'diamonds'
+    else
+      assign shown = 'a ' | append: shows
+    endif
+
+    assign many = false
+    if product.tags contains 'Eternity'
+      assign many = true
+    endif
+    assign gem = ''
+    if product.tags contains 'Fire Opal'
+      assign gem = 'fire opal'
+    elsif product.tags contains 'Opal'
+      assign gem = 'opal'
+    elsif product.tags contains 'Pink Sapphire'
+      assign gem = 'pink sapphire'
+    elsif product.tags contains 'Yellow Sapphire'
+      assign gem = 'yellow sapphire'
+    elsif product.tags contains 'Blue Sapphire'
+      assign gem = 'sapphire'
+    elsif product.tags contains 'Ruby'
+      assign gem = 'ruby'
+    elsif product.tags contains 'Emerald'
+      assign gem = 'emerald'
+    elsif product.tags contains 'Tanzanite'
+      assign gem = 'tanzanite'
+    elsif product.tags contains 'Aquamarine'
+      assign gem = 'aquamarine'
+    elsif product.tags contains 'Morganite'
+      assign gem = 'morganite'
+    endif
+
+    if gem == blank
+      assign made = 'the coloured stone you choose'
+    elsif many
+      if gem == 'ruby'
+        assign made = 'rubies'
+      else
+        assign made = gem | append: 's'
+      endif
+      if product.title contains '& Diamond'
+        assign made = made | append: ' and diamonds'
+      endif
+    else
+      assign first = gem | slice: 0
+      if 'aeiou' contains first
+        assign made = 'an ' | append: gem
+      else
+        assign made = 'a ' | append: gem
+      endif
+      assign made = made | append: ' in the centre'
+    endif
+  endif
+-%}
+{%- if shows != blank -%}
+  {%- if part == 'tag' -%}
+    <p class="pdx__tag">Example photo, shown with {{ shown }}</p>
+  {%- elsif part == 'card' -%}
+    <span class="pcard__note">Example photo, shown with {{ shown }}</span>
+  {%- else -%}
+    <p class="pdx__photonote"><strong>This photo is an example.</strong> It shows the ring with {{ shown }}. We can make it for you with {{ made }}.</p>
+  {%- endif -%}
+{%- endif -%}

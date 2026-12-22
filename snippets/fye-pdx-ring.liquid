@@ -673,6 +673,8 @@
           {%- endcomment -%}
           {%- if is_plain and metal_now != blank -%}
             <p class="pdx__tag">Shown in {{ metal_now }}</p>
+          {%- else -%}
+            {%- render 'fye-photo-note', product: p, part: 'tag' -%}
           {%- endif -%}
         </div>
 
@@ -714,6 +716,8 @@
             {%- endif -%}
           </ul>
         {%- endif -%}
+
+        {%- render 'fye-photo-note', product: p, part: 'sentence' -%}
       </div>
 
       {%- comment -%}

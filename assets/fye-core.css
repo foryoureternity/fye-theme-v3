@@ -1283,6 +1283,9 @@ a.visually-hidden:focus-visible {
   text-transform: uppercase;
   color: var(--ink);
 }
+.fye .pdx__photonote { margin: var(--s4) 0 0; font-size: var(--fs-small); line-height: 1.5; }
+.fye .pdx__photonote strong { font-weight: var(--fw-medium); }
+.fye .pcard__note { font-size: var(--fs-fine); color: var(--ink-soft); }
 
 .fye .pdx__thumbs {
   display: flex;

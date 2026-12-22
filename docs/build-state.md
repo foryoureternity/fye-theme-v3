@@ -4461,3 +4461,11 @@ Ship: `./tools/fye push "Page pass: home, ring pages, about, contact, consultati
 - Wedding Rings, when to order: 3 to 4 weeks, about eight weeks ahead, "we can often work faster". No quickest time is
   promised anywhere (Ed).
 Ship: `./tools/fye push "Guides: read online and PDF buttons, home favourites"`.
+
+## 22/12/2026: Example photos on coloured stone rings (Ed)
+- 129 coloured stone rings have no photograph of their own stone (113 show diamonds, 16 another gem). Store data: product
+  metafield fye.photo_shows says what the photograph shows; clear it when a true photograph is added.
+- snippets/fye-photo-note prints "Example photo, shown with a diamond" on the ring page photograph and on product cards,
+  and a sentence under the thumbnails. Blank field, nothing printed.
+- fye-stone-rings: on gemstone pages the intro now says the rings are examples we can set the stone in.
+Ship: `./tools/fye push "Coloured rings: say when the photo is an example"`.

@@ -157,6 +157,7 @@
           <span class="pcard__now">{{ product.price | money }}</span>
         {%- endif -%}
       </span>
+      {%- render 'fye-photo-note', product: product, part: 'card' -%}
     </span>
   </a>
 

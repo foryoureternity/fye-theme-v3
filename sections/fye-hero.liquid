@@ -191,7 +191,22 @@
   {%- endif -%}
 </div>
 
+{%- comment -%} Outside .hero, whose photograph turns every button inside it pale. {%- endcomment -%}
+{%- if s.button_link contains '#popup-shop' -%}
+  {%- render 'fye-shop-types' -%}
+{%- endif -%}
+
 {% stylesheet %}
+/* The "Shop all jewellery" window (snippets/fye-shop-types.liquid). */
+.fye .pop--shop { width: min(560px, calc(100vw - (2 * var(--pad-x)))); text-align: left; }
+.fye .shopt__group { margin: var(--s5) 0 var(--s2); font-size: var(--fs-small); color: var(--ink-soft); }
+.fye .shopt { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); }
+.fye .shopt .btn { width: 100%; text-align: center; }
+@media (max-width: 480px) {
+  .fye .shopt { grid-template-columns: 1fr; gap: var(--s2); }
+  .fye .shopt__group { margin-top: var(--s4); }
+}
+
 .fye .hero__in {
   display: flex;
   flex-direction: column;

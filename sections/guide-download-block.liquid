@@ -133,14 +133,16 @@
    whether a title wraps or not (handoff 11/10/2026). */
 @media (min-width: 769px) {
   .fye .guides__title { min-height: calc(2em * var(--lh-heading)); }
+  /* 22/12/2026: one title now runs to three lines, so the button sits at the
+     foot of the column rather than under its own title. */
+  .fye .guides__words { flex: 1; }
+  .fye .guides__words .btn { margin-top: auto; }
 }
 .fye .guides__blurb {
   margin: 0;
   font-size: var(--fs-fine);
   color: var(--ink-soft);
 }
-.fye .guides__words .btn { margin-top: var(--s1); }
-
 /* The blurb is the first thing to go when six share a row — it is a nice-to-
    have and the title plus cover already say which guide this is. */
 @media (min-width: 1101px) {

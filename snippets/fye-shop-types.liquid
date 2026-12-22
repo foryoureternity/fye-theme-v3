@@ -1,0 +1,45 @@
+{%- comment -%}
+  fye-shop-types: the "Shop all jewellery" window (Ed, 22/12/2026).
+  Rendered by fye-hero, and only when its first button's link ends in
+  #popup-shop. The home hero uses /collections/all#popup-shop, so the window
+  opens when JavaScript runs and the full collection opens when it does not.
+
+  Opening, closing, Escape and the backdrop all come from the popup script in
+  fye-ui.js, through data-fye-popup-panel. The .pop look comes from
+  fye-popups; the .shopt rules are in fye-hero's stylesheet, because a snippet
+  cannot carry one.
+
+  To add a type, add a link to the right group. Each one should open a
+  collection that has pieces in it.
+{%- endcomment -%}
+<dialog class="pop pop--shop" id="fye-popup-shop" data-fye-popup-panel="shop" aria-label="Shop all jewellery">
+  <div class="pop__in pop__in--noimage">
+    <div class="pop__body">
+      <button class="pop__close" type="button" data-fye-popup-close aria-label="Close">
+        {%- render 'icon', name: 'close', size: 18 -%}
+      </button>
+      <p class="eyebrow">Shop all jewellery</p>
+      <p class="pop__title" role="heading" aria-level="2">What are you looking for?</p>
+
+      <p class="shopt__group" id="shopt-rings">Rings</p>
+      <div class="shopt" role="group" aria-labelledby="shopt-rings">
+        <a class="btn btn--outline" href="/collections/engagement-rings">Engagement rings</a>
+        <a class="btn btn--outline" href="/collections/wedding-rings">Wedding rings</a>
+        <a class="btn btn--outline" href="/collections/eternity-rings">Eternity rings</a>
+        <a class="btn btn--outline" href="/collections/signet-rings">Signet rings</a>
+      </div>
+
+      <p class="shopt__group" id="shopt-wrist">Bracelets and anklets</p>
+      <div class="shopt" role="group" aria-labelledby="shopt-wrist">
+        <a class="btn btn--outline" href="/collections/bracelets">Bracelets</a>
+        <a class="btn btn--outline" href="/collections/anklets">Anklets</a>
+      </div>
+
+      <p class="shopt__group" id="shopt-stones">Loose stones</p>
+      <div class="shopt" role="group" aria-labelledby="shopt-stones">
+        <a class="btn btn--outline" href="/collections/loose-diamonds">Diamonds</a>
+        <a class="btn btn--outline" href="/collections/gemstones">Gemstones</a>
+      </div>
+    </div>
+  </div>
+</dialog>

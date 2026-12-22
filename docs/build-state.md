@@ -4438,3 +4438,16 @@ Ship: `./tools/fye push "Sourcing statements after supplier audit"`.
 Ship: `./tools/fye push "Guide chapter links, consultation buttons and names"`.
 - Ed, same day: no "The Ring Curator" and no renaming of News. The header button stays Design Your Own Ring and the tool
   stays Ring Matchmaker. Restored word for word straight after the first push. Do not rename either again.
+
+## 22/12/2026: Content review, page pass group A (Ed approved the wording line by line)
+- Home: "Shop all jewellery" opens a window (snippets/fye-shop-types, rendered by fye-hero when the button link ends in
+  #popup-shop). Without JavaScript it opens /collections/all. Bespoke section gains "How bespoke works".
+- Engagement, Wedding, Eternity: consultation panel is "Book a free consultation" and goes to London Consultations.
+  Guides, bespoke, sizing and sourcing are now links wherever these pages name them.
+- Facts now the same everywhere here: every diamond over 0.15ct certified; hallmarked at a UK Assay Office; three months'
+  salary; L to N; wide bands from 6 mm, a quarter to half a size; 9ct, 14ct, 18ct; rub-over the most protective setting.
+- Contact says no showroom "helps keep our prices down". Ed asked for that line; it is a deliberate exception to never
+  selling on price. Consultations keeps "Edward and the team".
+- guide-download-block: buttons line up when one title runs to three lines.
+- STILL OPEN with Ed: the "Our most popular rings" block, the guide buttons, when to order wedding rings.
+Ship: `./tools/fye push "Page pass: home, ring pages, about, contact, consultations"`.

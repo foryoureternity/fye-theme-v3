@@ -32,7 +32,7 @@
         "eyebrow": "We'd love to hear from you",
         "heading": "Get in touch",
         "heading_tag": "h2",
-        "intro": "<p>Tell us a little about what you are looking for and we will come back to you personally. If you would rather talk it through, the phone and WhatsApp are answered by us, not a call centre.</p>",
+        "intro": "<p>Tell us a little about what you are looking for and we will come back to you personally. If you would rather talk it through, the phone and WhatsApp are answered by us, not a call centre.</p><p>We meet by appointment across London, or by video. We have no walk-in showroom, which helps keep our prices down. See <a href=\"/pages/london-consultation\">how a consultation works</a>.</p>",
         "photo": "shopify://shop_images/Ring_21.jpg",
         "photo_alt": "A For Your Eternity ring held for a client",
         "button_label": "Send message",
@@ -87,7 +87,7 @@
         },
         "trust_shipping": {
           "type": "shipping",
-          "settings": { "illustration": "shipping", "text": "<p>Free, insured shipping</p>" }
+          "settings": { "illustration": "shipping", "text": "<p>Free, tracked and insured UK delivery</p>" }
         },
         "trust_resize": {
           "type": "shipping",
@@ -95,7 +95,7 @@
         },
         "trust_warranty": {
           "type": "shipping",
-          "settings": { "illustration": "warranty", "text": "<p>Lifetime warranty</p>" }
+          "settings": { "illustration": "warranty", "text": "<p>Lifetime warranty against manufacturing defects</p>" }
         },
         "trust_ethical": {
           "type": "shipping",

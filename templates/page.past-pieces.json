@@ -13,7 +13,7 @@
       "type": "heading-template",
       "blocks": {
         "crumbs": { "type": "3", "settings": {} },
-        "title": { "type": "1", "settings": { "heading": "Past Pieces: Rings We Have Made" } },
+        "title": { "type": "1", "settings": { "heading": "Past Pieces" } },
         "sub": {
           "type": "2",
           "settings": {
@@ -39,7 +39,7 @@
         "narrow": true,
         "eyebrow": "Past pieces",
         "heading": "Real commissions, made for our clients",
-        "body": "<p>Every piece in this gallery was made to order for a client. Some began as designs from our collections, some were designed from scratch, and most sit somewhere in between. Filter by ring type to see what is possible, then <a href=\"/pages/contact-us\">tell us where you would like to start</a>.</p>"
+        "body": "<p>Every piece in this gallery was made to order for a client. Some began as designs from our collections, some were designed from scratch, and most sit somewhere in between. Filter by type to see what is possible, read <a href=\"/pages/create-your-own-ring\">how a bespoke piece is made</a>, browse our <a href=\"/collections/engagement-rings\">engagement rings</a> and <a href=\"/collections/wedding-rings\">wedding rings</a>, or <a href=\"/pages/contact-us\">tell us where you would like to start</a>.</p>"
       }
     },
 

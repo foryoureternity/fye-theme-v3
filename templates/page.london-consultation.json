@@ -152,7 +152,7 @@
           "type": "term",
           "settings": {
             "heading": "Face to face in London",
-            "body": "<p>We can arrange a face-to-face meeting in London, by appointment, to look at stones and settings together. Tell us which part of London suits you when you book.</p>"
+            "body": "<p>We can arrange a face-to-face meeting in London, by appointment, to look at stones and settings together and try sample rings on. Tell us which part of London suits you when you book.</p>"
           }
         },
         "w2": {
@@ -203,7 +203,7 @@
         "narrow": true,
         "eyebrow": "Every Ring",
         "heading": "What Comes With It",
-        "body": "<p>Every centre diamond is certified by GIA or IGI, and our metals are recycled or come from suppliers certified to recognised responsible sourcing standards.</p><p>Every ring is covered by a lifetime warranty against manufacturing defects, with free resizing for life where the design allows, and free inspection and cleaning for life.</p>"
+        "body": "<p>Every diamond over 0.15ct is GIA or IGI certified, and our metals are recycled or come from suppliers certified to recognised responsible sourcing standards.</p><p>Every ring is covered by a lifetime warranty against manufacturing defects, with free resizing for life where the design allows, and free inspection and cleaning for life.</p>"
       }
     },
     "faq": {
@@ -234,14 +234,14 @@
           "type": "qa",
           "settings": {
             "q": "Do you work with natural and lab-grown diamonds?",
-            "a": "<p>Yes, both. Every centre diamond comes with a GIA or IGI grading report, and we also source sapphires and other coloured gemstones.</p>"
+            "a": "<p>Yes, both. Every diamond over 0.15ct is GIA or IGI certified, and we also source sapphires and other coloured gemstones.</p>"
           }
         },
         "q5": {
           "type": "qa",
           "settings": {
             "q": "How long does a ring take?",
-            "a": "<p>Once the design is confirmed, making takes 2 to 5 weeks depending on the job. Sourcing and design come first, so the earlier you get in touch the better.</p>"
+            "a": "<p>Rings from our collection normally take 3 to 4 weeks. For a bespoke ring, making takes 2 to 5 weeks depending on the job once the design is confirmed. Sourcing and design come first, so the earlier you get in touch the better.</p>"
           }
         },
         "q6": {

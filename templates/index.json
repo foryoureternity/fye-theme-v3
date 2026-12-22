@@ -23,7 +23,7 @@
         "logo_words_position": "start",
         "logo_width": 250,
         "button_label": "Shop all jewellery",
-        "button_link": "shopify://collections/all",
+        "button_link": "/collections/all#popup-shop",
         "button2_label": "Book a free consultation",
         "button2_link": "/pages/london-consultation",
         "link_label": "",
@@ -171,7 +171,7 @@
           "settings": {
             "col_dk": "8",
             "title": "",
-            "text": "<p>For Your Eternity is an independent London jeweller founded by Edward Marno in 2024 and a member of the National Association of Jewellers. We make engagement, wedding and eternity rings and diamond bracelets: more than 3,000 rings to configure online in platinum or gold, set with GIA or IGI certified natural or lab-grown diamonds, or coloured gemstones from sapphire and ruby to tanzanite and opal.</p><p>Engagement and eternity rings are made in our London workshop. Every piece is made to order, ethically sourced, transparently priced with the price fixed before we make, and hallmarked. Consultations are free, by appointment, in person across London or by video, phone or WhatsApp.</p>",
+            "text": "<p>For Your Eternity is an independent London jeweller <a href=\"/pages/about-us\">founded by Edward Marno</a> in 2024 and a member of the National Association of Jewellers. We make engagement, wedding and eternity rings and diamond bracelets: more than 3,000 rings to configure online in platinum or gold, set with GIA or IGI certified natural or lab-grown diamonds, or coloured gemstones from sapphire and ruby to tanzanite and opal.</p><p>Engagement and eternity rings are made in our London workshop. Every piece is made to order, <a href=\"/pages/ethical-sourcing\">ethically sourced</a>, transparently priced with the price fixed before we make, and <a href=\"/pages/hallmarking\">hallmarked</a>. <a href=\"/pages/london-consultation\">Consultations</a> are free, by appointment, in person across London or by video, phone or WhatsApp.</p>",
             "enable_image": false,
             "button_label": "",
             "button_link": "",
@@ -532,10 +532,19 @@
             "style": "btn",
             "trigger_class": "open-design-your-own"
           }
+        },
+        "btn_process": {
+          "type": "button",
+          "settings": {
+            "label": "How bespoke works",
+            "link": "/pages/create-your-own-ring",
+            "style": "btn--outline"
+          }
         }
       },
       "block_order": [
-        "btn_enquiry"
+        "btn_enquiry",
+        "btn_process"
       ],
       "settings": {
         "image": "shopify://shop_images/Ring_11.png",
@@ -836,14 +845,14 @@
           "type": "accor_item",
           "settings": {
             "title": "Who designs and makes the jewellery?",
-            "content": "<p>Every piece is designed with you, guided by our founder Edward Marno, made to order and hallmarked at the London or Birmingham Assay Office. Engagement and eternity rings are made in our London workshop. We are a member of the National Association of Jewellers, and For Your Eternity Ltd is registered at Companies House, number 16261484.</p>"
+            "content": "<p>Every piece is designed with you, guided by our founder Edward Marno, made to order and hallmarked at a UK Assay Office. Engagement and eternity rings are made in our London workshop. We are a member of the National Association of Jewellers, and For Your Eternity Ltd is registered at Companies House, number 16261484.</p>"
           }
         },
         "q3": {
           "type": "accor_item",
           "settings": {
             "title": "Are your diamonds certified and ethically sourced?",
-            "content": "<p>Yes. Every centre diamond, natural or lab-grown, comes with a GIA or IGI certificate shown on the listing; smaller stones are graded and the grade is listed. Natural diamonds are sourced under the Kimberley Process and the World Diamond Council System of Warranties, and our metals are responsibly sourced.</p>"
+            "content": "<p>Yes. Every diamond over 0.15ct, natural or lab-grown, is GIA or IGI certified; smaller stones are graded and the grade is listed. Natural diamonds are sourced under the Kimberley Process and the World Diamond Council System of Warranties, and our metals are responsibly sourced. <a href=\"/pages/ethical-sourcing\">How we source</a> explains more.</p>"
           }
         },
         "q4": {

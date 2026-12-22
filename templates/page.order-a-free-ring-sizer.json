@@ -37,7 +37,11 @@
     },
     "sizer": {
       "type": "fye-ring-sizer",
-      "settings": {}
+      "settings": {
+        "heading": "Where should we send it?",
+        "intro": "<p>We will pop a ring sizer in the post. It is the simplest way to find your size at home. Our <a href=\"/pages/find-your-ring-size\">ring size guide</a> shows how to use it, and we are happy to talk it through if you are unsure.</p>",
+        "reassurance": "UK addresses only. Your details are used to post the sizer and reply to you, nothing else. See our <a href=\"/pages/privacy-policy-2\">Privacy Policy</a>."
+      }
     }
   },
   "order": [

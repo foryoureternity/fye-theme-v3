@@ -409,8 +409,8 @@
         "btn_book": {
           "type": "button",
           "settings": {
-            "label": "Contact us",
-            "link": "/pages/contact-us#popup-contact",
+            "label": "Book a free consultation",
+            "link": "/pages/london-consultation",
             "style": "btn"
           }
         }
@@ -426,7 +426,7 @@
         "image_alt": "Ring presented for a personalised consultation",
         "placeholder": "Consultation photo",
         "eyebrow": "Your forever begins here",
-        "heading": "Book a personalised consultation",
+        "heading": "Book a free consultation",
         "body": "<ul><li>Ensure you choose the right ring</li><li>Discover different ring styles</li><li>Pick the right ring for your budget</li><li>Find out how to choose the correct size</li></ul>"
       }
     },
@@ -437,7 +437,7 @@
           "type": "accor_item",
           "settings": {
             "title": "How much should I spend on an engagement ring?",
-            "content": "<p>As much as you are comfortable with, and no more. The two months' salary rule was an advertising slogan, not advice. The setting, the stone's size and whether it is natural or lab-grown decide most of the price; our budget guide shows what each range buys. We will always tell you where money makes a visible difference and where it does not.</p>"
+            "content": "<p>As much as you are comfortable with, and no more. The three months' salary rule was an advertising slogan, not advice. The setting, the stone's size and whether it is natural or lab-grown decide most of the price; our <a href=\"/pages/engagement-ring-budget\">budget guide</a> shows how to divide it. We will always tell you where money makes a visible difference and where it does not.</p>"
           }
         },
         "q2": {
@@ -451,21 +451,21 @@
           "type": "accor_item",
           "settings": {
             "title": "Lab-grown or natural diamond?",
-            "content": "<p>Both are diamonds, chemically and optically identical, and both come with GIA or IGI certificates. Lab-grown costs less per carat, so the same spend buys a larger or higher-grade stone. Natural diamonds carry rarity and a documented origin. Neither is right for everyone; we show both side by side.</p>"
+            "content": "<p>Both are diamond. One formed in the earth, the other was grown in a laboratory. They look the same, and both come with GIA or IGI certificates. Lab-grown costs less per carat, so the same spend buys a larger or higher-grade stone. Natural diamonds are rarer. Neither is right for everyone; we show both side by side, and our <a href=\"/pages/lab-grown-diamonds\">comparison</a> goes through the differences.</p>"
           }
         },
         "q4": {
           "type": "accor_item",
           "settings": {
             "title": "Which diamond shape looks biggest?",
-            "content": "<p>Elongated shapes, oval, pear and marquise, look larger than a round of the same carat because more of the weight sits in the visible face. Round brilliants show the most sparkle; emerald and Asscher cuts show clarity and need a cleaner stone. Our diamond shapes page compares all ten.</p>"
+            "content": "<p>Elongated shapes, oval, pear and marquise, look larger than a round of the same carat because more of the weight sits in the visible face. Round brilliants show the most sparkle; emerald and Asscher cuts show clarity and need a cleaner stone. Our <a href=\"/pages/diamond-shapes\">diamond shapes page</a> compares them all.</p>"
           }
         },
         "q5": {
           "type": "accor_item",
           "settings": {
             "title": "How do I find out a ring size without asking?",
-            "content": "<p>Borrow a ring they wear on the same finger and we will measure it, or order our free UK ring sizer. If you have to guess, most women's ring sizes in the UK fall between K and N, and every ring includes free resizing for life, where the design allows, so a near miss is easily fixed.</p>"
+            "content": "<p>Borrow a ring they wear on the same finger and we will measure it, or order our <a href=\"/pages/order-a-free-ring-sizer\">free UK ring sizer</a>. If you have to guess, the most common women's sizes in the UK are L to N, and every ring includes free resizing for life, where the design allows, so a near miss is easily fixed. There are more ways in our <a href=\"/pages/find-your-ring-size\">ring size guide</a>.</p>"
           }
         },
         "q6": {
@@ -479,14 +479,14 @@
           "type": "accor_item",
           "settings": {
             "title": "Can I see rings in person before I buy?",
-            "content": "<p>Yes. We meet by appointment across London and bring the rings and stones you are considering; there is no showroom to visit on spec. If you are elsewhere, we do the same by video and post a ring sizer first.</p>"
+            "content": "<p>Yes. We <a href=\"/pages/london-consultation\">meet by appointment</a> across London, where you can try sample rings on and see stones; there is no showroom to visit on spec. If you are elsewhere, we do the same by video and post a ring sizer first.</p>"
           }
         },
         "q8": {
           "type": "accor_item",
           "settings": {
             "title": "Can I design my own engagement ring?",
-            "content": "<p>Yes, two ways. The Ring Matchmaker narrows our collection to the rings that fit what you describe. A bespoke commission starts with a conversation, then a CAD design you approve before anything is made, guided personally by our founder.</p>"
+            "content": "<p>Yes, two ways. The Ring Matchmaker narrows our collection to the rings that fit what you describe. A <a href=\"/pages/create-your-own-ring\">bespoke commission</a> starts with a conversation, then a CAD design you approve before anything is made, guided personally by our founder.</p>"
           }
         }
       },
@@ -568,7 +568,7 @@
         "band": "ivory",
         "narrow": true,
         "heading": "What are you choosing between?",
-        "body": "<p>Every engagement ring on this page is made to order in our London workshop in platinum or gold, in styles from solitaire and halo to trilogy and toi et moi, with ten diamond shapes or a coloured gemstone at the centre. Centre stones are natural or lab-grown, each with a GIA or IGI certificate, and every price is fixed before we make. Rings take 3 to 4 weeks; bespoke designs 2 to 5 weeks.</p><p>Read the <a href=\"/pages/engagement-ring-guide\">Engagement Ring Guide</a>, <a href=\"/pages/diamond-4cs\">the 4Cs explained</a> and our <a href=\"/pages/engagement-ring-budget\">note on budget</a>, or <a href=\"/pages/london-consultation\">book a free consultation</a>.</p>",
+        "body": "<p>Every engagement ring on this page is made to order in our London workshop in platinum or gold, in styles from solitaire and halo to trilogy and toi et moi, with ten diamond shapes or a coloured gemstone at the centre. Centre diamonds are natural or lab-grown, each GIA or IGI certified, and every price is fixed before we make. Rings take 3 to 4 weeks; bespoke designs 2 to 5 weeks.</p><p>Read the <a href=\"/pages/engagement-ring-guide\">Engagement Ring Guide</a>, <a href=\"/pages/diamond-4cs\">the 4Cs explained</a> and our <a href=\"/pages/engagement-ring-budget\">note on budget</a>, look through our <a href=\"/pages/jewellery-gallery\">past pieces</a>, or <a href=\"/pages/london-consultation\">book a free consultation</a>.</p>",
         "variant": "default",
         "eyebrow": "Start here"
       }
@@ -594,7 +594,7 @@
           "type": "card",
           "settings": {
             "heading": "Design it with us",
-            "body": "<p>A bespoke ring, from sketch to CAD to the finished piece. <a href=\"/pages/design-your-own-ring?j=eng\">Use the Ring Matchmaker</a>.</p>"
+            "body": "<p>A bespoke ring, from sketch to CAD to the finished piece. See <a href=\"/pages/create-your-own-ring\">how bespoke works</a>, or <a href=\"/pages/design-your-own-ring?j=eng\">use the Ring Matchmaker</a>.</p>"
           }
         }
       },
@@ -616,7 +616,7 @@
         "band": "white",
         "narrow": true,
         "heading": "What makes our engagement rings ethical?",
-        "body": "<ol><li>Natural diamonds sourced under the Kimberley Process and the World Diamond Council System of Warranties.</li><li>Lab-grown diamonds offered in every setting, with the same GIA or IGI certification.</li><li>Responsibly sourced precious metals, hallmarked at a UK Assay Office.</li></ol><p>Read more about <a href=\"/pages/ethical-sourcing\">how we source our stones and metals</a>.</p>",
+        "body": "<ol><li>Natural diamonds sourced under the Kimberley Process and the World Diamond Council System of Warranties.</li><li>Lab-grown diamonds offered in every setting, also GIA or IGI certified.</li><li>Responsibly sourced precious metals, hallmarked at a UK Assay Office.</li></ol><p>Read more about <a href=\"/pages/ethical-sourcing\">how we source our stones and metals</a>.</p>",
         "variant": "default"
       }
     },
@@ -650,7 +650,7 @@
         "r5": {
           "type": "row",
           "settings": {
-            "cells": "Why people choose it|Rarity and a documented origin|Size and grade for the spend, and a known origin"
+            "cells": "Why people choose it|Rarity, and a stone formed in the earth|Size and grade for the spend, and a stone that is grown, not mined"
           }
         }
       },
@@ -669,7 +669,7 @@
         "col1_width": 0,
         "narrow": true,
         "band": "ivory",
-        "note": "The full comparison is on our natural and lab-grown diamonds page."
+        "note": "The full comparison is on our <a href=\"/pages/lab-grown-diamonds\">natural and lab-grown diamonds page</a>."
       }
     },
     "pricenote_eng": {

@@ -46,7 +46,7 @@
           "settings": {
             "icon": "guidance",
             "label": "Personal guidance",
-            "sub": "1-on-1 consultations with London jewellers"
+            "sub": "Free 1-to-1 consultations with us"
           }
         },
         "point_riskfree": {
@@ -110,8 +110,8 @@
           "type": "service",
           "settings": {
             "heading": "Fine jewellery",
-            "body": "Pendants, earrings and everyday pieces in gold and platinum.",
-            "link": ""
+            "body": "Bracelets, pendants and earrings: some ready-made, others made to order or designed with you.",
+            "link": "/pages/bracelets"
           }
         },
         "s5": {
@@ -127,7 +127,7 @@
           "settings": {
             "heading": "Remodelling",
             "body": "Inherited or unworn jewellery reset into something you'll wear.",
-            "link": ""
+            "link": "/pages/heirloom-stones"
           }
         },
         "s7": {
@@ -135,7 +135,7 @@
           "settings": {
             "heading": "Care & repairs",
             "body": "Free resizing for life where the design allows, free inspection and cleaning for life, and a lifetime warranty against manufacturing defects.",
-            "link": ""
+            "link": "/pages/ring-and-jewellery-care-guide"
           }
         }
       },
@@ -161,7 +161,7 @@
         "caption": "Edward Marno, founder.",
         "eyebrow": "The person behind the work",
         "heading": "Meet Edward",
-        "intro": "<p>I'm Edward, and I run For Your Eternity. Every consultation, every stone, every quote: that's me. It means you get one person who knows your piece from the first conversation to the day it's collected.</p><p>Before starting For Your Eternity in 2024, I worked for and with a number of jewellers in London. Our engagement and eternity rings are made in our London workshop, and every piece is independently hallmarked at the London or Birmingham Assay Office.</p><p>We start by talking: what you like, what gets worn day to day, what you want to spend. Then I explain the trade-offs honestly until the decision feels obvious. Natural or lab-grown, 1.5ct or 0.7ct, platinum or gold: there's no wrong answer, only the right one for you.</p><p>And I'm still the one you call in five years, when it needs a clean, a resize, or a matching band. That's rather the point.</p>",
+        "intro": "<p>I'm Edward, and I run For Your Eternity. Every consultation, every stone, every quote: that's me. It means you get one person who knows your piece from the first conversation to the day you receive it.</p><p>Before starting For Your Eternity in 2024, I worked for and with a number of jewellers in London. Our engagement and eternity rings are made in our London workshop, and every piece is independently <a href=\"/pages/hallmarking\">hallmarked</a> at a UK Assay Office. You can read <a href=\"/pages/ethical-sourcing\">how we source our stones and metals</a>.</p><p>We start by talking: what you like, what gets worn day to day, what you want to spend. Then I explain the trade-offs honestly until the decision feels obvious. Natural or lab-grown, 1.5ct or 0.7ct, platinum or gold: there's no wrong answer, only the right one for you.</p><p>And I'm still the one you call in five years, when it needs a clean, a resize, or a matching band. That's rather the point.</p>",
         "sig": "Edward, Founder, For Your Eternity"
       }
     },
@@ -225,7 +225,7 @@
           "settings": {
             "number": "01",
             "heading": "Talk it through",
-            "body": "<p>A free consultation in person across London, or by video. Bring ideas, or nothing at all.</p>"
+            "body": "<p>A <a href=\"/pages/london-consultation\">free consultation</a> in person across London, or by video. Bring ideas, or nothing at all.</p>"
           }
         },
         "st2": {
@@ -233,7 +233,7 @@
           "settings": {
             "number": "02",
             "heading": "Choose the materials",
-            "body": "<p>Stones natural or lab-grown, GIA and IGI certified. Options side by side, trade-offs explained.</p>"
+            "body": "<p>Stones natural or lab-grown, with every diamond over 0.15ct GIA or IGI certified. Options side by side, trade-offs explained.</p>"
           }
         },
         "st3": {
@@ -249,7 +249,7 @@
           "settings": {
             "number": "04",
             "heading": "Made & cared for",
-            "body": "<p>Hand-finished in our London workshop, hallmarked at the London or Birmingham Assay Office, then insured to your door, with free resizing for life where the design allows, free inspection and cleaning for life, and a lifetime warranty against manufacturing defects.</p>"
+            "body": "<p>Made to order, hallmarked at a UK Assay Office, then delivered insured to your door, with free resizing for life where the design allows, free inspection and cleaning for life, and a lifetime warranty against manufacturing defects.</p>"
           }
         }
       },

@@ -1,0 +1,236 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A ring's profile is its cross-section: the shape you would see if you cut through the band and looked at the cut end. We make plain wedding rings in nine profiles. Two things separate them: the shape of the inside, which you feel, and the shape of the outside, which you see.</p>"
+          }
+        },
+        "b02": {
+          "type": "heading",
+          "settings": {
+            "heading": "The inside: curved or flat"
+          }
+        },
+        "b03": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A curved inside is called a court. The middle of the band touches your finger and the two edges lift slightly away from it, so the ring slides over the knuckle more easily and no edge presses into the finger.</p><p>A flat inside sits against the finger across its whole width. It grips more and turns less. You also feel its edges more, most of all on bands of 5mm and wider.</p>"
+          }
+        },
+        "b04": {
+          "type": "callout",
+          "settings": {
+            "eyebrow": "Our advice",
+            "body": "<p>If comfort matters most to you, choose a profile with a curved inside. That is our advice to anyone buying their first ring.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "The outside: domed, flat, edged or concave"
+          }
+        },
+        "b06": {
+          "type": "term",
+          "settings": {
+            "title": "Domed",
+            "body": "<p>Curves from edge to edge. This is the traditional wedding ring shape, and it reflects light as a single curved highlight.</p>"
+          }
+        },
+        "b07": {
+          "type": "term",
+          "settings": {
+            "title": "Flat",
+            "body": "<p>Level from edge to edge, with upright sides. The whole width faces up, so a flat band looks wider than a domed band of the same width.</p>"
+          }
+        },
+        "b08": {
+          "type": "term",
+          "settings": {
+            "title": "Edged",
+            "body": "<p>A flat or domed top with a narrow bevel cut along each side. The bevels catch the light separately from the top.</p>"
+          }
+        },
+        "b09": {
+          "type": "term",
+          "settings": {
+            "title": "Concave",
+            "body": "<p>Dips in the middle between two raised edges.</p>"
+          }
+        },
+        "b10": {
+          "type": "heading",
+          "settings": {
+            "heading": "The nine profiles"
+          }
+        },
+        "b11": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Each drawing shows the band cut through, with the side that touches your finger at the bottom. Choose one to see the rings we make in it.</p>"
+          }
+        },
+        "b12": {
+          "type": "card",
+          "settings": {
+            "title": "Traditional Court",
+            "text": "Full dome outside, curved inside",
+            "link": "/collections/traditional-court",
+            "asset": "fye-xsec-traditional-court.png",
+            "alt": "Cross-section of a Traditional Court band"
+          }
+        },
+        "b13": {
+          "type": "card",
+          "settings": {
+            "title": "Slight Court",
+            "text": "Low dome outside, curved inside",
+            "link": "/collections/slight-court",
+            "asset": "fye-xsec-slight-court.png",
+            "alt": "Cross-section of a Slight Court band"
+          }
+        },
+        "b14": {
+          "type": "card",
+          "settings": {
+            "title": "Engagement Match",
+            "text": "Low and softly rounded outside, curved inside",
+            "link": "/collections/engagement-match",
+            "asset": "fye-xsec-engagement-match.png",
+            "alt": "Cross-section of a Engagement Match band"
+          }
+        },
+        "b15": {
+          "type": "card",
+          "settings": {
+            "title": "D-shape",
+            "text": "Full dome outside, flat inside",
+            "link": "/collections/d-shape",
+            "asset": "fye-xsec-d-shape.png",
+            "alt": "Cross-section of a D-shape band"
+          }
+        },
+        "b16": {
+          "type": "card",
+          "settings": {
+            "title": "Flat",
+            "text": "Flat outside, flat inside",
+            "link": "/collections/flat",
+            "asset": "fye-xsec-flat.png",
+            "alt": "Cross-section of a Flat band"
+          }
+        },
+        "b17": {
+          "type": "card",
+          "settings": {
+            "title": "Flat Court",
+            "text": "Flat outside, curved inside",
+            "link": "/collections/flat-court-cut",
+            "asset": "fye-xsec-flat-court.png",
+            "alt": "Cross-section of a Flat Court band"
+          }
+        },
+        "b18": {
+          "type": "card",
+          "settings": {
+            "title": "Edged Flat Court",
+            "text": "Flat with bevelled edges, curved inside",
+            "link": "/collections/edged-flat-court",
+            "asset": "fye-xsec-edged-flat-court.png",
+            "alt": "Cross-section of a Edged Flat Court band"
+          }
+        },
+        "b19": {
+          "type": "card",
+          "settings": {
+            "title": "Edged Court",
+            "text": "Domed with bevelled edges, curved inside",
+            "link": "/collections/edged-court",
+            "asset": "fye-xsec-edged-court.png",
+            "alt": "Cross-section of a Edged Court band"
+          }
+        },
+        "b20": {
+          "type": "card",
+          "settings": {
+            "title": "Concave",
+            "text": "Concave outside, curved inside",
+            "link": "/collections/concave",
+            "asset": "fye-xsec-concave.png",
+            "alt": "Cross-section of a Concave band"
+          }
+        },
+        "b21": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Traditional Court, Slight Court, D-shape and Edged Flat Court come in every width from 1.5mm to 10mm. The other five come in 2mm to 8mm.</p><p>Every profile comes in Light, Medium and Heavy weights. Traditional Court and Slight Court also come in Signature, which sits between Light and Medium. <a href=\"/pages/wedding-ring-width-and-weight\">Chapter 2 covers width and weight.</a></p>"
+          }
+        },
+        "b22": {
+          "type": "heading",
+          "settings": {
+            "heading": "If the ring will sit beside an engagement ring"
+          }
+        },
+        "b23": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Engagement Match is a straight band made to sit beside an engagement ring. Whichever profile you prefer, <a href=\"/pages/wedding-ring-beside-engagement-ring\">read chapter 4</a> before you choose, because the engagement ring decides how closely a band can sit against it.</p>"
+          }
+        },
+        "b24": {
+          "type": "heading",
+          "settings": {
+            "heading": "Try them on"
+          }
+        },
+        "b25": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You can try sample rings on in person, by appointment in London. <a href=\"/pages/london-consultation\">Book a consultation.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b18",
+        "b19",
+        "b20",
+        "b21",
+        "b22",
+        "b23",
+        "b24",
+        "b25"
+      ],
+      "settings": {
+        "guide": "plain-wedding",
+        "heading": "Wedding ring profiles",
+        "description": "A ring's profile is its shape in cross-section. It decides how the ring feels on your finger and how it looks from above.",
+        "chapter": 1
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

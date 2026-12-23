@@ -1,0 +1,178 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Colour"
+          }
+        },
+        "b02": {
+          "type": "term",
+          "settings": {
+            "title": "Yellow gold",
+            "body": "<p>Gold mixed with other metals for strength, which keeps its own colour.</p>"
+          }
+        },
+        "b03": {
+          "type": "term",
+          "settings": {
+            "title": "Rose gold",
+            "body": "<p>Gold mixed with copper, which gives the pink colour.</p>"
+          }
+        },
+        "b04": {
+          "type": "term",
+          "settings": {
+            "title": "White gold",
+            "body": "<p>Gold mixed with white metals, then plated with rhodium for a bright white surface.</p>"
+          }
+        },
+        "b05": {
+          "type": "term",
+          "settings": {
+            "title": "Platinum",
+            "body": "<p>White all the way through, so it is not plated.</p>"
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "Carat"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Carat is the share of pure gold in the metal. The hallmark inside the ring states it as a number.</p>"
+          }
+        },
+        "b08": {
+          "type": "table",
+          "settings": {
+            "headers": "Metal | Hallmark | What it means",
+            "rows": "9ct gold | 375 | 37.5% gold\n14ct gold | 585 | 58.5% gold\n18ct gold | 750 | 75% gold\nPlatinum | 950 | 95% platinum"
+          }
+        },
+        "b09": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Carat changes four things.</p>"
+          }
+        },
+        "b10": {
+          "type": "term",
+          "settings": {
+            "title": "Colour",
+            "body": "<p>Higher carat gold has a deeper colour. 9ct is paler.</p>"
+          }
+        },
+        "b11": {
+          "type": "term",
+          "settings": {
+            "title": "Wear",
+            "body": "<p>9ct is generally harder-wearing than 18ct.</p>"
+          }
+        },
+        "b12": {
+          "type": "term",
+          "settings": {
+            "title": "Weight",
+            "body": "<p>Higher carat gold is denser, so the same ring feels heavier. Platinum is denser than any of the golds.</p>"
+          }
+        },
+        "b13": {
+          "type": "term",
+          "settings": {
+            "title": "Price",
+            "body": "<p>The price follows the amount of precious metal in the ring.</p>"
+          }
+        },
+        "b14": {
+          "type": "heading",
+          "settings": {
+            "heading": "White gold or platinum"
+          }
+        },
+        "b15": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The two look alike when new. They differ with wear.</p>"
+          }
+        },
+        "b16": {
+          "type": "term",
+          "settings": {
+            "title": "White gold",
+            "body": "<p>The rhodium plating wears thin over time and the warmer colour of the gold beneath begins to show. Replating restores the white. We charge for replating.</p>"
+          }
+        },
+        "b17": {
+          "type": "term",
+          "settings": {
+            "title": "Platinum",
+            "body": "<p>There is no plating to wear. The surface changes from a bright polish to a soft grey sheen, and polishing brings the shine back. We charge for polishing.</p>"
+          }
+        },
+        "b18": {
+          "type": "heading",
+          "settings": {
+            "heading": "Beside an engagement ring"
+          }
+        },
+        "b19": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Choose the same metal as the engagement ring, in colour and in carat, so the two rings keep the same colour as they wear. A white gold band beside a platinum engagement ring matches when new and stops matching as the plating wears.</p>"
+          }
+        },
+        "b20": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hallmarking"
+          }
+        },
+        "b21": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every ring is hallmarked at a UK Assay Office.</p><p>Browse by metal: <a href=\"/collections/platinum\">platinum</a>, <a href=\"/collections/wedding-rings-yellow-gold\">yellow gold</a>, <a href=\"/collections/wedding-rings-rose-gold\">rose gold</a> or <a href=\"/collections/wedding-rings-white-gold\">white gold</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b18",
+        "b19",
+        "b20",
+        "b21"
+      ],
+      "settings": {
+        "guide": "plain-wedding",
+        "heading": "Choosing a wedding ring metal",
+        "description": "We make plain wedding rings in platinum and in 9ct, 14ct and 18ct gold, with gold in yellow, rose or white. Two questions sort the ten choices: colour, then carat.",
+        "chapter": 3
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

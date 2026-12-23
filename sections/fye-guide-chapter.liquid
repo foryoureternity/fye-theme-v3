@@ -1,0 +1,593 @@
+{%- comment -%}
+  fye-guide-chapter: one whole page of a guide: heading band, quick menu,
+  content, previous and next. Added 23/12/2026 (Ed's guide rebuild).
+
+  WHY ONE SECTION AND NOT FOUR. The old guide pages were a banner, a chapter
+  navigation and up to twenty content sections, each its own band, and every
+  chapter was shared between guides. Ed's new page (design: "Guide chapter
+  page template", 23/12/2026) is a single reading column beside a menu of the
+  whole guide. A column cannot span Shopify sections, so the page is one
+  section and its content is blocks. That also takes these pages off the
+  25-section ceiling the long reference pages sit on.
+
+  EACH GUIDE OWNS ITS CHAPTERS NOW. No chapter is shared, so there is no
+  ?guide= switching and nothing here for fye-ui.js to rewrite.
+
+  THE CHAPTER LIST LIVES IN THIS FILE, in the `case gk` block below: for each
+  guide a name, the popup key of its PDF, and three lists in step:
+      handles   the page handle of each chapter, the guide's first page first
+      titles    the short name used in the menu and on previous and next
+      lines     one line on what the chapter covers
+  Entry 0 is the guide's own first page ("Start here"). To add, remove or
+  reorder a chapter, edit the three lists together. A handle with no page yet
+  is drawn as plain text, not a link, so a guide can go up a chapter at a time.
+
+  WHICH CHAPTER AM I. The page's handle is looked up in `handles`. If it is
+  not there (a preview page under another handle), the `chapter` setting says.
+
+  ONE MENU, TWO SHAPES. Under 900px the list sits behind the "All chapters"
+  toggle (data-fye-toggle, the generic disclosure in fye-ui.js). The toggle is
+  a link to the list's id, so with no JavaScript the :target rule opens it.
+  Over 900px the toggle is hidden and the menu stays in view as the page
+  scrolls. Same markup at every width (conventions, section 3).
+
+  CONTENT BLOCKS. `heading` h2 · `text` html · `callout` · `table` ·
+  `term` and `card`, which gather: consecutive blocks of the same type are
+  drawn as one grid. A card takes a picked image or the filename of a theme
+  asset; the profile cross-sections are assets (fye-xsec-*.png, 534x267) so
+  all nine stay one size, as fye-profile-icon's photographs do.
+
+  The page's h1 is here. Do not add heading-template to a template that uses
+  this section.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign gk = s.guide | default: 'plain-wedding'
+
+  case gk
+    when 'plain-wedding'
+      assign g_name = 'The Plain Wedding Ring Guide'
+      assign g_popup = 'XMzNMS'
+      assign g_handles = 'plain-wedding-ring-guide-preview,wedding-ring-profiles,wedding-ring-width-and-weight,wedding-ring-metals,wedding-ring-beside-engagement-ring,first-wedding-ring,wedding-ring-size-and-fit,wedding-ring-finishes-and-engraving,ordering-a-wedding-ring' | split: ','
+      assign g_titles = 'Start here|Profile|Width and weight|Metal|Beside an engagement ring|A first ring|Size and fit|Finish and engraving|Ordering and aftercare' | split: '|'
+      assign g_lines = 'The five choices that make a plain wedding ring, in the order you make them.|Nine shapes, and how each feels.|1.5mm to 10mm wide, in four depths.|Colour first, then carat.|Will a straight band sit flush.|Where to start if you have never worn one.|Finding your size, and what changes it.|47 finishes, and engraving inside or out.|Timing, delivery and care for life.' | split: '|'
+  endcase
+
+  assign total = g_handles.size | minus: 1
+
+  assign idx = -1
+  for h in g_handles
+    if h == page.handle
+      assign idx = forloop.index0
+    endif
+  endfor
+  if idx < 0
+    assign idx = s.chapter | default: 0 | plus: 0
+  endif
+  if idx > total
+    assign idx = total
+  endif
+
+  assign here_title = g_titles[idx]
+  assign start_url = '/pages/' | append: g_handles[0]
+  assign heading = s.heading | default: page.title
+  assign menu_id = 'gch-menu-' | append: section.id
+  assign consult_link = s.consult_link | default: '/pages/london-consultation'
+
+  if idx == 0
+    assign count_text = s.start_eyebrow
+  else
+    assign count_text = s.count_label | append: ' ' | append: idx | append: ' ' | append: s.count_of | append: ' ' | append: total
+  endif
+
+  comment
+    Previous and next. A neighbour with no page yet is left out. After the
+    last chapter, "next" goes back to the guide's first page.
+  endcomment
+  assign prev_i = idx | minus: 1
+  assign next_i = idx | plus: 1
+  assign has_prev = false
+  assign has_next = false
+  if prev_i >= 0
+    assign prev_h = g_handles[prev_i]
+    assign prev_page = pages[prev_h]
+    if prev_page.handle != blank
+      assign has_prev = true
+    endif
+  endif
+  assign next_label = s.next_label
+  if next_i > total
+    assign next_i = 0
+    assign next_label = s.end_label
+  endif
+  if next_i != idx
+    assign next_h = g_handles[next_i]
+    assign next_page = pages[next_h]
+    if next_page.handle != blank
+      assign has_next = true
+    endif
+  endif
+
+  assign open = ''
+-%}
+
+<header class="band band--ivory band--lead gch__head" data-screen-label="Guide chapter heading">
+  <div class="wrap gch__headin">
+    <nav class="gch__crumbs" aria-label="Breadcrumb">
+      <a href="{{ shop.url }}">Home</a>
+      <span aria-hidden="true">›</span>
+      <a href="/pages/jewellery-guides">{{ s.guides_label }}</a>
+      <span aria-hidden="true">›</span>
+      {%- if idx == 0 -%}
+        <span class="gch__here" aria-current="page">{{ g_name }}</span>
+      {%- else -%}
+        <a href="{{ start_url }}">{{ g_name }}</a>
+        <span aria-hidden="true">›</span>
+        <span class="gch__here" aria-current="page">{{ here_title }}</span>
+      {%- endif -%}
+    </nav>
+
+    {%- if count_text != blank -%}
+      <p class="eyebrow gch__count">{{ count_text }}</p>
+    {%- endif -%}
+
+    <h1 class="gch__title">{{ heading }}</h1>
+
+    {%- if s.description != blank -%}
+      <p class="lead gch__intro">{{ s.description }}</p>
+    {%- endif -%}
+
+    <div class="gch__steps" aria-hidden="true">
+      {%- for i in (1..total) -%}
+        <span class="gch__step{% if i <= idx %} gch__step--on{% endif %}"></span>
+      {%- endfor -%}
+    </div>
+  </div>
+</header>
+
+<div class="band band--white gch__main" data-screen-label="Guide chapter">
+  <div class="wrap gch__cols">
+    <nav class="gch__menu" aria-label="{{ g_name | escape }}">
+      <div class="gch__menuhead">
+        <p class="eyebrow">{{ s.menu_label }}</p>
+        <a class="gch__toggle" href="#{{ menu_id }}" data-fye-toggle="{{ menu_id }}" aria-expanded="false" aria-controls="{{ menu_id }}">
+          {{ s.toggle_label }}
+          {%- render 'icon', name: 'chevron-down', class: 'icon--sm' -%}
+        </a>
+      </div>
+
+      <div class="gch__drop" id="{{ menu_id }}">
+        <ol class="gch__list">
+          {%- for h in g_handles -%}
+            {%- liquid
+              assign i = forloop.index0
+              assign ch_page = pages[h]
+              assign no = ''
+              if i > 0
+                assign no = i
+              endif
+            -%}
+            <li>
+              {%- if i == idx -%}
+                <a class="gch__item gch__item--here" href="/pages/{{ h }}" aria-current="page">
+                  <span class="gch__no">{{ no }}</span>
+                  <span>{{ g_titles[i] }}</span>
+                </a>
+              {%- elsif ch_page.handle != blank -%}
+                <a class="gch__item" href="/pages/{{ h }}">
+                  <span class="gch__no">{{ no }}</span>
+                  <span>{{ g_titles[i] }}</span>
+                </a>
+              {%- else -%}
+                <span class="gch__item gch__item--soon">
+                  <span class="gch__no">{{ no }}</span>
+                  <span>{{ g_titles[i] }}</span>
+                </span>
+              {%- endif -%}
+            </li>
+          {%- endfor -%}
+        </ol>
+
+        <div class="gch__actions">
+          {%- if s.consult_label != blank -%}
+            <a class="btn btn--sm btn--block" href="{{ consult_link }}">{{ s.consult_label }}</a>
+          {%- endif -%}
+          {%- if s.pdf_label != blank and g_popup != blank -%}
+            <button type="button" class="btn btn--outline btn--sm btn--block" data-fye-popup="{{ g_popup }}">{{ s.pdf_label }}</button>
+          {%- endif -%}
+        </div>
+      </div>
+    </nav>
+
+    <div class="prose gch__content">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign b = block.settings
+          assign group = ''
+          if block.type == 'card' or block.type == 'term'
+            assign group = block.type
+          endif
+        -%}
+        {%- if open != group -%}
+          {%- if open != '' -%}</div>{%- endif -%}
+          {%- if group == 'card' -%}<div class="gch__cards">{%- endif -%}
+          {%- if group == 'term' -%}<div class="gch__terms">{%- endif -%}
+          {%- assign open = group -%}
+        {%- endif -%}
+
+        {%- case block.type -%}
+          {%- when 'heading' -%}
+            {%- if b.heading != blank -%}
+              <h2 {{ block.shopify_attributes }}>{{ b.heading }}</h2>
+            {%- endif -%}
+
+          {%- when 'text' -%}
+            {%- if b.body != blank -%}
+              <div class="gch__text" {{ block.shopify_attributes }}>{{ b.body }}</div>
+            {%- endif -%}
+
+          {%- when 'callout' -%}
+            <div class="panel gch__callout" {{ block.shopify_attributes }}>
+              {%- if b.eyebrow != blank -%}
+                <p class="eyebrow">{{ b.eyebrow }}</p>
+              {%- endif -%}
+              <div class="gch__text">{{ b.body }}</div>
+            </div>
+
+          {%- when 'term' -%}
+            <div class="gch__term" {{ block.shopify_attributes }}>
+              <h3 class="gch__name">{{ b.title }}</h3>
+              {%- if b.body != blank -%}
+                <div class="gch__small">{{ b.body }}</div>
+              {%- endif -%}
+            </div>
+
+          {%- when 'card' -%}
+            {%- liquid
+              assign card_alt = b.alt | default: b.title
+            -%}
+            {%- if b.link != blank -%}
+              <a class="gch__card" href="{{ b.link }}" {{ block.shopify_attributes }}>
+            {%- else -%}
+              <div class="gch__card" {{ block.shopify_attributes }}>
+            {%- endif -%}
+              {%- if b.image != blank -%}
+                {{ b.image | image_url: width: 640 | image_tag: class: 'gch__cimg', loading: 'lazy', alt: card_alt }}
+              {%- elsif b.asset != blank -%}
+                <img class="gch__cimg" src="{{ b.asset | asset_url }}" alt="{{ card_alt | escape }}" width="534" height="267" loading="lazy" decoding="async">
+              {%- endif -%}
+              <span class="gch__cbody">
+                <span class="gch__name">{{ b.title }}</span>
+                {%- if b.text != blank -%}
+                  <span class="gch__small">{{ b.text }}</span>
+                {%- endif -%}
+              </span>
+            {%- if b.link != blank -%}
+              </a>
+            {%- else -%}
+              </div>
+            {%- endif -%}
+
+          {%- when 'table' -%}
+            {%- liquid
+              assign heads = b.headers | split: '|'
+              assign rows = b.rows | newline_to_br | split: '<br />'
+            -%}
+            <div class="table-scroll" {{ block.shopify_attributes }}>
+              <table class="table gch__table">
+                {%- if b.headers != blank -%}
+                  <thead>
+                    <tr>
+                      {%- for h in heads -%}
+                        <th scope="col">{{ h | strip }}</th>
+                      {%- endfor -%}
+                    </tr>
+                  </thead>
+                {%- endif -%}
+                <tbody>
+                  {%- for row in rows -%}
+                    {%- assign line = row | strip -%}
+                    {%- if line != blank -%}
+                      {%- assign cells = line | split: '|' -%}
+                      <tr>
+                        {%- for cell in cells -%}
+                          {%- if forloop.first -%}
+                            <th class="gch__rowhead" scope="row">{{ cell | strip }}</th>
+                          {%- else -%}
+                            <td>{{ cell | strip }}</td>
+                          {%- endif -%}
+                        {%- endfor -%}
+                      </tr>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </tbody>
+              </table>
+            </div>
+        {%- endcase -%}
+      {%- endfor -%}
+      {%- if open != '' -%}</div>{%- endif -%}
+    </div>
+  </div>
+</div>
+
+{%- if has_prev or has_next -%}
+  <nav class="band band--ivory gch__foot" aria-label="{{ s.foot_label | escape }}" data-screen-label="Previous and next chapter">
+    <div class="wrap gch__pn">
+      {%- if has_prev -%}
+        <a class="gch__go" href="/pages/{{ g_handles[prev_i] }}">
+          <span class="eyebrow gch__golbl">
+            {%- render 'icon', name: 'arrow-left', class: 'icon--sm' -%}
+            {{ s.prev_label }}
+          </span>
+          <span class="gch__gottl">{{ g_titles[prev_i] }}</span>
+          <span class="gch__goline">{{ g_lines[prev_i] }}</span>
+        </a>
+      {%- endif -%}
+      {%- if has_next -%}
+        <a class="gch__go gch__go--next" href="/pages/{{ g_handles[next_i] }}">
+          <span class="eyebrow gch__golbl">
+            {{ next_label }}
+            {%- render 'icon', name: 'arrow-right', class: 'icon--sm' -%}
+          </span>
+          <span class="gch__gottl">{{ g_titles[next_i] }}</span>
+          <span class="gch__goline">{{ g_lines[next_i] }}</span>
+        </a>
+      {%- endif -%}
+    </div>
+  </nav>
+{%- endif -%}
+
+{%- comment -%}
+  One breadcrumb trail per page, and it says what the visible trail says.
+{%- endcomment -%}
+{%- if s.emit_breadcrumbs -%}
+  {%- if idx == 0 -%}
+    {%- render 'schema-breadcrumbs', mid_name: s.guides_label, mid_url: '/pages/jewellery-guides', last_name: g_name -%}
+  {%- else -%}
+    {%- render 'schema-breadcrumbs', mid_name: s.guides_label, mid_url: '/pages/jewellery-guides', mid2_name: g_name, mid2_url: start_url, last_name: here_title -%}
+  {%- endif -%}
+{%- endif -%}
+
+{% stylesheet %}
+/* ---- Heading band ------------------------------------------------------ */
+.fye .gch__headin { display: flex; flex-direction: column; gap: var(--s4); }
+.fye .gch__crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2);
+  font-size: var(--fs-fine);
+  color: var(--ink-soft);
+}
+.fye .gch__crumbs a { color: var(--ink-soft); }
+.fye .gch__crumbs a:hover { color: var(--sage); }
+.fye .gch__here { color: var(--ink); }
+.fye .gch__count { margin-top: var(--s7); }
+.fye .gch__intro { max-width: 60ch; margin: 0; }
+
+/* Where you are in the guide, one bar a chapter. Decoration: the eyebrow
+   above says the same thing in words. */
+.fye .gch__steps { display: flex; gap: var(--s2); margin-top: var(--s3); }
+.fye .gch__step { flex: 0 1 var(--s9); height: var(--s1); background: var(--line); }
+.fye .gch__step--on { background: var(--teal); }
+
+/* ---- Menu and content -------------------------------------------------- */
+.fye .gch__cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: var(--s10);
+  align-items: start;
+}
+.fye .gch__menu { position: sticky; top: var(--s6); }
+.fye .gch__menuhead { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); }
+.fye .gch__toggle { display: none; }
+.fye .gch__list { list-style: none; margin: var(--s4) 0 0; padding: 0; border-top: var(--hairline); }
+.fye .gch__list li { margin: 0; border-bottom: var(--hairline); }
+.fye .gch__item {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s3);
+  padding: var(--s3);
+  font-size: var(--fs-small);
+  color: var(--ink);
+}
+.fye .gch__item--here { background: var(--ivory); font-weight: var(--fw-medium); }
+.fye .gch__item--soon { color: var(--ink-soft); }
+.fye .gch__no { flex: none; width: var(--s4); font-size: var(--fs-fine); font-weight: var(--fw-light); color: var(--ink-soft); }
+.fye .gch__actions { display: flex; flex-direction: column; gap: var(--s3); margin-top: var(--s7); }
+
+.fye .gch__content { min-width: 0; }
+/* One step down from the page scale: these h2s sit in a reading column under
+   an h1 a few lines above, not at the head of a band. */
+.fye .gch__content :where(h2) { font-size: var(--fs-h3); }
+.fye .gch__text :where(a) { text-decoration: underline; text-underline-offset: 3px; }
+/* A list that ends a text block would add its own bottom margin to the
+   column's spacing. */
+.fye .gch__text > :last-child { margin-bottom: 0; }
+/* The first cell of a row names the row. Core styles every th as a column
+   heading (mist, small capitals), which is wrong for a sentence-length name. */
+.fye .gch__rowhead {
+  background: none;
+  font-size: inherit;
+  font-weight: var(--fw-medium);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.fye .gch__callout { display: flex; flex-direction: column; gap: var(--s2); }
+.fye .gch__callout .gch__text { font-weight: var(--fw-regular); }
+
+/* Names inside a term or a card: body face, not a display heading. */
+.fye .gch__name {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: var(--lh-body);
+}
+.fye .gch__small { font-size: var(--fs-small); color: var(--ink-soft); }
+
+.fye .gch__terms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--s8);
+  border-top: var(--hairline);
+}
+.fye .gch__term { display: flex; flex-direction: column; gap: var(--s1); padding: var(--s5) 0; border-bottom: var(--hairline); }
+
+.fye .gch__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); }
+.fye .gch__card { display: flex; flex-direction: column; border: var(--hairline); color: var(--ink); transition: border-color var(--dur) var(--ease); }
+.fye a.gch__card:hover { border-color: var(--line-strong); color: var(--ink); }
+.fye .gch__cimg { width: 100%; height: auto; background: var(--ivory); }
+.fye .gch__cbody { display: flex; flex-direction: column; gap: var(--s1); padding: var(--s4); }
+
+/* ---- Previous and next ------------------------------------------------- */
+.fye .gch__pn { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s6); }
+.fye .gch__go {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  padding: var(--s7);
+  background: var(--white);
+  border: var(--hairline);
+  color: var(--ink);
+  transition: border-color var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.fye .gch__go:hover { border-color: var(--line-strong); color: var(--ink); }
+.fye .gch__golbl { display: flex; align-items: center; gap: var(--s2); }
+.fye .gch__gottl {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tr-h2);
+  text-transform: uppercase;
+}
+.fye .gch__goline { font-size: var(--fs-small); color: var(--ink-soft); }
+/* Next is the way on, so it takes the teal ground and the right-hand column
+   even when there is no previous card beside it. The type roles invert as
+   they do on a teal band. Hover uses sage-grey: 7.1:1 on teal (architecture). */
+.fye .gch__go--next {
+  grid-column: 2;
+  align-items: flex-end;
+  text-align: right;
+  background: var(--teal);
+  border-color: var(--teal);
+  color: var(--on-dark);
+  --ink-soft: var(--on-dark-soft);
+}
+.fye .gch__go--next:hover { border-color: var(--teal); color: var(--sage-grey); }
+
+@media (max-width: 900px) {
+  /* The menu bar is chrome and has to sit against the heading band, so this
+     band gives up its top padding here. The one padding rule in the file. */
+  .fye .gch__main { padding-block-start: 0; }
+  .fye .gch__cols { grid-template-columns: minmax(0, 1fr); gap: var(--s8); }
+  .fye .gch__menu { position: static; border-bottom: var(--hairline); }
+  .fye .gch__menuhead { padding-block: var(--s2); }
+  .fye .gch__toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s2);
+    padding-block: var(--s3);
+    font-size: var(--fs-small);
+    color: var(--ink-soft);
+  }
+  .fye .gch__toggle[aria-expanded="true"] .icon { transform: rotate(180deg); }
+  .fye .gch__drop { display: none; padding-bottom: var(--s6); }
+  .fye .gch__drop.is-open,
+  .fye .gch__drop:target { display: block; }
+  .fye .gch__list { margin-top: 0; }
+  .fye .gch__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .fye .gch__terms { grid-template-columns: minmax(0, 1fr); }
+  .fye .gch__pn { grid-template-columns: minmax(0, 1fr); }
+  .fye .gch__go { padding: var(--s6); }
+  .fye .gch__go--next { grid-column: auto; align-items: flex-start; text-align: left; }
+}
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Guide chapter",
+  "settings": [
+    { "type": "paragraph", "content": "A whole guide page: heading, quick menu, content, previous and next. The chapter list for each guide is edited in the section file, not here." },
+    {
+      "type": "select", "id": "guide", "label": "Guide", "default": "plain-wedding",
+      "options": [
+        { "value": "plain-wedding", "label": "The Plain Wedding Ring Guide" }
+      ]
+    },
+    { "type": "text", "id": "heading", "label": "Page heading", "info": "Left empty, the page title is used." },
+    { "type": "textarea", "id": "description", "label": "Description under the heading" },
+    { "type": "number", "id": "chapter", "label": "Chapter number", "default": 0, "info": "Only used when the page handle is not in the guide's list, as on a preview page. 0 is the guide's first page." },
+    { "type": "header", "content": "Labels" },
+    { "type": "text", "id": "guides_label", "label": "Breadcrumb: guides page", "default": "Guides & Advice" },
+    { "type": "text", "id": "start_eyebrow", "label": "Line above the heading on the first page", "default": "Start here" },
+    { "type": "text", "id": "count_label", "label": "Chapter count: first word", "default": "Chapter" },
+    { "type": "text", "id": "count_of", "label": "Chapter count: joining word", "default": "of" },
+    { "type": "text", "id": "menu_label", "label": "Menu heading", "default": "In this guide" },
+    { "type": "text", "id": "toggle_label", "label": "Menu button on a phone", "default": "All chapters" },
+    { "type": "text", "id": "prev_label", "label": "Previous", "default": "Previous" },
+    { "type": "text", "id": "next_label", "label": "Next", "default": "Next" },
+    { "type": "text", "id": "end_label", "label": "Next, on the last chapter", "default": "Back to the start" },
+    { "type": "text", "id": "foot_label", "label": "Name of the previous and next area, for screen readers", "default": "Previous and next chapter" },
+    { "type": "header", "content": "Buttons under the menu" },
+    { "type": "text", "id": "consult_label", "label": "Consultation button", "default": "Book a consultation" },
+    { "type": "url", "id": "consult_link", "label": "Consultation link", "info": "Left empty, London Consultations." },
+    { "type": "text", "id": "pdf_label", "label": "PDF button", "default": "Get the PDF", "info": "Opens the guide's popup. Empty hides the button." },
+    { "type": "header", "content": "SEO" },
+    { "type": "checkbox", "id": "emit_breadcrumbs", "label": "Add breadcrumb structured data", "default": true }
+  ],
+  "blocks": [
+    {
+      "type": "heading", "name": "Heading",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Heading" }
+      ]
+    },
+    {
+      "type": "text", "name": "Text",
+      "settings": [
+        { "type": "html", "id": "body", "label": "Text", "info": "Paragraphs, lists and links." }
+      ]
+    },
+    {
+      "type": "callout", "name": "Callout",
+      "settings": [
+        { "type": "text", "id": "eyebrow", "label": "Label" },
+        { "type": "html", "id": "body", "label": "Text" }
+      ]
+    },
+    {
+      "type": "term", "name": "Term",
+      "settings": [
+        { "type": "paragraph", "content": "Terms placed one after another are drawn as one two-column list." },
+        { "type": "text", "id": "title", "label": "Name" },
+        { "type": "html", "id": "body", "label": "Text" }
+      ]
+    },
+    {
+      "type": "card", "name": "Card",
+      "settings": [
+        { "type": "paragraph", "content": "Cards placed one after another are drawn as one grid." },
+        { "type": "text", "id": "title", "label": "Name" },
+        { "type": "text", "id": "text", "label": "Line under the name" },
+        { "type": "url", "id": "link", "label": "Link" },
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "asset", "label": "Or a theme asset filename", "info": "For the profile drawings, for example fye-xsec-flat.png." },
+        { "type": "text", "id": "alt", "label": "Image description", "info": "Left empty, the name is used." }
+      ]
+    },
+    {
+      "type": "table", "name": "Table",
+      "settings": [
+        { "type": "text", "id": "headers", "label": "Column headings", "info": "Separate with | ." },
+        { "type": "textarea", "id": "rows", "label": "Rows", "info": "One row a line, cells separated with | ." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Guide chapter" }]
+}
+{% endschema %}

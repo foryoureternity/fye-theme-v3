@@ -1,0 +1,90 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "The sizes we make"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We make every plain ring in UK sizes A to Z+9½, including half sizes. A larger size uses more metal, so the price changes with the size you choose. If you need a size outside that range, ask us.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Find your size"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><a href=\"/pages/order-a-free-ring-sizer\">Order our free ring sizer</a> and wear it for a few minutes.</li><li>Measure when your hands are warm. Cold fingers measure smaller.</li><li>The right size slides over the knuckle with a little resistance and does not spin once it is on.</li></ol><p><a href=\"/pages/find-your-ring-size\">Find Your Ring Size</a> has the full UK chart and ways to measure a ring you already own.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wide bands need a larger size"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A wide band covers more of the finger and fits more tightly. From about 6mm wide, choose a quarter to half a size larger than you would in a narrow band.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Between two sizes"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Tell us the profile and width you have chosen and we will advise. A curved inside slides over the knuckle more easily than a flat one in the same size.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "If the size is wrong"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We resize it free of charge. Free resizing lasts for the life of the ring, where the design allows, and a straight plain band allows it.</p><ul><li>Up to two UK sizes larger or smaller each time.</li><li>You pay for insured postage.</li><li>It is for the person the ring was made for.</li><li>It does not cover a ring that another jeweller has altered.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "plain-wedding",
+        "heading": "Wedding ring size and fit",
+        "description": "How to find your size, what changes it, and what we do if it turns out wrong.",
+        "chapter": 6
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

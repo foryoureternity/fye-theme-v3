@@ -1,0 +1,107 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Will a straight band sit flush?"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every plain ring we make is a straight band. A straight band sits flush when nothing on the engagement ring is wider than its own band at the level of the finger.</p><p>Look at the engagement ring from the side.</p><ul><li>If the setting is raised, with clear space beneath it, a straight band slides under and sits against the engagement ring's band.</li><li>If the setting, a halo or side stones sit low and wider than the band, they hold the wedding ring away and leave a gap.</li></ul>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Send us three photographs"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Take one from directly above, one from the side and one at an angle. We will tell you whether a straight band will sit flush. This works for a ring bought anywhere. <a href=\"/pages/contact-us\">Contact us.</a></p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "If a straight band will not sit flush"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You have two choices.</p><ol><li><strong>Keep the straight band and accept a small gap.</strong> A straight band can be worn on its own and resized.</li><li><strong>Have a band shaped to fit round the setting.</strong> That is made to measure and is not part of this range. To make one for a ring bought elsewhere we need the ring itself. Free resizing does not cover shaped-to-fit bands. <a href=\"/pages/shaped-to-fit-rings\">Read about shaped-to-fit bands.</a></li></ol>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Matching the two rings"
+          }
+        },
+        "b08": {
+          "type": "term",
+          "settings": {
+            "title": "Width",
+            "body": "<p>Measure the engagement ring's band at the back of the finger, where it is plain. The same width gives an even pair.</p>"
+          }
+        },
+        "b09": {
+          "type": "term",
+          "settings": {
+            "title": "Profile",
+            "body": "<p>Engagement Match is a straight band made to sit beside an engagement ring. Otherwise, choose a profile whose outside is close to the shape of the engagement ring's band.</p>"
+          }
+        },
+        "b10": {
+          "type": "term",
+          "settings": {
+            "title": "Metal",
+            "body": "<p>Choose the same metal. <a href=\"/pages/wedding-ring-metals\">Chapter 3 explains why.</a></p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "If we made your engagement ring"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You receive 10% off your wedding rings.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "settings": {
+        "guide": "plain-wedding",
+        "heading": "A wedding ring beside an engagement ring",
+        "description": "If your wedding ring will share a finger with an engagement ring, the engagement ring decides which bands can sit against it. Start there.",
+        "chapter": 4
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

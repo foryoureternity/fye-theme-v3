@@ -1,0 +1,76 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Which profile"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Choose one with a curved inside. It is the most comfortable to wear and the easiest to get used to.</p><p>Five profiles have a curved inside: Traditional Court, Slight Court, Flat Court, Edged Flat Court and Edged Court. Choose between them on the outside: domed for a traditional look, flat for a squarer one. <a href=\"/pages/wedding-ring-profiles\">Chapter 1 has a drawing of each.</a></p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Which width and weight"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Try widths on before you decide. Wrap a strip of paper cut to the width round your finger, or try our sample rings in person, by appointment in London.</p><p>For weight, start with Medium. It is the middle of the three main depths, and you can go lighter or heavier once you have felt it. <a href=\"/pages/wedding-ring-width-and-weight\">Chapter 2 covers both.</a></p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Getting used to it"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A new ring feels unfamiliar for the first few weeks. Take it off for heavy lifting, gym weights and manual work, which can bend or mark any ring.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Choosing as a pair"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Two wedding rings do not have to match. Each of you can choose the profile, width and weight that suits your own hand. If you want a link between the two, share the metal or the finish, or engrave both.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08"
+      ],
+      "settings": {
+        "guide": "plain-wedding",
+        "heading": "Choosing your first ring",
+        "description": "People who have never worn a ring ask us one question first: which profile should I go for? This chapter answers it, then covers width, weight and choosing as a pair.",
+        "chapter": 5
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Width"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Width is measured across the band, from one edge to the other. We make plain rings in eleven widths: 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 9 and 10mm. Four profiles come in all eleven and five come in 2mm to 8mm. <a href=\"/pages/wedding-ring-profiles\">The profiles chapter shows which.</a></p>"
+          }
+        },
+        "b03": {
+          "type": "table",
+          "settings": {
+            "headers": "Width | On the hand",
+            "rows": "1.5mm to 2.5mm | A fine band. It sits easily beside a slim engagement ring.\n3mm to 4mm | A medium band. It looks like a wedding ring when worn alone.\n5mm to 7mm | A wide band. It covers a good part of the finger below the knuckle.\n8mm to 10mm | The widest we make. Try this width on before you order."
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>To see a width before you order, cut a strip of paper to that width and wrap it round your finger.</p><p>If the ring will sit beside an engagement ring, measure that ring's band first. <a href=\"/pages/wedding-ring-beside-engagement-ring\">Chapter 4 covers matching the two.</a></p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Weight"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Weight describes the depth of the band: the distance from the surface against your finger to the outside surface.</p>"
+          }
+        },
+        "b07": {
+          "type": "table",
+          "settings": {
+            "headers": "Weight | Depth",
+            "rows": "Light | 1.3mm\nSignature | 1.5mm\nMedium | 1.7mm\nHeavy | 2.1mm"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Light, Medium and Heavy come in every profile and width. Signature comes in Traditional Court and Slight Court only, in widths from 1.5mm to 8mm.</p><p>Depth changes four things.</p>"
+          }
+        },
+        "b09": {
+          "type": "term",
+          "settings": {
+            "title": "Feel",
+            "body": "<p>A deeper band has more metal in it, so you notice it more on the hand.</p>"
+          }
+        },
+        "b10": {
+          "type": "term",
+          "settings": {
+            "title": "Strength",
+            "body": "<p>A deeper band resists bending and keeps its shape for longer.</p>"
+          }
+        },
+        "b11": {
+          "type": "term",
+          "settings": {
+            "title": "Height",
+            "body": "<p>A deeper band stands higher off the finger.</p>"
+          }
+        },
+        "b12": {
+          "type": "term",
+          "settings": {
+            "title": "Price",
+            "body": "<p>A deeper band uses more metal, and the price follows the metal.</p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Narrow and light together"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The finest ring we make is 1.5mm wide in Light weight. A band that fine can bend if it takes a knock. If you work with your hands, choose a wider band or a heavier weight.</p>"
+          }
+        },
+        "b15": {
+          "type": "heading",
+          "settings": {
+            "heading": "Width changes your size"
+          }
+        },
+        "b16": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A wide band fits more tightly than a narrow one in the same size. <a href=\"/pages/wedding-ring-size-and-fit\">Chapter 6 explains how much to allow.</a></p><p><a href=\"/collections/plain-wedding-rings\">See all plain wedding rings</a>, and filter by width and weight.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16"
+      ],
+      "settings": {
+        "guide": "plain-wedding",
+        "heading": "Wedding ring width and weight",
+        "description": "Width is how much of your finger the band covers. Weight is how deep the band is. Together they decide how substantial the ring looks and feels.",
+        "chapter": 2
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Finishes"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Polished is the standard finish. There are 47 others, and the ring's page shows a photograph of each in your metal colour.</p>"
+          }
+        },
+        "b03": {
+          "type": "table",
+          "settings": {
+            "headers": "Group | What it is | Examples",
+            "rows": "Matt and brushed | The whole surface is textured, so it does not reflect like a polished ring | Matt, Vertical Brushed, Diagonal Brushed, File Matt\nPart matt | Matt and polished areas side by side | Half Matt Half Polished, Three-Quarter Matt, Matt in Three Bands\nEdges | A matt or polished centre with a different edge | Bevelled Edges, Matt Centre with Stepped Edges, Matt with Feathered Edges\nGrooves and lines | One or two lines cut round the band | Centre V-Groove, Lined Edges, Matt with Twin Centre Grooves\nMilled | A row of fine beads along the centre or the edges | Milled Centre, Milled Edges\nFrosted | A bright frosted texture, plain or patterned | Frosted, Frosted with Stepped Edges, Frosted with Leaves\nTextures | An all-over pattern | Bark, Diamond Wheel\nHand engraved | Seven patterns cut by hand into the outside | Hand Engraved Patterns 1 to 7"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A finish is charged in addition to the ring. The price shows on the ring's page when you choose one.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "How a finish wears"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every surface changes with wear. A polished ring picks up fine scratches and loses some shine. A matt or brushed ring does the opposite: it grows smoother and brighter where it rubs.</p><p>Grooves, milled edges and hand engraving are cut into the metal, so they last longer than a surface texture. Any finish can be renewed, and we charge for refinishing.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Engraving"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>On the ring's page you can add a message of up to 35 characters, engraved inside the ring. Choose one of four lettering styles: Classic Script, Elegant Serif, Modern Sans or Block Capitals.</p><p>We can engrave anything, inside or outside the ring. For a longer message, engraving on the outside, or a design of your own, <a href=\"/pages/contact-us\">contact us</a> before you order.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08"
+      ],
+      "settings": {
+        "guide": "plain-wedding",
+        "heading": "Wedding ring finishes and engraving",
+        "description": "Every ring is polished unless you choose otherwise. You can pick another finish, add engraving, or both, on the ring's own page when you order.",
+        "chapter": 7
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -4469,3 +4469,23 @@ Ship: `./tools/fye push "Guides: read online and PDF buttons, home favourites"`.
   and a sentence under the thumbnails. Blank field, nothing printed.
 - fye-stone-rings: on gemstone pages the intro now says the rings are examples we can set the stone in.
 Ship: `./tools/fye push "Coloured rings: say when the photo is an example"`.
+
+## 23/12/2026: Guide chapter page, new template for the guide rebuild (Ed)
+- New section sections/fye-guide-chapter: a whole guide page in one section. Ivory heading band (breadcrumb, "Chapter N
+  of M", h1, description, progress bars), quick menu of every chapter beside a reading column, previous and next cards
+  with each chapter's one-line description. Under 900px the menu is an "All chapters" disclosure (data-fye-toggle, and
+  :target with no JavaScript). No new JavaScript.
+- Each guide owns its chapters now, so nothing is shared and there is no ?guide= switching. The chapter list for a
+  guide (handles, short titles, one-liners, PDF popup key) lives in the `case gk` block at the top of the section file.
+  A chapter whose page does not exist yet is drawn as plain text in the menu and left out of previous and next.
+- Content is blocks: heading, text, callout, term, card, table. Consecutive terms or cards are drawn as one grid.
+- Nine profile cross-sections added as assets/fye-xsec-<profile>.png (534x267, transparent).
+- Nine templates for the Plain Wedding Ring Guide: page.pwg-start, -profile, -width-weight, -metal, -engagement-ring,
+  -first-ring, -size, -finish, -ordering. No page uses them yet. The live guide (page.plain-wedding-ring-guide and the
+  old shared chapter templates, fye-chapter-nav) is untouched. Chapter 1 wording is approved; the rest is first draft
+  for Ed to read. The white gold "nickel free" line is left out until Hockley Mint confirms.
+- Handles in the chapter list are provisional. Entry 0 is plain-wedding-ring-guide-preview; at launch change it to
+  plain-wedding-ring-guide and move that page to template pwg-start.
+- Checked: all nine through tools/w977-validate-templates.mjs, 0 faults; rendered off-store with fye-core.css at 1360,
+  820 and 390 wide, no sideways scroll.
+Ship: `./tools/fye ship "Guide chapter page template and Plain Wedding Ring Guide drafts"`.

@@ -1,0 +1,90 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Who this guide is for"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Anyone choosing a plain band, with or without an engagement ring beside it. Wedding rings set with stones have <a href=\"/pages/diamond-gemstone-wedding-ring-guide\">their own guide</a>.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "The five choices"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><strong>Profile.</strong> The shape of the band in cross-section. There are nine. <a href=\"/pages/wedding-ring-profiles\">Chapter 1</a>.</li><li><strong>Width.</strong> From 1.5mm to 10mm. <a href=\"/pages/wedding-ring-width-and-weight\">Chapter 2</a>.</li><li><strong>Weight.</strong> How deep the band is: Light, Medium or Heavy, with Signature on two profiles. <a href=\"/pages/wedding-ring-width-and-weight\">Chapter 2</a>.</li><li><strong>Metal.</strong> Platinum, or 9ct, 14ct or 18ct gold in yellow, rose or white. <a href=\"/pages/wedding-ring-metals\">Chapter 3</a>.</li><li><strong>Size.</strong> UK sizes A to Z+9½, in half sizes. <a href=\"/pages/wedding-ring-size-and-fit\">Chapter 6</a>.</li></ol><p>A finish and engraving are optional, and you choose them after these five. <a href=\"/pages/wedding-ring-finishes-and-engraving\">Chapter 7</a>.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "If you want a starting point"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Choose a profile with a curved inside. If the ring will sit beside an engagement ring, choose the same metal. Then pick the width by trying a few on.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Try before you choose"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You can try sample rings on in person, by appointment in London. <a href=\"/pages/london-consultation\">Book a consultation.</a></p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "What comes with every ring"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Made to order and hallmarked in the UK</li><li>Free UK delivery, tracked and insured</li><li>Free resizing for life, where the design allows</li><li>A free inspection and clean for life</li><li>A lifetime warranty against manufacturing defects</li><li>An insurance valuation, sent to you as a PDF</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "plain-wedding",
+        "heading": "The Plain Wedding Ring Guide",
+        "description": "Five choices make a plain wedding ring: profile, width, weight, metal and size. This guide takes them in the order you meet them on our site.",
+        "chapter": 0
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -4508,3 +4508,12 @@ Ship: `./tools/fye ship "Guide chapter page template and Plain Wedding Ring Guid
 - Checked: all 53 through tools/w977-validate-templates.mjs, 0 faults; rendered off-store with a Liquid engine (chapter
   counts, menus, previous and next, tables, JSON-LD); every link target exists on the store; all handles free.
 Ship: `./tools/fye ship "Guide chapter templates for five guides"`.
+
+## 24/12/2026: Guides live at their real addresses (Ed: "put them live now")
+- sections/fye-guide-chapter: entry 0 of each guide's handle list is now the real hub handle (plain-wedding-ring-guide,
+  engagement-ring-guide, eternity-ring-guide, diamond-gemstone-wedding-ring-guide, diamond-and-gemstone-guide,
+  ring-and-jewellery-care-guide), not the `-preview` copy. Nothing else changed.
+- Store, same day: the six hub pages were moved to the `-start` templates and the 56 chapter pages unhidden. The old hub
+  templates (page.<hub handle>.json) are kept so a hub can be switched back.
+- After this ships, the six `-preview` pages are unpublished and redirected to the hubs.
+Ship: `./tools/fye ship "Guides live: start pages at their real addresses"`.

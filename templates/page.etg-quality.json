@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The ring's page has a choice called Diamond Quality. It sets the grade of every diamond in the band, and it changes the price.</p>"
+          }
+        },
+        "b02": {
+          "type": "table",
+          "settings": {
+            "headers": "Option | Colour | Clarity | Origin",
+            "rows": "D/E VVS | D to E | VVS | Natural\nF/G VS | F to G | VS | Natural\nG Si | G | SI | Natural\nH Si | H | SI | Natural\nLab-grown D VVS | D | VVS | Lab-grown"
+          }
+        },
+        "b03": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Some rings are made in some of these grades only.</p>"
+          }
+        },
+        "b04": {
+          "type": "heading",
+          "settings": {
+            "heading": "Colour"
+          }
+        },
+        "b05": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The letters are colour grades. Diamonds are graded from D, which is colourless, to Z. D, E and F are colourless. G and H are near colourless and look white in any metal.</p>"
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "Clarity"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<p>VVS, VS and SI are clarity grades. They record the marks inside a stone. In VVS stones the marks are very hard to find under a jeweller's lens. In VS stones they show under a lens and not to the eye. In SI stones a mark can sometimes be seen without a lens.</p>"
+          }
+        },
+        "b08": {
+          "type": "heading",
+          "settings": {
+            "heading": "Natural or lab-grown"
+          }
+        },
+        "b09": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Four of the grades are natural diamonds and one is lab-grown. Both are diamond. One formed in the earth, the other was grown in a laboratory. They have the same hardness and look the same to the eye.</p><p>Our natural diamonds are sourced through the Kimberley Process. Our diamond suppliers confirm in writing that their diamonds come from legitimate sources not involved in funding conflict. Laboratory-grown diamonds are grown, not mined.</p>"
+          }
+        },
+        "b10": {
+          "type": "heading",
+          "settings": {
+            "heading": "Certificates"
+          }
+        },
+        "b11": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every diamond over 0.15ct is GIA or IGI certified. If another laboratory is used, we tell you which. The diamonds in most of these rings are smaller than that, so they are graded as a matched set and do not each have a certificate.</p>"
+          }
+        },
+        "b12": {
+          "type": "heading",
+          "settings": {
+            "heading": "Beside an engagement ring"
+          }
+        },
+        "b13": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Choose a grade close to the colour of the engagement ring's diamond, so the two rings look the same white side by side.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13"
+      ],
+      "settings": {
+        "guide": "eternity",
+        "heading": "Diamond quality in an eternity ring",
+        "description": "You choose the grade of the diamonds on the ring's page. This chapter explains the five grades.",
+        "chapter": 4
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

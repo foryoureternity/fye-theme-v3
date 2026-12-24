@@ -1,0 +1,104 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "What we sell loose"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li><a href=\"/collections/natural-diamonds\">Natural diamonds</a></li><li><a href=\"/collections/lab-diamonds\">Lab-grown diamonds</a></li><li><a href=\"/collections/fancy-natural-diamonds\">Fancy coloured diamonds, natural</a> and <a href=\"/collections/fancy-lab-grown-diamonds\">lab-grown</a></li><li><a href=\"/collections/gemstones\">Coloured gemstones</a></li></ul>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to buy a stone"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><strong>A stone on its own.</strong> Each stone has a page that states its shape, weight and grades. A loose stone takes 2 to 3 weeks, counted from the next working day.</li><li><strong>A stone for one of our settings.</strong> On an engagement ring sold as a setting, you choose the centre diamond from a list on the ring's page. See <a href=\"/pages/engagement-ring-guide\">the Engagement Ring Guide</a>.</li><li><strong>A stone for a ring designed for you.</strong> Choose any stone and we design the ring round it. See <a href=\"/pages/design-your-own-ring\">Design Your Own Ring</a>.</li></ol>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Stones listed without a single price"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Some larger diamonds are listed by specification, with a price range, a \"from\" price or \"Price on request\". We find the stone to that specification when you ask. <a href=\"/pages/contact-us\">Contact us.</a></p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "In this guide"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li><strong>Diamonds.</strong> <a href=\"/pages/diamond-four-cs\">The four Cs</a>, <a href=\"/pages/diamond-shapes-guide\">shapes</a>, <a href=\"/pages/natural-and-lab-grown-diamonds\">natural and lab-grown</a>, <a href=\"/pages/fancy-coloured-diamonds\">fancy colours</a> and <a href=\"/pages/diamond-certificates\">certificates</a>.</li><li><strong>Coloured gemstones.</strong> <a href=\"/pages/choosing-a-coloured-gemstone\">How to choose one</a>, <a href=\"/pages/gemstone-hardness-and-wear\">hardness and daily wear</a> and <a href=\"/pages/gemstone-treatments-guide\">treatments</a>.</li><li><strong>Stone by stone.</strong> <a href=\"/pages/sapphire-and-ruby\">Sapphire and ruby</a>, <a href=\"/pages/emerald-aquamarine-and-morganite\">emerald, aquamarine and morganite</a>, and <a href=\"/pages/tanzanite-opal-and-other-gemstones\">tanzanite, opal and the others</a>.</li><li><strong>And.</strong> <a href=\"/pages/where-our-stones-come-from\">Where our stones come from</a> and <a href=\"/pages/birthstones-guide\">birthstones</a>.</li></ul>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "A stone you already own"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We can set a diamond you own in one of our settings: choose \"Supply your own\" on the ring's page. For any other stone, or a family ring you want remade, see <a href=\"/pages/design-your-own-ring\">Design Your Own Ring</a>. We can take old gold or platinum in part exchange, at our discretion. We cannot guarantee a price.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "See stones in person"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We can source diamonds for you to choose between in person. <a href=\"/pages/london-consultation\">Book a consultation.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "The Diamond and Gemstone Guide",
+        "description": "We sell diamonds and coloured gemstones loose, each with its own page. This guide explains how stones are described and graded, so you can read those pages and choose.",
+        "chapter": 0
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

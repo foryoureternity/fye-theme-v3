@@ -1,0 +1,91 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "When to take it off"
+          }
+        },
+        "b02": {
+          "type": "table",
+          "settings": {
+            "headers": "Activity | Why",
+            "rows": "Weights, climbing, cycling, racket sports | A bar or a handle presses the band out of round and can loosen stones.\nGardening, building work and anything with tools | Grit scratches metal and softer stones. A knock can chip a stone or bend a claw.\nSwimming | Chlorine attacks the metals mixed with gold. Cold water shrinks fingers, so rings slip off.\nCleaning with bleach | Bleach attacks gold alloys and can discolour them.\nHand cream, sunscreen and perfume | They leave a film that dulls stones, and they harm pearl and opal.\nKneading dough and handling raw meat | Both pack in behind the stone.\nThe sea and the beach | Sand scratches, and a ring lost in water is rarely found."
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Where to put it"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Use the same place every time: a dish or a box at home, a zipped pocket when out.</li><li>Do not leave it on the edge of a basin.</li><li>Do not wrap it in a tissue, which gets thrown away.</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Putting it on and taking it off"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Hold the ring by the band, on both sides, and not by the stone or its setting. Pulling on the setting loosens it over time.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rings worn together"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A diamond is harder than gold or platinum, so a stone that touches the ring beside it wears that ring. If two rings rub, ask us about it at an inspection.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "At night"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Claws can catch on bedding and hair. If your ring has raised claws, take it off to sleep.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "Wearing a ring every day",
+        "description": "Most damage to a ring happens in a few activities. Take the ring off for those and it will need little else.",
+        "chapter": 1
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

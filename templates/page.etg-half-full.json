@@ -1,0 +1,91 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A half eternity ring has stones across the top half of the band and plain metal underneath. A full eternity ring has stones all the way round. We make both.</p>"
+          }
+        },
+        "b02": {
+          "type": "table",
+          "settings": {
+            "headers": " | Half | Full",
+            "rows": "Stones | Across the top half | All the way round\nFrom above | A full row of stones | A full row of stones\nIf the ring turns on the finger | The plain part can come to the top | It looks the same\nUnder the finger | Smooth metal | Stones and their settings\nResizing | Free for life, where the design allows | Cannot be resized in the usual way"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "What a full row changes"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>The size must be right when you order. Free resizing does not cover full eternity rings. <a href=\"/pages/eternity-ring-size\">See the size chapter.</a></li><li>The stones under the finger meet door handles, keys and work surfaces, so their settings take more wear than those on top.</li><li>There is no plain metal inside the back of the band for a jeweller to work on.</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "What a half row changes"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>The plain metal at the back can be cut and rejoined, so the ring can be made larger or smaller.</li><li>The plain part is smooth against the palm and the fingers either side.</li><li>A ring that is loose can turn until the plain part shows. A ring in the right size stays put.</li></ul>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Which to choose"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Choose a half eternity ring if you are not certain of the size, if the ring is a surprise, or if it will hold emeralds. Choose a full eternity ring if you want stones the whole way round and you know the size.</p><p>See our <a href=\"/collections/half-eternity\">half eternity rings</a> and <a href=\"/collections/full-eternity\">full eternity rings</a>.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "How the stones are held"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The setting decides how protected the stones are, on a half or a full ring. <a href=\"/pages/eternity-ring-settings\">The next chapter covers settings.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "eternity",
+        "heading": "Half or full eternity rings",
+        "description": "A half eternity ring has stones across the top. A full eternity ring has them all the way round. The choice decides whether the ring can ever be resized.",
+        "chapter": 1
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

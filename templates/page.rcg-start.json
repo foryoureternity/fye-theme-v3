@@ -1,0 +1,70 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "The short version"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><strong>Take it off</strong> for the gym, manual work, swimming and anything involving bleach. <a href=\"/pages/wearing-a-ring-every-day\">Chapter 1</a>.</li><li><strong>Clean it</strong> in warm water with a drop of washing-up liquid and a soft toothbrush. Some stones must not be soaked. <a href=\"/pages/cleaning-jewellery-at-home-guide\">Chapter 2</a>.</li><li><strong>Check it.</strong> Look at the settings every month or so, and stop wearing the ring if a stone moves. <a href=\"/pages/checking-ring-settings\">Chapter 5</a>.</li></ol>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "What we do for a ring we made"
+          }
+        },
+        "b04": {
+          "type": "table",
+          "settings": {
+            "headers": "Service | Cost",
+            "rows": "Lifetime warranty against manufacturing defects | Included\nResizing for life, where the design allows | Free. You pay insured postage\nInspection and a standard clean, for life | Free\nPolishing, replating and repairs | Charged"
+          }
+        },
+        "b05": {
+          "type": "text",
+          "settings": {
+            "body": "<p><a href=\"/pages/ring-servicing-and-repairs\">Chapter 8</a> explains each.</p>"
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "The rest of the guide"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li><a href=\"/pages/caring-for-gold-platinum-and-palladium\">Caring for metals</a>: how gold, platinum and palladium change with wear.</li><li><a href=\"/pages/caring-for-gemstones-guide\">Caring for gemstones</a>: care stone by stone.</li><li><a href=\"/pages/ring-fit-and-resizing\">Fit and resizing</a>: how a ring should fit and what resizing involves.</li><li><a href=\"/pages/storing-travelling-and-insuring-jewellery\">Storage, travel and insurance</a>.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "The Ring and Jewellery Care Guide",
+        "description": "A ring worn every day needs three things: taking off at the right times, cleaning, and checking. This guide covers each, and what we do for your ring for the rest of its life.",
+        "chapter": 0
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

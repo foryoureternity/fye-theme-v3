@@ -1,0 +1,91 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Both are diamond. One formed in the earth, the other was grown in a laboratory. They have the same hardness, are graded by the same laboratories on the same four measures, and look the same to the eye.</p>"
+          }
+        },
+        "b02": {
+          "type": "heading",
+          "settings": {
+            "heading": "What differs"
+          }
+        },
+        "b03": {
+          "type": "table",
+          "settings": {
+            "headers": " | Natural | Lab-grown",
+            "rows": "Origin | Formed in the earth | Grown in a laboratory\nRarity | Rare | Not rare\nPrice | Higher for the same size and grade | Lower for the same size and grade\nSecond-hand market | Established | Small\nHardness | 10 on the Mohs scale | 10 on the Mohs scale"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>No one can tell the two apart by eye. A laboratory can, and the certificate states which a stone is.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Certificates"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every diamond over 0.15ct is GIA or IGI certified. If another laboratory is used, we tell you which.</p><p>Since October 2025 the GIA has described lab-grown diamonds as Premium or Standard, in place of separate colour and clarity grades. IGI reports and older GIA reports on lab-grown diamonds use the same grades as for natural diamonds. Ask us and we will explain any report.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Where our diamonds come from"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Our natural diamonds are sourced through the Kimberley Process. Our diamond suppliers confirm in writing that their diamonds come from legitimate sources not involved in funding conflict.</p><p>Laboratory-grown diamonds are grown, not mined.</p><p>If origin matters to you, tell us before we choose your diamond and we will look for one with a documented source. Ask us about any stone and we'll tell you what is known about its origin.</p><p>We can source recycled diamonds on request.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Moissanite"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Moissanite is a different stone, grown in a laboratory, with a hardness of 9.25. It shows more coloured flashes than a diamond. We can source moissanite for you if you would like it. <a href=\"/pages/contact-us\">Contact us.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "engagement",
+        "heading": "Natural or lab-grown diamonds",
+        "description": "Our list of centre diamonds has both. This chapter sets out what is the same about them and what differs, so you can choose.",
+        "chapter": 5
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

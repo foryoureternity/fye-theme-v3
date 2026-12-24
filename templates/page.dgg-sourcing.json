@@ -1,0 +1,118 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Natural diamonds"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Our natural diamonds are sourced through the Kimberley Process. The Kimberley Process is an international scheme that certifies shipments of rough diamonds as free from conflict funding.</p><p>Our diamond suppliers confirm in writing that their diamonds come from legitimate sources not involved in funding conflict.</p><p>We cannot trace every natural diamond to its mine. If origin matters to you, tell us before we choose your diamond and we will look for one with a documented source.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Lab-grown diamonds"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Laboratory-grown diamonds are grown, not mined. Growing a diamond uses a large amount of energy.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Recycled diamonds"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A recycled diamond is one that has been set and worn before. We can source recycled diamonds on request. <a href=\"/pages/contact-us\">Contact us.</a></p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Coloured gemstones"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Each gemstone listing gives the country the stone came from, where it is known. Ask us about any stone and we'll tell you what is known about its origin.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Metals"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Our metals are recycled, or come from suppliers certified to recognised responsible sourcing standards. We can take old gold or platinum in part exchange, at our discretion. We cannot guarantee a price.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Your own stone or metal"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We can set a diamond you own: choose \"Supply your own\" on a ring's page. To reuse another stone or a family ring, see <a href=\"/pages/design-your-own-ring\">Design Your Own Ring</a>.</p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Trade body and certificates"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We are a member of the National Association of Jewellers. Every diamond over 0.15ct is GIA or IGI certified. If another laboratory is used, we tell you which. A certificate grades a stone. It does not record where the stone was mined.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Where our stones come from",
+        "description": "What we can tell you about the origin of our diamonds, gemstones and metals, and what we cannot.",
+        "chapter": 12
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

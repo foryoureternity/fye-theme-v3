@@ -1,0 +1,91 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Five signs"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><strong>A stone moves.</strong> Press each stone lightly with a fingernail. It should not shift, turn or click.</li><li><strong>The ring rattles.</strong> Hold it by your ear and tap the band. A loose stone makes a faint rattle.</li><li><strong>A claw catches.</strong> A claw that snags on wool or hair has lifted away from the stone.</li><li><strong>A claw looks short, flat or missing.</strong> Compare each claw with the others.</li><li><strong>A stone sits crooked,</strong> or a gap has opened between a stone and its setting.</li></ol>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "If you see one"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li>Stop wearing the ring.</li><li>Put it in a small bag or box, so that a stone that falls out is kept.</li><li><a href=\"/pages/contact-us\">Contact us.</a> We inspect your ring free of charge.</li></ol>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "What wears, by setting"
+          }
+        },
+        "b06": {
+          "type": "table",
+          "settings": {
+            "headers": "Setting | What to look at",
+            "rows": "Claw and micro-claw | The tips of the claws, which wear thin and can lift\nGrain | The small beads that hold each stone, which wear down\nChannel | The two walls, which can be pressed apart by a knock\nBar | The bars between the stones\nRub-over | The rim, which can be dented"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Repairs"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A worn claw can be rebuilt and a loose stone tightened. We charge for repairs. A stone lost because of a manufacturing defect is covered by the warranty.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "How often to have it checked"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Send your ring to us for an inspection once a year, or sooner if you see one of the signs above. <a href=\"/pages/ring-servicing-and-repairs\">See servicing.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "Checking the settings",
+        "description": "A stone is held by a small amount of metal, and that metal wears. Look at your ring every month or so for these five signs.",
+        "chapter": 5
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Reading a listing"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Each of our diamonds is named by its shape, origin, weight, colour and clarity. \"Cushion Natural Diamond 0.30ct J VS2\" is a cushion shape, natural, 0.30 carats, colour J, clarity VS2.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Cut"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Cut is how well the facets are placed to return light. It decides how bright the stone looks, and it is the one measure set by the cutter and not by nature.</p><p>Laboratories give a cut grade to round brilliants only: Excellent, Very Good, Good, Fair or Poor. Other shapes are graded for polish and symmetry, and have no overall cut grade.</p><p>Cut is also used loosely to mean shape, as in \"emerald cut\". On a certificate, cut means the quality of the cutting.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Carat"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Carat is weight. One carat is a fifth of a gram. Two diamonds of the same weight can differ in width: a deep stone carries its weight below, where you do not see it.</p>"
+          }
+        },
+        "b07": {
+          "type": "table",
+          "settings": {
+            "headers": "Weight | Width of a round brilliant",
+            "rows": "0.25ct | About 4.1mm\n0.50ct | About 5.2mm\n0.70ct | About 5.8mm\n0.90ct | About 6.3mm\n1.00ct | About 6.5mm\n1.50ct | About 7.4mm\n2.00ct | About 8.1mm\n3.00ct | About 9.3mm"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Prices step up at the round weights: 0.50ct, 1.00ct, 1.50ct and 2.00ct. A 0.90ct stone is about 0.2mm narrower than a 1.00ct stone.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Colour"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>White diamonds are graded from D to Z. D is colourless and the tint, usually yellow, grows towards Z. Colour is graded with the stone face down against a set of master stones.</p>"
+          }
+        },
+        "b11": {
+          "type": "table",
+          "settings": {
+            "headers": "Grades | What you see",
+            "rows": "D to F | Colourless\nG to H | Near colourless. Looks white in any metal.\nI to J | A faint warmth. It shows more in platinum and white gold than in yellow or rose gold.\nK and below | A tint you can see"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The metal changes what you see. Yellow and rose gold add warmth to a stone, so a diamond graded I or J looks whiter in yellow gold than in platinum. Diamonds with a strong colour of their own are graded on a different scale. <a href=\"/pages/fancy-coloured-diamonds\">See fancy coloured diamonds.</a></p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Clarity"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Clarity records the marks inside a stone, called inclusions, and on its surface. Grades run from Flawless (FL) to I3.</p>"
+          }
+        },
+        "b15": {
+          "type": "table",
+          "settings": {
+            "headers": "Grades | What you see",
+            "rows": "FL to VVS2 | Nothing, even under a jeweller's lens\nVS1 and VS2 | Marks under a lens. Nothing with the eye alone.\nSI1 and SI2 | Sometimes a mark you can see without a lens. It depends on the stone, so ask us.\nI1 to I3 | Marks you can see"
+          }
+        },
+        "b16": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A stone with no marks visible to the eye alone is called eye clean. It is a description of one stone and not a grade, so ask us about any stone you are considering.</p><p>Where a mark sits matters as well as its grade. Step-cut shapes, such as emerald and Asscher, have long open facets and show a mark more easily than brilliant shapes.</p>"
+          }
+        },
+        "b17": {
+          "type": "heading",
+          "settings": {
+            "heading": "The certificate"
+          }
+        },
+        "b18": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every diamond over 0.15ct is GIA or IGI certified. If another laboratory is used, we tell you which. <a href=\"/pages/diamond-certificates\">See certificates.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b18"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "The four Cs: cut, carat, colour and clarity",
+        "description": "Four measures describe every white diamond. A laboratory reports them and the price is built from them. They are set out here in the order they show on the hand.",
+        "chapter": 1
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "The ten main shapes"
+          }
+        },
+        "b02": {
+          "type": "table",
+          "settings": {
+            "headers": "Shape | Outline | Facets",
+            "rows": "Round brilliant | A circle | Brilliant. The only shape with a cut grade.\nOval | A stretched round | Brilliant\nPrincess | A square with pointed corners | Brilliant\nCushion | A square or rectangle with rounded corners | Brilliant\nRadiant | A rectangle or square with cut corners | Brilliant\nPear | Round at one end, pointed at the other | Brilliant\nMarquise | A long oval pointed at both ends | Brilliant\nHeart | A heart, with a cleft and a point | Brilliant\nEmerald | A rectangle with cut corners | Step\nAsscher | A square with cut corners | Step"
+          }
+        },
+        "b03": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Browse natural diamonds by shape: <a href=\"/collections/round-natural-diamonds\">round</a>, <a href=\"/collections/oval-natural-diamonds\">oval</a>, <a href=\"/collections/princess-natural-diamonds\">princess</a>, <a href=\"/collections/cushion-natural-diamonds\">cushion</a>, <a href=\"/collections/radiant-natural-diamonds\">radiant</a>, <a href=\"/collections/pear-natural-diamonds\">pear</a>, <a href=\"/collections/marquise-natural-diamonds\">marquise</a>, <a href=\"/collections/heart-natural-diamonds\">heart</a>, <a href=\"/collections/emerald-natural-diamonds\">emerald</a>, <a href=\"/collections/asscher-natural-diamonds\">Asscher</a>. Each shape is also listed <a href=\"/collections/lab-diamonds\">lab-grown</a>.</p>"
+          }
+        },
+        "b04": {
+          "type": "heading",
+          "settings": {
+            "heading": "Brilliant facets and step facets"
+          }
+        },
+        "b05": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Brilliant facets are many small facets that break light into flashes. Step facets are long, flat facets in rows. They give broad flashes and a clear view into the stone, so a mark inside shows more easily.</p>"
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "Length and spread"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<p>An oval, pear, marquise or emerald shape is longer than a round of the same weight. A cushion or Asscher is usually narrower than a round of the same weight, because more of its weight sits below.</p><p>Longer shapes are described by the ratio of length to width. An oval of 1.4 is 1.4 times as long as it is wide.</p>"
+          }
+        },
+        "b08": {
+          "type": "heading",
+          "settings": {
+            "heading": "The bow tie"
+          }
+        },
+        "b09": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Oval, pear and marquise diamonds can show a dark band across the middle, shaped like a bow tie. It varies from stone to stone and no certificate records it.</p>"
+          }
+        },
+        "b10": {
+          "type": "heading",
+          "settings": {
+            "heading": "Points and corners"
+          }
+        },
+        "b11": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A point or a sharp corner is the part of a diamond most likely to chip. Princess, pear, marquise and heart shapes have them. In a ring, a claw placed over each point protects it.</p>"
+          }
+        },
+        "b12": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rarer shapes"
+          }
+        },
+        "b13": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We also list <a href=\"/collections/baguette-natural-diamonds\">baguette</a>, <a href=\"/collections/hexagonal-natural-diamonds\">hexagonal</a>, <a href=\"/collections/kite-natural-diamonds\">kite</a>, <a href=\"/collections/trapezoid-natural-diamonds\">trapezoid</a>, <a href=\"/collections/half-moon-natural-diamonds\">half moon</a>, <a href=\"/collections/triangular-natural-diamonds\">triangular</a> and <a href=\"/collections/lozenge-natural-diamonds\">lozenge</a> diamonds.</p><p><a href=\"/collections/old-miner-natural-diamonds\">Old mine</a> and <a href=\"/collections/european-cut-natural-diamonds\">European cut</a> diamonds are older styles of cutting, made before the modern round brilliant. They have fewer, larger facets and give broader flashes.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Diamond shapes",
+        "description": "Shape is the outline of a diamond seen from above. We list ten main shapes, natural and lab-grown, and a number of rarer ones.",
+        "chapter": 2
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "How a ring should fit"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The right size slides over the knuckle with a little resistance and does not spin once it is on. You should be able to take it off without soap.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why fit changes"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Fingers are smaller when cold and larger when warm, and larger in the evening than in the morning.</li><li>Fingers change size over the years.</li><li>A wide band fits more tightly than a narrow one in the same size. From about 6mm wide, choose a quarter to half a size larger.</li><li>Rings worn together fit more tightly than one ring alone.</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Too loose or too tight"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A ring that slides off over the knuckle when your hands are cold is too loose. A ring that leaves a deep mark, or that you cannot turn, is too tight. Have either resized.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "What we resize free of charge"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Free resizing lasts for the life of the ring, where the design allows.</p><ul><li>Up to two UK sizes larger or smaller each time.</li><li>You pay for insured postage.</li><li>It is for the person the ring was made for.</li><li>It does not cover a ring that another jeweller has altered.</li><li>It does not cover full eternity rings or shaped-to-fit bands.</li></ul>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "What resizing involves"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The band is cut at the back. Metal is added or taken out, the band is rejoined, and the ring is polished. A white gold ring is replated. Stones near the back of the band are checked afterwards.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rings that cannot be resized in the usual way"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A full eternity ring has stones all the way round, so there is no plain metal to cut. A shaped-to-fit band is made for one ring at one size. If either no longer fits, contact us and we will tell you what can be done.</p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Finding your size"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p><a href=\"/pages/find-your-ring-size\">Find Your Ring Size</a> has the full UK chart. You can also <a href=\"/pages/order-a-free-ring-sizer\">order our free ring sizer</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "Ring fit and resizing",
+        "description": "How a ring should fit, why fit changes, and what we resize free of charge.",
+        "chapter": 6
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

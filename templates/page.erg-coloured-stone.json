@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "How these rings are sold"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The price on the page includes the coloured stone. You choose the metal, the size and, where the ring has small diamonds, their grade. <a href=\"/pages/choosing-the-centre-diamond\">Chapter 4 explains the Diamond Quality grades.</a></p><p>Where a photograph shows an example stone and not the one in the ring, the page says so under the picture.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hardness and daily wear"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Hardness is resistance to scratching, measured from 1 to 10 on the Mohs scale. Household dust contains quartz, which is 7, so a stone softer than 7 dulls with years of daily wear. Toughness is resistance to chipping, and it is separate: emerald is hard and chips more easily than sapphire.</p>"
+          }
+        },
+        "b05": {
+          "type": "table",
+          "settings": {
+            "headers": "Stone | Hardness | For a ring worn every day",
+            "rows": "Sapphire (blue, pink, yellow) | 9 | Suited to daily wear\nRuby | 9 | Suited to daily wear\nEmerald | 7.5 to 8 | Chips more easily. Choose a protective setting and take it off for manual work.\nAquamarine and morganite | 7.5 to 8 | Wear with care\nBlue topaz | 8 | Hard, and can split if knocked. Wear with care.\nPink tourmaline | 7 to 7.5 | Wear with care\nAmethyst and citrine | 7 | Wear with care. The surface dulls over years.\nGarnet | 6.5 to 7.5 | Wear with care\nPeridot | 6.5 to 7 | Wear with care\nTanzanite | 6 to 7 | Scratches and chips more easily. Take it off for anything practical.\nOpal and fire opal | 5.5 to 6.5 | The softest we set. Keep it away from knocks, heat and chemicals."
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our coloured stone rings"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li><a href=\"/collections/sapphire-engagement-rings\">Sapphire</a>, <a href=\"/collections/pink-sapphire-engagement-rings\">pink sapphire</a> and <a href=\"/collections/yellow-sapphire-engagement-rings\">yellow sapphire</a></li><li><a href=\"/collections/ruby-engagement-rings\">Ruby</a></li><li><a href=\"/collections/emerald-engagement-rings\">Emerald</a></li><li><a href=\"/collections/tanzanite-engagement-rings\">Tanzanite</a>, <a href=\"/collections/aquamarine-engagement-rings\">aquamarine</a> and <a href=\"/collections/morganite-engagement-rings\">morganite</a></li><li><a href=\"/collections/opal-engagement-rings\">Opal</a> and <a href=\"/collections/fire-opal-engagement-rings\">fire opal</a></li><li><a href=\"/collections/coloured-engagement-ring\">All coloured stone engagement rings</a></li></ul>"
+          }
+        },
+        "b08": {
+          "type": "heading",
+          "settings": {
+            "heading": "Settings that protect a softer stone"
+          }
+        },
+        "b09": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A bezel setting protects the edge of a stone better than claws. For emerald, tanzanite or opal, choose a bezel or a halo, which surrounds the stone, over a solitaire with open claws.</p>"
+          }
+        },
+        "b10": {
+          "type": "heading",
+          "settings": {
+            "heading": "Treatments"
+          }
+        },
+        "b11": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Most coloured stones are treated to improve their colour or clarity. Sapphire and ruby are usually heated, which is permanent. Emerald is usually oiled, so it must not go in an ultrasonic cleaner or be steamed. Ask us about any stone and we'll tell you what is known about its origin.</p>"
+          }
+        },
+        "b12": {
+          "type": "heading",
+          "settings": {
+            "heading": "Another stone, or one you have chosen"
+          }
+        },
+        "b13": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We list loose gemstones, each with its type, weight, colour, treatment and origin. We can make a ring for any of them. See <a href=\"/collections/gemstones\">our gemstones</a> and <a href=\"/pages/design-your-own-ring\">Design Your Own Ring</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13"
+      ],
+      "settings": {
+        "guide": "engagement",
+        "heading": "Engagement rings with a coloured stone",
+        "description": "Our coloured stone rings come with the stone chosen and set. Some stones take daily wear for a lifetime and some need care. This chapter says which.",
+        "chapter": 6
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

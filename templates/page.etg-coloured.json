@@ -1,0 +1,105 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We set ruby, sapphire and emerald in these rings, on their own or alternating with diamonds. We also make rings set with black diamonds.</p><ul><li><a href=\"/collections/eternity-ruby\">Ruby</a></li><li><a href=\"/collections/eternity-sapphire\">Sapphire</a> and <a href=\"/collections/pink-sapphire-eternity-rings\">pink sapphire</a></li><li><a href=\"/collections/eternity-emerald\">Emerald</a></li><li><a href=\"/collections/black-diamond-eternity-rings\">Black diamond</a></li></ul>"
+          }
+        },
+        "b02": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hardness and daily wear"
+          }
+        },
+        "b03": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Hardness is resistance to scratching, measured from 1 to 10 on the Mohs scale. Toughness is resistance to chipping. A eternity ring is worn every day and meets hard surfaces, so both matter.</p>"
+          }
+        },
+        "b04": {
+          "type": "table",
+          "settings": {
+            "headers": "Stone | Hardness | In a ring worn every day",
+            "rows": "Diamond, white or black | 10 | Suited to daily wear\nRuby | 9 | Suited to daily wear\nSapphire, any colour | 9 | Suited to daily wear\nEmerald | 7.5 to 8 | Chips more easily. Choose a half eternity ring in a rub-over or channel setting."
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Emerald"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Emerald needs more care than ruby or sapphire. Choose a half eternity ring, so no emeralds sit under the finger, and a rub-over or channel setting, so metal protects the edge of each stone. <a href=\"/pages/half-or-full-eternity-ring\">See half or full.</a> <a href=\"/pages/eternity-ring-settings\">See settings.</a></p><p>Emerald is usually oiled to improve its clarity, so it must not go in an ultrasonic cleaner or be steamed.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Coloured stones with diamonds"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Where a ring has both, the Diamond Quality choice on its page grades the diamonds. <a href=\"/pages/eternity-ring-diamond-quality\">See diamond quality.</a> The coloured stones are chosen to match each other in colour.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Photographs"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Where a photograph shows an example and not the stones in the ring, the page says so under the picture.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Another stone"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>If you would like a stone we do not show, such as a birthstone, we can make the ring to order. See <a href=\"/pages/design-your-own-ring\">Design Your Own Ring</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "settings": {
+        "guide": "eternity",
+        "heading": "Eternity rings with coloured stones",
+        "description": "Ruby, sapphire and emerald eternity rings, which of them take daily wear, and how to choose a ring that protects them.",
+        "chapter": 5
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -51,6 +51,36 @@
       assign g_handles = 'plain-wedding-ring-guide-preview,wedding-ring-profiles,wedding-ring-width-and-weight,wedding-ring-metals,wedding-ring-beside-engagement-ring,first-wedding-ring,wedding-ring-size-and-fit,wedding-ring-finishes-and-engraving,ordering-a-wedding-ring' | split: ','
       assign g_titles = 'Start here|Profile|Width and weight|Metal|Beside an engagement ring|A first ring|Size and fit|Finish and engraving|Ordering and aftercare' | split: '|'
       assign g_lines = 'The five choices that make a plain wedding ring, in the order you make them.|Nine shapes, and how each feels.|1.5mm to 10mm wide, in four depths.|Colour first, then carat.|Will a straight band sit flush.|Where to start if you have never worn one.|Finding your size, and what changes it.|47 finishes, and engraving inside or out.|Timing, delivery and care for life.' | split: '|'
+    when 'engagement'
+      assign g_name = 'The Engagement Ring Guide'
+      assign g_popup = 'V9eDYg'
+      assign g_handles = 'engagement-ring-guide-preview,choosing-an-engagement-ring-for-them,engagement-ring-style-guide,engagement-ring-stone-shapes,choosing-the-centre-diamond,natural-or-lab-grown-diamond,coloured-stone-engagement-ring-guide,engagement-ring-metals,engagement-ring-size,ordering-an-engagement-ring' | split: ','
+      assign g_titles = 'Start here|What they would choose|Ring style|Stone shape|The centre diamond|Natural or lab-grown|A coloured stone|Metal|Size|Timing, ordering and aftercare' | split: '|'
+      assign g_lines = 'How buying a ring from us works, and the choices in order.|Reading their taste from what they wear now.|Nine styles, from a solitaire to a trilogy.|Ten shapes, and how each looks on the hand.|How the ring page works, and how to read the list.|What is the same, and what differs.|Sapphire, ruby, emerald and the stones that need more care.|Colour first, then carat.|Finding their size, in secret or not.|How long it takes, keeping it secret, and care for life.' | split: '|'
+    when 'eternity'
+      assign g_name = 'The Eternity Ring Guide'
+      assign g_popup = 'TNb26i'
+      assign g_handles = 'eternity-ring-guide-preview,half-or-full-eternity-ring,eternity-ring-settings,eternity-ring-stones,eternity-ring-diamond-quality,coloured-stone-eternity-ring-guide,eternity-ring-metals,wearing-an-eternity-ring,eternity-ring-size,ordering-an-eternity-ring' | split: ','
+      assign g_titles = 'Start here|Half or full|Setting|The stones|Diamond quality|Coloured stones|Metal|Wearing it with other rings|Size|Ordering and aftercare' | split: '|'
+      assign g_lines = 'What an eternity ring is, and the choices in order.|How far the stones go round, and what that changes.|Six ways the stones are held.|Shape, size and total carat weight.|The five grades on the ring page.|Ruby, sapphire and emerald, with or without diamonds.|Colour first, then carat.|Where it sits, and what touches what.|Why a full eternity ring must fit first time.|Timing, delivery and care for life.' | split: '|'
+    when 'diamond-wedding'
+      assign g_name = 'The Diamond and Gemstone Wedding Ring Guide'
+      assign g_popup = 'Rch5bG'
+      assign g_handles = 'diamond-wedding-ring-guide-preview,diamond-wedding-ring-beside-engagement-ring,half-or-full-diamond-wedding-ring,diamond-wedding-ring-settings,diamond-wedding-ring-stones,diamond-wedding-ring-quality,coloured-stone-wedding-ring-guide,diamond-wedding-ring-metals,diamond-wedding-ring-size,ordering-a-diamond-wedding-ring' | split: ','
+      assign g_titles = 'Start here|Beside an engagement ring|Half or full|Setting|The stones|Diamond quality|Coloured stones|Metal|Size|Ordering and aftercare' | split: '|'
+      assign g_lines = 'What a stone-set wedding ring is, and the choices in order.|Will a straight band sit flush.|How far the stones go round, and what that changes.|Six ways the stones are held.|Shape, size and total carat weight.|The five grades on the ring page.|Ruby, sapphire and emerald, with or without diamonds.|Colour first, then carat.|Why a full set ring must fit first time.|Timing, delivery and care for life.' | split: '|'
+    when 'stones'
+      assign g_name = 'The Diamond and Gemstone Guide'
+      assign g_popup = 'UbTxH7'
+      assign g_handles = 'diamond-and-gemstone-guide-preview,diamond-four-cs,diamond-shapes-guide,natural-and-lab-grown-diamonds,fancy-coloured-diamonds,diamond-certificates,choosing-a-coloured-gemstone,gemstone-hardness-and-wear,gemstone-treatments-guide,sapphire-and-ruby,emerald-aquamarine-and-morganite,tanzanite-opal-and-other-gemstones,where-our-stones-come-from,birthstones-guide' | split: ','
+      assign g_titles = 'Start here|The four Cs|Diamond shapes|Natural and lab-grown|Fancy coloured diamonds|Certificates|Choosing a coloured gemstone|Hardness and daily wear|Treatments|Sapphire and ruby|Emerald, aquamarine and morganite|Tanzanite, opal and other gemstones|Where our stones come from|Birthstones' | split: '|'
+      assign g_lines = 'What we sell loose, and how to buy a stone.|Cut, carat, colour and clarity, in the order they show.|Ten main shapes, and the rarer ones.|What is the same, and what differs.|Yellow to black, and how colour is graded.|What a report states, and how to check one.|Colour, clarity and what each listing tells you.|The Mohs scale, toughness, and which stone suits which piece.|Heat, oil and the rest, and what each means for care.|Corundum: every colour, at a hardness of 9.|The beryl family, and the care emerald needs.|The softer stones, and where to wear them.|What we know about origin, and what we do not.|Twelve months, and which stones take daily wear.' | split: '|'
+    when 'care'
+      assign g_name = 'The Ring and Jewellery Care Guide'
+      assign g_popup = 'RINGCARE'
+      assign g_handles = 'ring-and-jewellery-care-guide-preview,wearing-a-ring-every-day,cleaning-jewellery-at-home-guide,caring-for-gold-platinum-and-palladium,caring-for-gemstones-guide,checking-ring-settings,ring-fit-and-resizing,storing-travelling-and-insuring-jewellery,ring-servicing-and-repairs' | split: ','
+      assign g_titles = 'Start here|Everyday wear|Cleaning at home|Caring for metals|Caring for gemstones|Checking the settings|Fit and resizing|Storage, travel and insurance|Servicing and repairs' | split: '|'
+      assign g_lines = 'What care a ring needs, and what we do for free.|When to take a ring off, and where to put it.|Warm water, washing-up liquid and a soft brush.|How gold, platinum and palladium change with wear.|Which stones can be soaked, and which cannot.|Five signs that a stone is working loose.|How a ring should fit, and what we resize for free.|Keeping jewellery apart, on the move and insured.|What is free for life, and what is charged.' | split: '|'
   endcase
 
   assign total = g_handles.size | minus: 1
@@ -516,7 +546,12 @@
     {
       "type": "select", "id": "guide", "label": "Guide", "default": "plain-wedding",
       "options": [
-        { "value": "plain-wedding", "label": "The Plain Wedding Ring Guide" }
+        { "value": "plain-wedding", "label": "The Plain Wedding Ring Guide" },
+        { "value": "engagement", "label": "The Engagement Ring Guide" },
+        { "value": "eternity", "label": "The Eternity Ring Guide" },
+        { "value": "diamond-wedding", "label": "The Diamond and Gemstone Wedding Ring Guide" },
+        { "value": "stones", "label": "The Diamond and Gemstone Guide" },
+        { "value": "care", "label": "The Ring and Jewellery Care Guide" }
       ]
     },
     { "type": "text", "id": "heading", "label": "Page heading", "info": "Left empty, the page title is used." },

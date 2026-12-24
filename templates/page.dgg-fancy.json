@@ -1,0 +1,119 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "How the colour is graded"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A laboratory names the colour and its strength. In order of strength the grades are Faint, Very Light, Light, Fancy Light, Fancy, Fancy Intense and Fancy Vivid. Fancy Deep and Fancy Dark describe strong colour with a darker tone.</p><p>In a white diamond, less colour is graded higher. In a fancy coloured diamond, stronger colour is graded higher.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "The colours"
+          }
+        },
+        "b04": {
+          "type": "table",
+          "settings": {
+            "headers": "Colour | Notes",
+            "rows": "Yellow | The most widely available fancy colour.\nBrown | Sold as champagne when light and cognac when dark.\nPink | Among the rarest natural colours.\nBlue | Among the rarest natural colours.\nGreen | Rare. The colour comes from natural radiation in the ground.\nOrange | Rare as a pure colour.\nGrey | From pale silver to dark steel.\nBlack | Opaque. It reflects light from its surface and does not sparkle from within.\nSalt and pepper | A white or grey diamond with many dark and white marks inside, visible to the eye."
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Natural and lab-grown colour"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We list both. A lab-grown fancy coloured diamond is diamond, grown in a laboratory, and costs less than a natural stone of the same colour and size. The listing states which a stone is.</p><p>Browse <a href=\"/collections/fancy-natural-diamonds\">natural</a> and <a href=\"/collections/fancy-lab-grown-diamonds\">lab-grown</a> fancy coloured diamonds.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Clarity"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Fancy coloured diamonds are graded for clarity on the same scale as white diamonds. Colour does most to set the price, and a strong colour hides marks that would show in a white stone.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wear"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every diamond has a hardness of 10, whatever its colour. A salt and pepper diamond, or any stone with many marks inside, can be more easily chipped, so set it where metal protects its edge.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "The metal"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>White metal sets off a coloured diamond by contrast. Yellow gold deepens the colour of a yellow or brown diamond.</p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Certificates"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Each listing states whether the stone has a certificate. For a coloured diamond, a certificate states whether the colour is natural.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Fancy coloured diamonds",
+        "description": "A fancy coloured diamond has a colour of its own: yellow, brown, pink, blue, green, grey, orange or black. It is graded for that colour, on a different scale from white diamonds.",
+        "chapter": 4
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

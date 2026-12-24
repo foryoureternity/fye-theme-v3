@@ -1,0 +1,187 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "The ten shapes"
+          }
+        },
+        "b02": {
+          "type": "card",
+          "settings": {
+            "title": "Round Brilliant",
+            "text": "A circle with 57 or 58 facets. The only shape that laboratories give a cut grade.",
+            "link": "/collections/round-brilliant-engagement-rings"
+          }
+        },
+        "b03": {
+          "type": "card",
+          "settings": {
+            "title": "Oval",
+            "text": "A stretched round. Longer on the finger than a round of the same weight.",
+            "link": "/collections/oval-cut-engagement-rings"
+          }
+        },
+        "b04": {
+          "type": "card",
+          "settings": {
+            "title": "Princess",
+            "text": "A square with pointed corners and brilliant facets.",
+            "link": "/collections/princess-cut-engagement-rings"
+          }
+        },
+        "b05": {
+          "type": "card",
+          "settings": {
+            "title": "Emerald",
+            "text": "A rectangle with cut corners and long, flat step facets.",
+            "link": "/collections/emerald-cut-engagement-rings"
+          }
+        },
+        "b06": {
+          "type": "card",
+          "settings": {
+            "title": "Pear",
+            "text": "Round at one end and pointed at the other.",
+            "link": "/collections/pear-cut-engagement-rings"
+          }
+        },
+        "b07": {
+          "type": "card",
+          "settings": {
+            "title": "Cushion",
+            "text": "A square or rectangle with rounded corners.",
+            "link": "/collections/cushion-cut-engagement-rings"
+          }
+        },
+        "b08": {
+          "type": "card",
+          "settings": {
+            "title": "Marquise",
+            "text": "A long oval pointed at both ends.",
+            "link": "/collections/marquise-cut-engagement-rings"
+          }
+        },
+        "b09": {
+          "type": "card",
+          "settings": {
+            "title": "Radiant",
+            "text": "A rectangle with cut corners and brilliant facets.",
+            "link": "/collections/radiant-cut-engagement-rings"
+          }
+        },
+        "b10": {
+          "type": "card",
+          "settings": {
+            "title": "Heart",
+            "text": "A heart, with a cleft at the top and a point at the bottom.",
+            "link": "/collections/heart-cut-engagement-rings"
+          }
+        },
+        "b11": {
+          "type": "card",
+          "settings": {
+            "title": "Asscher",
+            "text": "A square with cut corners and step facets.",
+            "link": "/collections/asscher-cut-engagement-rings"
+          }
+        },
+        "b12": {
+          "type": "heading",
+          "settings": {
+            "heading": "Brilliant facets or step facets"
+          }
+        },
+        "b13": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Round, oval, princess, pear, cushion, marquise, radiant and heart shapes have brilliant facets: many small facets that break light into flashes.</p><p>Emerald and Asscher shapes have step facets: long, flat facets in rows. They give broad flashes and a clear view into the stone, so a mark inside shows more easily. Choose a higher clarity grade for a step cut than you would for a brilliant.</p>"
+          }
+        },
+        "b14": {
+          "type": "heading",
+          "settings": {
+            "heading": "Length on the finger"
+          }
+        },
+        "b15": {
+          "type": "text",
+          "settings": {
+            "body": "<p>An oval, pear, marquise or emerald shape is longer than a round of the same weight, so it covers more of the finger from knuckle to knuckle.</p>"
+          }
+        },
+        "b16": {
+          "type": "heading",
+          "settings": {
+            "heading": "The bow tie"
+          }
+        },
+        "b17": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Oval, pear and marquise diamonds can show a dark band across the middle, shaped like a bow tie. It varies from stone to stone and no certificate records it. Ask us about any stone you are considering.</p>"
+          }
+        },
+        "b18": {
+          "type": "heading",
+          "settings": {
+            "heading": "Points and corners"
+          }
+        },
+        "b19": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A point or a sharp corner is the part of a diamond most likely to chip. Princess, pear, marquise and heart shapes have them. A claw placed over each point protects it.</p>"
+          }
+        },
+        "b20": {
+          "type": "heading",
+          "settings": {
+            "heading": "Other shapes"
+          }
+        },
+        "b21": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We also list loose diamonds in other shapes, among them hexagonal, kite, trapezoid and old mine cuts. A ring for one of these is made to order. See <a href=\"/pages/design-your-own-ring\">Design Your Own Ring</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b18",
+        "b19",
+        "b20",
+        "b21"
+      ],
+      "settings": {
+        "guide": "engagement",
+        "heading": "Diamond shapes for an engagement ring",
+        "description": "Shape is the outline of the centre stone seen from above. Each of our settings is made for one shape, so shape and style are chosen together.",
+        "chapter": 3
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

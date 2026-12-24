@@ -1,0 +1,91 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shape"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Most of our rings are set with round brilliant diamonds. We also set baguette, princess, marquise, oval, emerald and pear shapes.</p><ul><li><a href=\"/collections/eternity-round\">Round</a>: a circle with brilliant facets. The brightest row.</li><li><a href=\"/collections/eternity-baguette\">Baguette</a>: a narrow rectangle with step facets. The stones sit edge to edge in an unbroken line.</li><li><a href=\"/collections/eternity-princess\">Princess</a>: a square with brilliant facets. Squares also sit edge to edge.</li><li><a href=\"/collections/eternity-marquise\">Marquise</a>, <a href=\"/collections/eternity-oval\">oval</a> and <a href=\"/collections/eternity-pear\">pear</a>: longer shapes, set along or across the band.</li><li><a href=\"/collections/eternity-emerald-cut\">Emerald</a>: a rectangle with cut corners and step facets.</li></ul>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Total carat weight"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The weight in a ring's name, such as 0.43ct total, is the weight of all its stones added together. It is not the size of each stone. The same total can be many small stones or fewer large ones.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "The size of each stone"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The width of the stones sets the width of the band. The table gives the width of a round brilliant at each weight.</p>"
+          }
+        },
+        "b07": {
+          "type": "table",
+          "settings": {
+            "headers": "Weight of one stone | Width",
+            "rows": "0.01ct | About 1.3mm\n0.02ct | About 1.7mm\n0.03ct | About 2.0mm\n0.05ct | About 2.4mm\n0.10ct | About 3.0mm\n0.15ct | About 3.4mm\n0.20ct | About 3.8mm\n0.25ct | About 4.1mm"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Stones under about 2mm give a fine line of sparkle. You see the row and not the single stones.</li><li>Stones of about 2mm to 3mm show as separate diamonds.</li><li>Stones over about 3mm make a wider, deeper band that stands higher on the finger.</li></ul>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Beside an engagement ring"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Measure the engagement ring's band at the back of the finger, where it is plain, and choose a eternity ring of about the same width. Stones wider than the engagement ring's band stand out from it.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "eternity",
+        "heading": "Eternity ring stones: shape, size and carat weight",
+        "description": "The shape of the stones, the size of each one, and what the total carat weight in a ring's name means.",
+        "chapter": 3
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

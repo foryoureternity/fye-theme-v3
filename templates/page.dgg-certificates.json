@@ -1,0 +1,118 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Which stones have one"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every diamond over 0.15ct is GIA or IGI certified. If another laboratory is used, we tell you which.</p><p>Each stone's page states whether it has a certificate. Small diamonds set in a band are graded as a matched set and do not each have one. Many coloured gemstones are sold without a certificate, and their pages say so.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "What a diamond certificate states"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>The shape and measurements, to a hundredth of a millimetre</li><li>The carat weight, to a hundredth of a carat</li><li>The colour and clarity grades</li><li>For a round brilliant, the cut grade. For every shape, polish and symmetry</li><li>Whether the diamond is natural or lab-grown</li><li>Fluorescence: whether the stone glows under ultraviolet light</li><li>A plot or list of the marks inside the stone</li><li>The report number</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Lab-grown diamonds"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Since October 2025 the GIA has described lab-grown diamonds as Premium or Standard, in place of separate colour and clarity grades. IGI reports and older GIA reports on lab-grown diamonds use the same grades as for natural diamonds.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to check a certificate"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li>Find the report number on the certificate.</li><li>Enter it on the laboratory's own website. GIA and IGI both let you look up a report by its number.</li><li>Check that the weight, measurements and grades match the stone you are buying.</li></ol><p>Many certified diamonds have the report number inscribed on their edge. A jeweller can read it under a lens.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "What a certificate does not tell you"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>How bright the stone looks. Two stones with the same grades can look different.</li><li>Whether an oval, pear or marquise shows a bow tie.</li><li>What the stone is worth. A certificate is not a valuation.</li></ul>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Coloured gemstones"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A gemstone report states what the stone is, its weight and measurements, any treatment the laboratory can detect, and sometimes where it was mined. Reports are usual for valuable sapphires, rubies and emeralds and unusual for less costly stones.</p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Valuations"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every ring comes with an insurance valuation, sent to you as a PDF.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Diamond and gemstone certificates",
+        "description": "A certificate is a laboratory's report on one stone. It states what the stone is and how it grades. This chapter says what to look for and how to check one.",
+        "chapter": 5
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Emerald"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Emerald is green beryl. Almost every emerald has marks inside that you can see, and they are accepted as part of the stone. A clear emerald of strong colour is rare.</p><p>The marks make emerald easier to chip than its hardness suggests.</p><ul><li>In a ring, choose a setting that protects the edge of the stone: rub-over, or a halo.</li><li>In a band, choose a half eternity ring in a rub-over or channel setting.</li><li>Take an emerald ring off for manual work, sport and washing up.</li></ul>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Emerald and oil"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Most emeralds are oiled. The oil fills fine cracks that reach the surface, so they show less. It is not permanent: heat and strong cleaning remove it.</p><ul><li>Do not put an emerald in an ultrasonic cleaner.</li><li>Do not steam it or soak it in hot water.</li><li>Wipe it with a soft damp cloth, or wash it briefly in lukewarm water with a drop of washing-up liquid.</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Aquamarine"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Aquamarine is blue beryl, from very pale to a medium blue. It is usually clear to the eye, and it is found in large sizes. Most aquamarine is heated, which is permanent. It needs no special care beyond that of any stone of its hardness.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Morganite"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Morganite is pink to peach beryl. It is usually clear to the eye. Its colour is pale, so it shows best in larger stones. It may be heated to bring out the pink.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wear"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Aquamarine and morganite are harder than dust and tougher than emerald. They suit a ring worn with care. Their surface dulls sooner than sapphire's, and repolishing restores it.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our rings"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li><a href=\"/collections/emerald-engagement-rings\">Emerald</a>, <a href=\"/collections/aquamarine-engagement-rings\">aquamarine</a> and <a href=\"/collections/morganite-engagement-rings\">morganite</a> engagement rings</li><li><a href=\"/collections/eternity-emerald\">Emerald eternity and wedding rings</a></li><li>Loose stones: <a href=\"/collections/gemstones\">our gemstones</a></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Emerald, aquamarine and morganite",
+        "description": "These three are the same mineral, beryl, in green, blue and pink. All have a hardness of 7.5 to 8. Emerald needs the most care of the three.",
+        "chapter": 10
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

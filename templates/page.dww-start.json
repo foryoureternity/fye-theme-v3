@@ -1,0 +1,97 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "What this guide covers"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Wedding rings set with a row of stones, across the top half of the band or all the way round. Jewellers call these half eternity and full eternity rings, and our site uses those names. Plain wedding rings have <a href=\"/pages/plain-wedding-ring-guide\">their own guide</a>.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "The choices, in order"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><strong>Will it sit beside your engagement ring?</strong> The engagement ring decides which bands sit flush. <a href=\"/pages/diamond-wedding-ring-beside-engagement-ring\">Chapter 1</a>.</li><li><strong>Half or full.</strong> How far the stones go round. <a href=\"/pages/half-or-full-diamond-wedding-ring\">Chapter 2</a>.</li><li><strong>Setting.</strong> How each stone is held: rub-over, channel, bar, claw, micro-claw or grain. <a href=\"/pages/diamond-wedding-ring-settings\">Chapter 3</a>.</li><li><strong>The stones.</strong> Their shape, their size and the total carat weight. <a href=\"/pages/diamond-wedding-ring-stones\">Chapter 4</a>.</li><li><strong>Diamond quality.</strong> One of five grades, chosen on the ring's page. <a href=\"/pages/diamond-wedding-ring-quality\">Chapter 5</a>.</li><li><strong>Or coloured stones.</strong> Ruby, sapphire or emerald. <a href=\"/pages/coloured-stone-wedding-ring-guide\">Chapter 6</a>.</li><li><strong>Metal.</strong> Platinum, palladium, or 9ct, 14ct or 18ct gold in yellow, rose or white. <a href=\"/pages/diamond-wedding-ring-metals\">Chapter 7</a>.</li><li><strong>Size.</strong> <a href=\"/pages/diamond-wedding-ring-size\">Chapter 8</a>.</li></ol><p><a href=\"/pages/ordering-a-diamond-wedding-ring\">Chapter 9</a> covers ordering and aftercare.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "If you want a starting point"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Choose a half eternity ring, in the same metal as your engagement ring and about the same width as its band, in a channel or rub-over setting.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "See rings in person"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You can meet us and try sample rings on in person. <a href=\"/pages/london-consultation\">Book a consultation.</a></p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "What comes with every ring"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Made in our London workshop and hallmarked at a UK Assay Office</li><li>Free UK delivery, tracked and insured</li><li>Free resizing for life, where the design allows</li><li>A free inspection and clean for life</li><li>A lifetime warranty against manufacturing defects</li><li>An insurance valuation, sent to you as a PDF</li></ul>"
+          }
+        },
+        "b11": {
+          "type": "text",
+          "settings": {
+            "body": "<p>If we made your engagement ring, you receive 10% off your wedding rings. See all <a href=\"/collections/diamond-wedding-rings\">diamond wedding rings</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11"
+      ],
+      "settings": {
+        "guide": "diamond-wedding",
+        "heading": "The Diamond and Gemstone Wedding Ring Guide",
+        "description": "A wedding ring set with diamonds or coloured stones. This guide takes its choices in the order you meet them on our site.",
+        "chapter": 0
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

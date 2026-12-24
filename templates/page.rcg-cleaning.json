@@ -1,0 +1,98 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "The method"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li>Put the plug in, or use a bowl.</li><li>Soak the ring for ten to twenty minutes in warm water with a drop of washing-up liquid.</li><li>Brush behind and around the stone with a soft toothbrush kept for the purpose.</li><li>Rinse in clean warm water.</li><li>Dry with a soft cloth that does not shed.</li></ol>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Stones that must not be soaked"
+          }
+        },
+        "b04": {
+          "type": "table",
+          "settings": {
+            "headers": "Stone | How to clean it",
+            "rows": "Emerald | Wipe with a soft damp cloth, or wash briefly in lukewarm water. No soaking, no hot water.\nOpal | A soft damp cloth only.\nPearl | A soft damp cloth only, after each wear.\nTanzanite | Lukewarm water and a soft brush. No sudden change of temperature."
+          }
+        },
+        "b05": {
+          "type": "text",
+          "settings": {
+            "body": "<p><a href=\"/pages/caring-for-gemstones-guide\">Chapter 4 covers each stone.</a></p>"
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "What not to use"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Bleach or any cleaner containing chlorine</li><li>Toothpaste, baking soda or any powder. They scratch gold.</li><li>Boiling water</li><li>Paper towel, which scratches</li><li>A pin or needle to pick behind a stone</li></ul>"
+          }
+        },
+        "b08": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ultrasonic cleaners"
+          }
+        },
+        "b09": {
+          "type": "text",
+          "settings": {
+            "body": "<p>An ultrasonic cleaner shakes dirt loose with sound in water. It can also shake a stone out of a worn setting, and it harms emerald, opal, pearl and tanzanite. Do not use one at home on a ring with any of those stones, or on a ring you have not had checked.</p>"
+          }
+        },
+        "b10": {
+          "type": "heading",
+          "settings": {
+            "heading": "How often"
+          }
+        },
+        "b11": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Clean a ring worn every day every two to four weeks. We clean your ring free of charge whenever it comes to us for an inspection.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "Cleaning jewellery at home",
+        "description": "Grease from skin and soap sticks to the back of a stone and stops light passing through it. Cleaning removes it. This method is safe for diamond, sapphire and ruby in gold, platinum or palladium.",
+        "chapter": 2
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

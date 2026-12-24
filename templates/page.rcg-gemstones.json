@@ -1,0 +1,70 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "table",
+          "settings": {
+            "headers": "Stone | Cleaning | Keep it from",
+            "rows": "Diamond | Warm water, washing-up liquid and a soft brush | Grease, which sticks to diamond and dulls it. Hard knocks on a point or edge.\nSapphire and ruby | Warm water, washing-up liquid and a soft brush | Hard knocks. Heat and acids if the ruby is glass-filled.\nEmerald | A soft damp cloth, or a brief wash in lukewarm water | Ultrasonic cleaners, steam, hot water and knocks\nAquamarine and morganite | Warm water, washing-up liquid and a soft brush | Knocks and grit\nTanzanite | Lukewarm water and a soft brush | Ultrasonic cleaners, sudden changes of temperature and knocks\nOpal | A soft damp cloth | Heat, chemicals, soaking and knocks\nPearl | A soft damp cloth after each wear | Perfume, hairspray, cosmetics, acids and other jewellery\nAmethyst, citrine, topaz, garnet, peridot, tourmaline | Warm water, washing-up liquid and a soft brush | Knocks. Long strong sunlight for amethyst."
+          }
+        },
+        "b02": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why a diamond goes dull"
+          }
+        },
+        "b03": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Diamond attracts grease. A film from skin, soap and hand cream builds up on the back of the stone and stops light passing through it. The stone is not damaged, and cleaning restores it.</p>"
+          }
+        },
+        "b04": {
+          "type": "heading",
+          "settings": {
+            "heading": "Keep stones apart"
+          }
+        },
+        "b05": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A diamond scratches every other stone and every metal. Sapphire and ruby scratch everything softer than themselves. Store each piece in its own pouch or compartment. <a href=\"/pages/storing-travelling-and-insuring-jewellery\">See storage.</a></p>"
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hardness"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The <a href=\"/pages/diamond-and-gemstone-guide\">Diamond and Gemstone Guide</a> gives the hardness of each stone and says which suit a ring worn every day.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "Caring for gemstones",
+        "description": "Stones differ in hardness and in what harms them. This chapter gives the care each one needs.",
+        "chapter": 4
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

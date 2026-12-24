@@ -1,0 +1,94 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hardness and toughness"
+          }
+        },
+        "b02": {
+          "type": "term",
+          "settings": {
+            "title": "Hardness",
+            "body": "<p>Resistance to scratching, measured from 1 to 10 on the Mohs scale. A stone scratches anything softer than itself.</p>"
+          }
+        },
+        "b03": {
+          "type": "term",
+          "settings": {
+            "title": "Toughness",
+            "body": "<p>Resistance to chipping and breaking. It is separate from hardness. Emerald and topaz are hard and chip or split more easily than sapphire.</p>"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Household dust contains quartz, which has a hardness of 7. A stone softer than 7 is scratched by dust, so it dulls with years of daily wear.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "The scale"
+          }
+        },
+        "b06": {
+          "type": "table",
+          "settings": {
+            "headers": "Hardness | Stone | Note",
+            "rows": "10 | Diamond | The hardest gemstone\n9.25 | Moissanite | Grown in a laboratory\n9 | Sapphire and ruby | The hardest coloured stones in common use\n8 | Spinel and topaz | Topaz can split along one direction if knocked\n7.5 to 8 | Emerald, aquamarine and morganite | Emerald chips more easily than the other two\n7 to 7.5 | Tourmaline | Wear with care in a ring\n7 | Amethyst and citrine | The same hardness as dust\n6.5 to 7.5 | Garnet | Varies with the kind of garnet\n6.5 to 7 | Peridot | Harmed by acids\n6 to 7 | Tanzanite | Chips more easily\n6 to 6.5 | Moonstone | For pendants and earrings\n5.5 to 6.5 | Opal | Contains water. Harmed by heat and by drying out.\n2.5 to 4.5 | Pearl | Harmed by acids, perfume and cosmetics"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Which stone for which piece"
+          }
+        },
+        "b08": {
+          "type": "table",
+          "settings": {
+            "headers": "Piece | Suited | With care | Not for hard daily wear",
+            "rows": "Engagement ring | Diamond, sapphire, ruby, spinel | Emerald, aquamarine, morganite, garnet | Opal, pearl, moonstone, tanzanite\nWedding or eternity ring | Diamond, sapphire, ruby | Emerald, in a half eternity ring with a rub-over or channel setting | Opal, pearl, tanzanite\nPendant or earrings | Almost any stone | Pearl and opal, kept from perfume and knocks | None\nRing for occasional wear | Any of the above | Softer stones in a protective setting | None"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "The setting"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A rub-over setting puts a rim of metal round the edge of a stone, which is where stones chip. For a softer stone in a ring, choose a rub-over setting or a halo over open claws.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Gemstone hardness and daily wear",
+        "description": "Whether a stone suits a ring worn every day depends on its hardness, its toughness and its setting. This chapter gives the figures and says which stone suits which piece.",
+        "chapter": 7
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

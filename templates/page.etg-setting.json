@@ -1,0 +1,84 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The setting is the way each stone is held in the band. It decides how much of the stone you see, how much metal protects it, and what there is to catch.</p>"
+          }
+        },
+        "b02": {
+          "type": "table",
+          "settings": {
+            "headers": "Setting | How the stones are held | In wear",
+            "rows": "Rub-over | A rim of metal surrounds each stone. | The most protective. Nothing stands proud.\nChannel | The stones sit in a groove between two walls of metal. | The next most protective. The row sits level with the band.\nBar | An upright bar of metal separates each stone from the next. | The sides of the stones are open to the edge of the band.\nClaw | Small claws grip each stone. | More of each stone shows. Claws can catch and need checking.\nMicro-claw | Very small claws grip each stone. | The least metal on show. The claws need checking.\nGrain | Small beads raised from the band hold each stone. | A fine, even surface. The beads wear down over years."
+          }
+        },
+        "b03": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Milgrain is a row of tiny beads along the edge of a band. It is a decoration and not a setting, and some of our rub-over rings have it.</p>"
+          }
+        },
+        "b04": {
+          "type": "heading",
+          "settings": {
+            "heading": "For hands-on work"
+          }
+        },
+        "b05": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Choose rub-over, then channel. Both put metal round the edge of every stone.</p>"
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "Beside another ring"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A diamond is harder than gold or platinum. Where the edge of a stone touches the ring beside it, the stone wears the metal. Rub-over and channel settings put a wall of metal between the stones and the next ring. Claw and bar settings leave the sides of the stones open.</p>"
+          }
+        },
+        "b08": {
+          "type": "heading",
+          "settings": {
+            "heading": "Checking the settings"
+          }
+        },
+        "b09": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Claws and grains hold by a small amount of metal, and that metal wears. We inspect and clean your ring free of charge for its whole life, so send it to us if a stone moves or a claw catches.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09"
+      ],
+      "settings": {
+        "guide": "eternity",
+        "heading": "Eternity ring settings",
+        "description": "We set eternity rings in six ways. Each holds the stones differently, shows a different amount of them, and stands up to wear differently.",
+        "chapter": 2
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

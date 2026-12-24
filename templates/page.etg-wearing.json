@@ -1,0 +1,118 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Where it sits"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li><strong>With the wedding and engagement rings.</strong> By tradition the wedding ring goes on first, then the engagement ring, then the eternity ring.</li><li><strong>Between them.</strong> Some wear the eternity ring between the wedding ring and the engagement ring.</li><li><strong>On its own.</strong> On another finger or the other hand, where nothing rubs against it.</li></ul>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Will a straight band sit flush?"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every eternity ring in this range is a straight band. A straight band sits flush when nothing on the engagement ring is wider than its own band at the level of the finger.</p><p>Look at the engagement ring from the side.</p><ul><li>If the setting is raised, with clear space beneath it, a straight band slides under and sits against the engagement ring's band.</li><li>If the setting, a halo or side stones sit low and wider than the band, they hold the other ring away and leave a gap.</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Send us three photographs"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Take one from directly above, one from the side and one at an angle. We will tell you whether a straight band will sit flush. This works for a ring bought anywhere. <a href=\"/pages/contact-us\">Contact us.</a></p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "If a straight band will not sit flush"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><strong>Keep the straight band and accept a small gap.</strong> A straight half eternity ring can be worn on its own and resized.</li><li><strong>Have a band shaped to fit round the setting.</strong> That is made to measure. To make one for a ring bought elsewhere we need the ring itself. Free resizing does not cover shaped-to-fit bands. <a href=\"/pages/shaped-to-fit-rings\">Read about shaped-to-fit bands.</a></li></ol>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Height"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Two rings of the same width can stand at different heights. A ring that stands higher than the one beside it takes more of the knocks. Tell us what the eternity ring will sit beside and we will give you its height.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "What touches what"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A diamond is harder than gold or platinum. Where the edge of a stone touches the next ring, it wears that ring. Rub-over and channel settings put a wall of metal between the stones and the next ring. <a href=\"/pages/eternity-ring-settings\">See settings.</a></p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Three rings together"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Three rings on one finger fit more tightly than one. Measure for the eternity ring with the other rings on. <a href=\"/pages/eternity-ring-size\">See size.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14"
+      ],
+      "settings": {
+        "guide": "eternity",
+        "heading": "Wearing an eternity ring with other rings",
+        "description": "Where an eternity ring sits beside a wedding ring and an engagement ring, whether it will sit flush, and how to stop rings wearing each other.",
+        "chapter": 7
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Storage"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Keep each piece in its own pouch or compartment, so that stones cannot scratch each other or the metal.</li><li>Fasten chains and lay them flat, so they do not knot.</li><li>Keep pearls and opals away from heat and out of airtight bags for long periods.</li><li>Keep jewellery out of the bathroom, where damp and cosmetics reach it.</li></ul>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Travel"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Carry jewellery in your hand luggage, never in a checked bag.</li><li>Take only what you will wear.</li><li>Use the room safe, and do not leave jewellery by the basin or the pool.</li><li>Check before you leave that your insurance covers jewellery abroad.</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Insurance"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every ring comes with an insurance valuation, sent to you as a PDF.</p><ol><li>Give the valuation to your insurer and ask for the ring to be listed by name on your policy. Many home policies set a limit for any one item unless it is listed.</li><li>Check that the policy covers loss and accidental damage away from home.</li><li>Keep the valuation, the diamond certificate and a photograph of the ring together.</li><li>Ask your insurer how often it wants the valuation renewed. The cost of replacing a ring changes with the price of metal and stones.</li></ol>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "If a ring is lost or stolen"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Tell your insurer straight away. If it was stolen, report it to the police and ask for a crime reference number. Send your insurer the valuation and the certificate.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "Storage, travel and insurance",
+        "description": "Jewellery is damaged in storage by other jewellery, and lost while travelling. This chapter covers both, and how to insure a ring.",
+        "chapter": 7
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

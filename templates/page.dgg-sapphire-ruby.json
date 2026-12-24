@@ -1,0 +1,104 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "One mineral, many colours"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Red corundum is ruby. Every other colour is sapphire: blue, pink, yellow, orange, purple, green and white. A sapphire that is not blue is named with its colour, as in pink sapphire.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sapphire"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Blue is the best known colour. It ranges from pale to a blue so dark it looks black indoors. A medium, strong blue shows the most colour.</li><li>Pink, yellow, purple and orange sapphires have the same hardness as blue.</li><li>White sapphire is colourless. It has less sparkle than a diamond.</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ruby"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Ruby ranges from pinkish red to deep red. The line between a pink sapphire and a pale ruby is a matter of judgement, and laboratories draw it differently. Fine rubies over a carat are rare.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Treatment"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Most sapphires and rubies are heated to improve their colour and clarity. Heating is permanent and needs no special care. An unheated stone of good colour is rarer and costs more. Some rubies are filled with glass, which is a different treatment and affects care. <a href=\"/pages/gemstone-treatments-guide\">See treatments.</a></p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wear and care"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Sapphire and ruby suit engagement rings, wedding rings and eternity rings. Clean them in warm water with a drop of washing-up liquid and a soft brush.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our sapphire and ruby rings"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Engagement rings: <a href=\"/collections/sapphire-engagement-rings\">sapphire</a>, <a href=\"/collections/pink-sapphire-engagement-rings\">pink sapphire</a>, <a href=\"/collections/yellow-sapphire-engagement-rings\">yellow sapphire</a> and <a href=\"/collections/ruby-engagement-rings\">ruby</a></li><li>Eternity and wedding rings: <a href=\"/collections/eternity-sapphire\">sapphire</a>, <a href=\"/collections/pink-sapphire-eternity-rings\">pink sapphire</a> and <a href=\"/collections/eternity-ruby\">ruby</a></li><li>Loose stones: <a href=\"/collections/gemstones\">our gemstones</a></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Sapphire and ruby",
+        "description": "Sapphire and ruby are the same mineral, corundum. With a hardness of 9 they are the hardest coloured stones in common use, and they suit a ring worn every day.",
+        "chapter": 9
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

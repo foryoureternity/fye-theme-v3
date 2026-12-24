@@ -1,0 +1,97 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Half or full decides how much the size matters"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A half eternity ring can be resized, free of charge, for the life of the ring. A full eternity ring cannot be resized in the usual way, so its size must be right when you order. <a href=\"/pages/half-or-full-eternity-ring\">See half or full.</a></p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Find the size"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><a href=\"/pages/order-a-free-ring-sizer\">Order our free ring sizer</a> and wear it for a few minutes.</li><li>Measure when your hands are warm. Cold fingers measure smaller.</li><li>The right size slides over the knuckle with a little resistance and does not spin once it is on.</li></ol><p>For a full eternity ring, measure on more than one day before you order, because fingers change size with temperature and through the day.</p><p><a href=\"/pages/find-your-ring-size\">Find Your Ring Size</a> has the full UK chart and ways to measure a ring you already own.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Worn with other rings"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Rings worn together on one finger cover more of it and fit more tightly than one ring alone. Measure with the other rings on.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "If the ring is a surprise"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Choose a half eternity ring. Borrow a ring they wear on the same finger and measure the inside of it straight across, in millimetres. If the size turns out wrong, we resize it.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "If the size is wrong"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Free resizing lasts for the life of the ring, where the design allows.</p><ul><li>Up to two UK sizes larger or smaller each time.</li><li>You pay for insured postage.</li><li>It is for the person the ring was made for.</li><li>It does not cover a ring that another jeweller has altered.</li><li>It does not cover full eternity rings or shaped-to-fit bands.</li></ul>"
+          }
+        },
+        "b11": {
+          "type": "text",
+          "settings": {
+            "body": "<p>If a full eternity ring does not fit, contact us and we will tell you what can be done for that ring.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11"
+      ],
+      "settings": {
+        "guide": "eternity",
+        "heading": "Eternity ring size",
+        "description": "A half eternity ring can be resized. A full eternity ring cannot, so its size must be right when you order.",
+        "chapter": 8
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

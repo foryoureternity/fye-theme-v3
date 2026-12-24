@@ -1,0 +1,150 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "The nine styles"
+          }
+        },
+        "b02": {
+          "type": "card",
+          "settings": {
+            "title": "Solitaire",
+            "text": "One centre stone on a band. The shoulders are plain or set with small diamonds.",
+            "link": "/collections/solitaire"
+          }
+        },
+        "b03": {
+          "type": "card",
+          "settings": {
+            "title": "Halo",
+            "text": "A ring of small diamonds round the centre stone.",
+            "link": "/collections/halo-1"
+          }
+        },
+        "b04": {
+          "type": "card",
+          "settings": {
+            "title": "Hidden Halo",
+            "text": "Small diamonds set beneath the centre stone. You see them from the side and not from above.",
+            "link": "/collections/hidden-halo"
+          }
+        },
+        "b05": {
+          "type": "card",
+          "settings": {
+            "title": "Trilogy",
+            "text": "Three stones in a row, with the largest in the centre.",
+            "link": "/collections/trilogy"
+          }
+        },
+        "b06": {
+          "type": "card",
+          "settings": {
+            "title": "Split Shoulders",
+            "text": "The band divides in two as it reaches the centre stone.",
+            "link": "/collections/split-shoulders"
+          }
+        },
+        "b07": {
+          "type": "card",
+          "settings": {
+            "title": "Bezel Set",
+            "text": "A rim of metal surrounds the centre stone and holds it. Also called rub-over.",
+            "link": "/collections/bezel-set"
+          }
+        },
+        "b08": {
+          "type": "card",
+          "settings": {
+            "title": "Oyster Deluxe",
+            "text": "The centre stone sits in an open basket of metal, which lets light reach it from below.",
+            "link": "/collections/oyster-deluxe"
+          }
+        },
+        "b09": {
+          "type": "card",
+          "settings": {
+            "title": "Multistone Invisible",
+            "text": "Several stones set edge to edge with no metal showing between them, so they read as one.",
+            "link": "/collections/multistone-invisible"
+          }
+        },
+        "b10": {
+          "type": "card",
+          "settings": {
+            "title": "Toi et Moi",
+            "text": "Two stones side by side. Ours pair a diamond with a sapphire or an emerald.",
+            "link": "/collections/toi-et-moi"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Plain or diamond shoulders"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The shoulders are the parts of the band either side of the centre stone. On a solitaire or a halo you choose between plain shoulders and shoulders set with small diamonds.</p><ul><li>Solitaires with <a href=\"/collections/solitaire-plain-shoulders\">plain shoulders</a> or <a href=\"/collections/solitaire-diamond-shoulders\">diamond shoulders</a></li><li>Halos with <a href=\"/collections/halo-plain-shoulders\">plain shoulders</a> or <a href=\"/collections/halo-diamond-shoulders\">diamond shoulders</a></li></ul><p>If the shoulders or halo hold diamonds, you choose their grade on the ring's page. <a href=\"/pages/choosing-the-centre-diamond\">Chapter 4 explains the grades.</a></p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Which styles suit hands-on work"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A bezel setting is the most protective, because the rim covers the edge of the stone and nothing stands proud to catch. A solitaire that sits low comes next. Claws that stand high above the band catch more and need checking more.</p>"
+          }
+        },
+        "b15": {
+          "type": "heading",
+          "settings": {
+            "heading": "Which styles sit flush against a wedding ring"
+          }
+        },
+        "b16": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A straight wedding ring sits flush when nothing on the engagement ring is wider than its own band at the level of the finger.</p><ul><li>If the setting is raised, with clear space beneath it, a straight band slides under and sits against the engagement ring's band.</li><li>If the setting, a halo or side stones sit low and wider than the band, they hold a wedding ring away and leave a gap. A band shaped to fit round the setting closes the gap.</li></ul><p>If you want the two rings to sit flush, tell us before you order and we will say which settings allow it. <a href=\"/pages/shaped-to-fit-rings\">Read about shaped-to-fit bands.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16"
+      ],
+      "settings": {
+        "guide": "engagement",
+        "heading": "Engagement ring styles",
+        "description": "A ring's style is how the whole ring is arranged round its centre stone. We make nine. This chapter describes each and says which sit flush against a wedding ring.",
+        "chapter": 2
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

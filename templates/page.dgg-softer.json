@@ -1,0 +1,91 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tanzanite"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Tanzanite is violet-blue and comes from one area of Tanzania. It shows blue from one direction and violet from another. Almost all tanzanite is heated, which is permanent.</p><p>Its hardness is 6 to 7 and it chips more easily than sapphire. Wear it in a pendant or earrings, or in a ring kept for occasions. Do not put it in an ultrasonic cleaner, and keep it from sudden changes of temperature.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Opal and fire opal"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Opal shows patches of colour that move as the stone turns. Fire opal is orange to red, and can be clear enough to facet.</p><p>Opal has a hardness of 5.5 to 6.5 and contains water. Keep it from knocks, heat, strong light for long periods and chemicals. Clean it with a soft damp cloth only.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Other stones we set and sell"
+          }
+        },
+        "b06": {
+          "type": "table",
+          "settings": {
+            "headers": "Stone | Colour | Hardness | Note",
+            "rows": "Spinel | Red, pink, blue, grey | 8 | Suited to daily wear. Rarely treated.\nTopaz | Blue, yellow, pink, white | 8 | Can split if knocked. Blue topaz is irradiated.\nTourmaline | Pink, green and many others | 7 to 7.5 | Wear with care\nAmethyst | Purple | 7 | Can fade in strong sunlight over years\nCitrine | Yellow to orange | 7 | Usually heated amethyst\nGarnet | Red, orange, green | 6.5 to 7.5 | Rarely treated\nPeridot | Yellow-green | 6.5 to 7 | Harmed by acids\nMoonstone | White with a blue sheen | 6 to 6.5 | For pendants and earrings"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Where to wear a softer stone"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A pendant and earrings meet fewer hard surfaces than a ring. In a ring, a softer stone lasts longer in a rub-over setting and worn for occasions.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our rings"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li><a href=\"/collections/tanzanite-engagement-rings\">Tanzanite</a>, <a href=\"/collections/opal-engagement-rings\">opal</a> and <a href=\"/collections/fire-opal-engagement-rings\">fire opal</a> engagement rings</li><li>Loose stones: <a href=\"/collections/gemstones\">our gemstones</a></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Tanzanite, opal and other gemstones",
+        "description": "These stones are softer than sapphire, and some chip or dry out. This chapter gives the hardness of each and says where it is best worn.",
+        "chapter": 11
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

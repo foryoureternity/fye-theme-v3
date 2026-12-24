@@ -1,0 +1,104 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "The colour of metal they wear"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Look at the jewellery they wear day to day: a watch, earrings, a necklace. If it is all yellow gold, choose yellow gold. If it is all silver-coloured, choose platinum, palladium or white gold. Go by what is on them this week and not by what they own.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "The scale of their jewellery"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Someone who wears fine chains and small studs will be comfortable in a slim band and a smaller stone. Someone who wears larger pieces will be comfortable in a wider band, a halo or a larger stone.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "What their hands do"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A stone set high above the band catches on gloves, hair and pockets. For someone who works with their hands, choose a setting that sits low, or a bezel setting, where a rim of metal surrounds the stone. <a href=\"/pages/engagement-ring-style-guide\">Chapter 2 shows which styles these are.</a></p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "What they have already told you"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>A ring they have pointed at, saved or sent you is the best evidence you will get. Use it.</li><li>What they say about a friend's engagement ring tells you what they would want in their own.</li><li>A close friend or relative may know. Ask one person and no more, because the more people who know, the harder the secret is to keep.</li></ul>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Send us photographs"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Send us pictures of the jewellery they wear and of any ring they have admired, and we will suggest styles that match. <a href=\"/pages/contact-us\">Contact us.</a></p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "If you cannot decide"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You can meet us and try sample rings on in person. <a href=\"/pages/london-consultation\">Book a consultation.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "settings": {
+        "guide": "engagement",
+        "heading": "Working out what they would choose",
+        "description": "The ring is for the person who will wear it. Four things tell you what they would choose, and you can find out all four without asking.",
+        "chapter": 1
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

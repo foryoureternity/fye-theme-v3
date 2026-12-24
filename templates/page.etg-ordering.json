@@ -1,0 +1,147 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "How long it takes"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every eternity ring is made to order in our London workshop. It takes 3 to 4 weeks, counted from the next working day. We can often work faster, so tell us your date when you order. A custom design takes a few weeks longer.</p><p>If you need the ring for a date, order early enough to leave time for a resize before it.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Keeping it secret"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Tell us if the ring is a surprise and we will adapt how we contact you. We have used code words and other names, and have met clients at train stations.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "Paying and delivery"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You pay in full when you order a ring from our collection. A custom design starts with a 50% deposit, with the balance due before we send the ring. UK delivery is free, tracked and insured.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Returns"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Each ring is made for you, so we do not take returns for a change of mind. If the size is wrong we resize it free of charge, where the design allows. If there is a manufacturing fault, the warranty covers it.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "What arrives"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Your ring, hallmarked at a UK Assay Office.</li><li>An insurance valuation, sent to you as a PDF.</li></ul>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "What we do afterwards"
+          }
+        },
+        "b12": {
+          "type": "table",
+          "settings": {
+            "headers": "Service | Cost",
+            "rows": "Lifetime warranty against manufacturing defects | Included\nResizing for life, where the design allows | Free. You pay insured postage\nInspection and a standard clean, for life | Free\nPolishing, replating and repairs | Charged"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Engraving"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Where the ring's page offers it, you can add a message inside the band in one of four lettering styles. A full eternity ring has settings all the way round, so it has less room inside for a message.</p>"
+          }
+        },
+        "b15": {
+          "type": "heading",
+          "settings": {
+            "heading": "Insurance"
+          }
+        },
+        "b16": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every ring comes with an insurance valuation, sent to you as a PDF. Give it to your insurer and ask for the ring to be listed by name on your policy.</p>"
+          }
+        },
+        "b17": {
+          "type": "heading",
+          "settings": {
+            "heading": "Care"
+          }
+        },
+        "b18": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Wash the ring in warm water with a drop of washing-up liquid, brush behind the stones with a soft toothbrush, rinse and dry with a soft cloth. Rings set with emeralds must not go in an ultrasonic cleaner. The <a href=\"/pages/ring-and-jewellery-care-guide\">Ring and Jewellery Care Guide</a> covers the rest.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b18"
+      ],
+      "settings": {
+        "guide": "eternity",
+        "heading": "Ordering an eternity ring, and aftercare",
+        "description": "How long an eternity ring takes, how you pay, what arrives, and what we do for the ring afterwards.",
+        "chapter": 9
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

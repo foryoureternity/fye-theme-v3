@@ -4489,3 +4489,22 @@ Ship: `./tools/fye push "Coloured rings: say when the photo is an example"`.
 - Checked: all nine through tools/w977-validate-templates.mjs, 0 faults; rendered off-store with fye-core.css at 1360,
   820 and 390 wide, no sideways scroll.
 Ship: `./tools/fye ship "Guide chapter page template and Plain Wedding Ring Guide drafts"`.
+
+## 24/12/2026: Guide chapter templates for the five other guides (first drafts, Ed to review)
+- sections/fye-guide-chapter: five guides added to the `case gk` chapter lists and to the `guide` select: engagement,
+  eternity, diamond-wedding, stones, care. Nothing else in the section changed; the stylesheet is byte for byte the same
+  and the plain guide pages render identically (checked off-store, old section against new).
+- 53 new templates, one fye-guide-chapter section each: page.erg-* (Engagement Ring Guide, start + 9), page.etg-*
+  (Eternity Ring Guide, start + 9), page.dww-* (Diamond and Gemstone Wedding Ring Guide, start + 9), page.dgg-*
+  (Diamond and Gemstone Guide, start + 13), page.rcg-* (Ring and Jewellery Care Guide, start + 8).
+- No page uses them yet and nothing is linked. The old hubs, the old shared chapter pages and fye-chapter-nav are
+  untouched. Wording is first draft: the drafts and each page's "To check" list are in the project docs
+  (claude/*-guide-drafts.md); the state of all six guides is in claude/guides-rebuild-status.md.
+- Handles in the chapter lists are provisional. Entry 0 of each guide is `<old hub handle>-preview`; at launch change
+  it to the real hub handle and move that page to the guide's `-start` template.
+- Style and shape cards have no pictures: the theme has no assets for ring styles or diamond shapes.
+- Eternity and diamond-wedding describe the same 1,688 rings, so seven of their chapters share wording (Ed accepted
+  duplicate content between guides, 23/12/2026).
+- Checked: all 53 through tools/w977-validate-templates.mjs, 0 faults; rendered off-store with a Liquid engine (chapter
+  counts, menus, previous and next, tables, JSON-LD); every link target exists on the store; all handles free.
+Ship: `./tools/fye ship "Guide chapter templates for five guides"`.

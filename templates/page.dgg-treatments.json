@@ -1,0 +1,63 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "table",
+          "settings": {
+            "headers": "Treatment | What it does | Found in | Care",
+            "rows": "Heat | Improves colour and clarity. Permanent. | Sapphire, ruby, tanzanite, aquamarine | No special care\nOil or resin | Fills fine cracks that reach the surface, so they show less. Not permanent. | Emerald | No ultrasonic cleaner, no steam, no hot water\nIrradiation | Changes colour. Stable. | Blue topaz, some diamonds and tourmaline | No special care\nDiffusion | Adds colour to the surface layer of the stone. | Some sapphire | Repolishing can remove the colour\nFracture filling | Fills cracks with glass. | Some ruby | Harmed by heat and by acids\nCoating | A thin layer on the surface that changes the colour. | Some topaz and quartz | Wears off\nDyeing | Adds colour to a porous stone. | Some pearl, agate and turquoise | Can fade"
+          }
+        },
+        "b02": {
+          "type": "heading",
+          "settings": {
+            "heading": "What the listing says"
+          }
+        },
+        "b03": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Each gemstone page has a treatment line. It names the treatment, or says that the stone is unheated or that no treatment was detected. An untreated stone of good colour is rarer than a treated one and costs more.</p>"
+          }
+        },
+        "b04": {
+          "type": "heading",
+          "settings": {
+            "heading": "Questions to ask about any stone"
+          }
+        },
+        "b05": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>What treatment has it had?</li><li>Is the treatment permanent?</li><li>Does it change how the stone is cleaned or repaired?</li><li>Is it stated on the receipt or the certificate?</li></ul>"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Ask us about any stone and we'll tell you what is known about its origin.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Gemstone treatments",
+        "description": "Most coloured gemstones are treated to improve their colour or clarity. Treatment is normal and affects how a stone is cared for, so each of our listings states it.",
+        "chapter": 8
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

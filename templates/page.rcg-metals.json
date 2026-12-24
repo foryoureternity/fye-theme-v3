@@ -1,0 +1,104 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Platinum and palladium"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A polished surface picks up fine marks and turns to a soft grey sheen. A scratch in platinum moves the metal aside more than it removes it. Polishing brings the shine back. We charge for polishing.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Yellow and rose gold"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Gold shows fine scratches and loses some of its shine. Polishing restores it, and each polish removes a very thin layer of metal, so a ring is not polished more than it needs.</p><p>9ct gold is paler and generally harder-wearing than 18ct. It contains more of the other metals, which can darken slightly over years. A polish removes the darkening.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "White gold"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>White gold is plated with rhodium for a bright white surface. The plating wears thin, soonest on the underside of a ring, and the warmer colour of the gold beneath begins to show. Replating restores the white. We charge for replating.</p><p>How long the plating lasts depends on wear. A ring worn every day needs replating sooner than earrings.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "What harms metal"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Chlorine, in swimming pools and in bleach, attacks the metals mixed with gold.</li><li>Grit and sand scratch every metal.</li><li>Mercury, found in some old thermometers, damages gold on contact.</li></ul>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Matt and textured finishes"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A matt or brushed finish grows smoother and brighter where it rubs. Any finish can be renewed, and we charge for refinishing.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hallmarks and engraving"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Polishing the inside of a band wears the hallmark and any engraving. Tell us if you want either kept sharp.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "Caring for gold, platinum and palladium",
+        "description": "Every metal marks with wear. Each does it differently, and each can be restored.",
+        "chapter": 3
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

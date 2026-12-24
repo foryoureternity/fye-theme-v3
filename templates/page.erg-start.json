@@ -1,0 +1,76 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "How buying a ring from us works"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>There are three ways to buy an engagement ring from us.</p><ol><li><strong>A setting, with a diamond you choose.</strong> The price on the ring's page is for the setting. You then choose the centre diamond from a list of certified stones that fit it. <a href=\"/pages/choosing-the-centre-diamond\">Chapter 4</a> explains how.</li><li><strong>A ring with its stone included.</strong> Our coloured stone rings, such as sapphire, ruby and emerald, come with the stone already chosen and set. <a href=\"/pages/coloured-stone-engagement-ring-guide\">Chapter 6</a> covers them.</li><li><strong>A ring designed for you.</strong> If none of our settings is right, we design one with you. See <a href=\"/pages/design-your-own-ring\">Design Your Own Ring</a>.</li></ol>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "The choices, in order"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><strong>What they would choose.</strong> The metal colour and the scale of the jewellery they wear now. <a href=\"/pages/choosing-an-engagement-ring-for-them\">Chapter 1</a>.</li><li><strong>Ring style.</strong> Nine styles, from a solitaire to a trilogy. <a href=\"/pages/engagement-ring-style-guide\">Chapter 2</a>.</li><li><strong>Stone shape.</strong> Ten shapes, from round to heart. <a href=\"/pages/engagement-ring-stone-shapes\">Chapter 3</a>.</li><li><strong>The centre diamond.</strong> Its weight, colour, clarity and cut. <a href=\"/pages/choosing-the-centre-diamond\">Chapter 4</a>.</li><li><strong>Natural or lab-grown.</strong> <a href=\"/pages/natural-or-lab-grown-diamond\">Chapter 5</a>.</li><li><strong>Or a coloured stone.</strong> <a href=\"/pages/coloured-stone-engagement-ring-guide\">Chapter 6</a>.</li><li><strong>Metal.</strong> Platinum, palladium, or 9ct, 14ct or 18ct gold in yellow, rose or white. <a href=\"/pages/engagement-ring-metals\">Chapter 7</a>.</li><li><strong>Size.</strong> <a href=\"/pages/engagement-ring-size\">Chapter 8</a>.</li></ol><p><a href=\"/pages/ordering-an-engagement-ring\">Chapter 9</a> covers how long a ring takes, how to keep it secret, and what we do for the ring afterwards.</p>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "See diamonds and rings in person"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You can meet us and try sample rings on in person. We can source diamonds for you to choose between in person. <a href=\"/pages/london-consultation\">Book a consultation.</a></p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "What comes with every ring"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Made in our London workshop and hallmarked at a UK Assay Office</li><li>Every diamond over 0.15ct is GIA or IGI certified. If another laboratory is used, we tell you which.</li><li>Free UK delivery, tracked and insured</li><li>Free resizing for life, where the design allows</li><li>A free inspection and clean for life</li><li>A lifetime warranty against manufacturing defects</li><li>An insurance valuation, sent to you as a PDF</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08"
+      ],
+      "settings": {
+        "guide": "engagement",
+        "heading": "The Engagement Ring Guide",
+        "description": "An engagement ring is a style of setting, a centre stone, a metal and a size. This guide takes those choices in the order you meet them on our site.",
+        "chapter": 0
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

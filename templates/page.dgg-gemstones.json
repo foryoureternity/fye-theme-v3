@@ -1,0 +1,136 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Colour"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Three words describe the colour of a gemstone.</p>"
+          }
+        },
+        "b03": {
+          "type": "term",
+          "settings": {
+            "title": "Hue",
+            "body": "<p>The colour itself: blue, green, red, pink.</p>"
+          }
+        },
+        "b04": {
+          "type": "term",
+          "settings": {
+            "title": "Tone",
+            "body": "<p>How light or dark the colour is.</p>"
+          }
+        },
+        "b05": {
+          "type": "term",
+          "settings": {
+            "title": "Saturation",
+            "body": "<p>How strong the colour is, from greyish or brownish to vivid.</p>"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A stone of medium tone and strong saturation shows the most colour. A very dark stone can look black away from bright light. Colour also changes with the light, so look at a stone in daylight and in indoor light.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "Clarity"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Most coloured gemstones have marks inside that you can see. That is normal, and the diamond clarity scale is not used. Some stones, such as aquamarine, are usually clear to the eye. Others, such as emerald, almost always show marks.</p>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "Weight and size"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Gemstones are sold by carat weight, and they differ in density. A one carat sapphire is smaller than a one carat diamond, because sapphire is denser. Choose by the measurements in millimetres.</p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "What each listing tells you"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every coloured stone is one of a kind, so each page records the details of that stone.</p>"
+          }
+        },
+        "b13": {
+          "type": "table",
+          "settings": {
+            "headers": "On the page | What it means",
+            "rows": "Gem type | The kind of stone\nWeight | In carats\nColour | The hue, with a note on its strength\nClarity | How marked the stone is\nCut | The shape and style of cutting\nTreatment | Any treatment, or that none was detected\nOrigin | The country the stone came from, where known\nCertificate | Whether the stone has a laboratory report"
+          }
+        },
+        "b14": {
+          "type": "heading",
+          "settings": {
+            "heading": "Before you choose"
+          }
+        },
+        "b15": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li>Decide what the stone is for. A ring worn every day needs a harder stone than a pendant. <a href=\"/pages/gemstone-hardness-and-wear\">See hardness and daily wear.</a></li><li>Read the treatment line. <a href=\"/pages/gemstone-treatments-guide\">See treatments.</a></li><li>Ask us about the stone. Ask us about any stone and we'll tell you what is known about its origin.</li></ol>"
+          }
+        },
+        "b16": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Browse <a href=\"/collections/gemstones\">our gemstones</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Choosing a coloured gemstone",
+        "description": "A coloured gemstone is chosen for its colour first. This chapter explains how colour and clarity are described, and what each of our listings tells you.",
+        "chapter": 6
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

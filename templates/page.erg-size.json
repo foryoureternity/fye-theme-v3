@@ -1,0 +1,83 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "If the ring is a surprise"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li>Borrow a ring they wear on the ring finger of either hand. A ring from another finger will be a different size.</li><li>Measure the inside of it straight across, in millimetres, or press it into a bar of soap and measure the mark. <a href=\"/pages/find-your-ring-size\">Find Your Ring Size</a> converts the measurement to a UK size.</li><li>Put it back before it is missed.</li></ol><p>The most common women's sizes in the UK are L to N. If you have nothing to measure, choose within that range and we will resize the ring afterwards.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "If you are choosing together"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><a href=\"/pages/order-a-free-ring-sizer\">Order our free ring sizer</a> and wear it for a few minutes.</li><li>Measure when the hands are warm. Cold fingers measure smaller.</li><li>The right size slides over the knuckle with a little resistance and does not spin once it is on.</li></ol>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "If the size is wrong"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We resize it free of charge, where the design allows.</p>"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Free resizing lasts for the life of the ring, where the design allows.</p><ul><li>Up to two UK sizes larger or smaller each time.</li><li>You pay for insured postage.</li><li>It is for the person the ring was made for.</li><li>It does not cover a ring that another jeweller has altered.</li><li>It does not cover full eternity rings or shaped-to-fit bands.</li></ul>"
+          }
+        },
+        "b08": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tell us the date"
+          }
+        },
+        "b09": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A resize takes time. If you are proposing on a date, tell us when you order and we will tell you how long a resize would take afterwards.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09"
+      ],
+      "settings": {
+        "guide": "engagement",
+        "heading": "Finding the ring size",
+        "description": "How to find their size without asking, how to find it together, and what we do if it turns out wrong.",
+        "chapter": 8
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

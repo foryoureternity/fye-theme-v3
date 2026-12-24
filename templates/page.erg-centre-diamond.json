@@ -1,0 +1,200 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "The price on the page is for the setting"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<p>On a ring sold as a setting, the page says \"Setting price · Centre diamond not included\". The setting is the ring without its centre stone: the band, the claws or rim that hold the stone, and any small diamonds in the shoulders or halo.</p>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Three ways to add the centre stone"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Under \"Centre diamond\" on the ring's page you choose one of three.</p>"
+          }
+        },
+        "b05": {
+          "type": "table",
+          "settings": {
+            "headers": "Option | What it means",
+            "rows": "Choose a diamond | You pick a stone from our list and we set it.\nSupply your own | You send us your diamond and we set it. There is a charge for setting.\nSemi-mount only | You buy the setting with no centre stone."
+          }
+        },
+        "b06": {
+          "type": "heading",
+          "settings": {
+            "heading": "Each setting takes one shape and a range of weights"
+          }
+        },
+        "b07": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The page tells you what the setting is made for, for example a princess cut diamond of 1.6 to 2.6ct. The list shows only stones of that shape within that range, so every stone on it fits.</p>"
+          }
+        },
+        "b08": {
+          "type": "heading",
+          "settings": {
+            "heading": "Using the list"
+          }
+        },
+        "b09": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Choose Natural, Lab-grown or Both. <a href=\"/pages/natural-or-lab-grown-diamond\">Chapter 5 explains the difference.</a></li><li>Narrow the list by carat, budget, colour, clarity or certificate.</li><li>Sort by price, carat, colour or clarity.</li><li>Select a stone and the page shows the total for the ring with that stone.</li><li>Every stone is supplied with its certificate.</li></ul>"
+          }
+        },
+        "b10": {
+          "type": "heading",
+          "settings": {
+            "heading": "Reading the list"
+          }
+        },
+        "b11": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Four measures describe every diamond. They are listed here in the order they show on the hand.</p><p><strong>Cut</strong> is how well the facets are placed to return light. It is the measure that decides how bright the stone looks. Laboratories give a cut grade to round brilliants only: Excellent, Very Good, Good, Fair or Poor. On a round, choose Excellent or Very Good. Other shapes have no cut grade, so ask us about any stone you are considering.</p><p><strong>Carat</strong> is weight. One carat is a fifth of a gram. The table gives the width of a round brilliant at each weight.</p>"
+          }
+        },
+        "b12": {
+          "type": "table",
+          "settings": {
+            "headers": "Weight | Width of a round brilliant",
+            "rows": "0.25ct | About 4.1mm\n0.50ct | About 5.2mm\n0.70ct | About 5.8mm\n0.90ct | About 6.3mm\n1.00ct | About 6.5mm\n1.50ct | About 7.4mm\n2.00ct | About 8.1mm\n3.00ct | About 9.3mm"
+          }
+        },
+        "b13": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Prices step up at the round weights: 0.50ct, 1.00ct, 1.50ct and 2.00ct. A 0.90ct stone is about 0.2mm narrower than a 1.00ct stone.</p><p><strong>Colour</strong> is graded from D to Z. D is colourless and the tint grows towards Z.</p>"
+          }
+        },
+        "b14": {
+          "type": "table",
+          "settings": {
+            "headers": "Grades | What you see",
+            "rows": "D to F | Colourless\nG to H | Near colourless. Looks white in any metal.\nI to J | A faint warmth. It shows more in platinum and white gold than in yellow or rose gold.\nK and below | A tint you can see"
+          }
+        },
+        "b15": {
+          "type": "text",
+          "settings": {
+            "body": "<p><strong>Clarity</strong> records the marks inside the stone, called inclusions. Grades run from Flawless (FL) to I3.</p>"
+          }
+        },
+        "b16": {
+          "type": "table",
+          "settings": {
+            "headers": "Grades | What you see",
+            "rows": "FL to VVS2 | Nothing, even under a jeweller's lens\nVS1 and VS2 | Marks under a lens. Nothing with the eye alone.\nSI1 and SI2 | Sometimes a mark you can see without a lens. It depends on the stone, so ask us.\nI1 to I3 | Marks you can see"
+          }
+        },
+        "b17": {
+          "type": "text",
+          "settings": {
+            "body": "<p>A stone with no marks visible to the eye alone is called eye clean.</p>"
+          }
+        },
+        "b18": {
+          "type": "heading",
+          "settings": {
+            "heading": "The certificate"
+          }
+        },
+        "b19": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Every diamond over 0.15ct is GIA or IGI certified. If another laboratory is used, we tell you which. The certificate states the four measures above and identifies the stone for insurance. See <a href=\"/pages/diamond-certification\">How to read a diamond certificate</a>.</p>"
+          }
+        },
+        "b20": {
+          "type": "heading",
+          "settings": {
+            "heading": "The diamonds in the shoulders and halo"
+          }
+        },
+        "b21": {
+          "type": "text",
+          "settings": {
+            "body": "<p>If the ring has small diamonds in its shoulders or halo, the page has a second choice called Diamond Quality. It grades those small diamonds. It does not grade the centre stone.</p>"
+          }
+        },
+        "b22": {
+          "type": "table",
+          "settings": {
+            "headers": "Option | Colour | Clarity | Origin",
+            "rows": "D/E VVS | D to E | VVS | Natural\nF/G VS | F to G | VS | Natural\nG Si | G | SI | Natural\nH Si | H | SI | Natural\nLab-grown D VVS | D | VVS | Lab-grown"
+          }
+        },
+        "b23": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Some rings are made in one of these grades only. A ring with plain shoulders has no small diamonds, so it has no Diamond Quality choice.</p>"
+          }
+        },
+        "b24": {
+          "type": "heading",
+          "settings": {
+            "heading": "See stones in person, or ask us"
+          }
+        },
+        "b25": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We can source diamonds for you to choose between in person. If you would like help with the list, <a href=\"/pages/contact-us\">contact us</a> and we will help you choose.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b18",
+        "b19",
+        "b20",
+        "b21",
+        "b22",
+        "b23",
+        "b24",
+        "b25"
+      ],
+      "settings": {
+        "guide": "engagement",
+        "heading": "Choosing the centre diamond",
+        "description": "On most of our rings you choose the centre diamond yourself, from a list of certified stones that fit the setting. This chapter explains the ring page, then how to read the list.",
+        "chapter": 4
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

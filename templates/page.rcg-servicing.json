@@ -1,0 +1,118 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Free for life"
+          }
+        },
+        "b02": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>An inspection and a standard clean</li><li>Resizing, where the design allows</li><li>The repair of any manufacturing defect, under the lifetime warranty</li></ul>"
+          }
+        },
+        "b03": {
+          "type": "heading",
+          "settings": {
+            "heading": "Charged"
+          }
+        },
+        "b04": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>Polishing and refinishing</li><li>Replating white gold</li><li>Repairs to wear and accidental damage, such as rebuilding a claw or replacing a lost stone</li><li>Insured postage</li></ul>"
+          }
+        },
+        "b05": {
+          "type": "heading",
+          "settings": {
+            "heading": "The inspection"
+          }
+        },
+        "b06": {
+          "type": "text",
+          "settings": {
+            "body": "<p>We check that every stone is secure, look at the claws and the band for wear, and clean the ring. We tell you what we find and what any work would cost before we do it.</p>"
+          }
+        },
+        "b07": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to send a ring to us"
+          }
+        },
+        "b08": {
+          "type": "text",
+          "settings": {
+            "body": "<ol><li><a href=\"/pages/contact-us\">Contact us</a> first, and tell us what you would like done.</li><li>Send the ring by insured post. You pay for postage.</li><li>We return it tracked and insured.</li></ol>"
+          }
+        },
+        "b09": {
+          "type": "heading",
+          "settings": {
+            "heading": "The warranty"
+          }
+        },
+        "b10": {
+          "type": "text",
+          "settings": {
+            "body": "<p>The lifetime warranty covers manufacturing defects. It does not cover wear, accidental damage or loss, which is what insurance is for. <a href=\"/pages/storing-travelling-and-insuring-jewellery\">See insurance.</a></p>"
+          }
+        },
+        "b11": {
+          "type": "heading",
+          "settings": {
+            "heading": "Work by another jeweller"
+          }
+        },
+        "b12": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Free resizing does not cover a ring that another jeweller has altered. If your ring needs work, contact us first.</p>"
+          }
+        },
+        "b13": {
+          "type": "heading",
+          "settings": {
+            "heading": "Meet us"
+          }
+        },
+        "b14": {
+          "type": "text",
+          "settings": {
+            "body": "<p>You can bring a ring to an appointment in London. <a href=\"/pages/london-consultation\">Book a consultation.</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14"
+      ],
+      "settings": {
+        "guide": "care",
+        "heading": "Servicing and repairs",
+        "description": "What we do for a ring we made, what is free for life, and what is charged.",
+        "chapter": 8
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

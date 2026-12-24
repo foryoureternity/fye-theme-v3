@@ -1,0 +1,56 @@
+{
+  "sections": {
+    "chapter": {
+      "type": "fye-guide-chapter",
+      "blocks": {
+        "b01": {
+          "type": "table",
+          "settings": {
+            "headers": "Month | Stone | Hardness | In a ring worn every day",
+            "rows": "January | Garnet | 6.5 to 7.5 | With care\nFebruary | Amethyst | 7 | With care\nMarch | Aquamarine | 7.5 to 8 | With care\nApril | Diamond | 10 | Suited\nMay | Emerald | 7.5 to 8 | With care, in a protective setting\nJune | Pearl or moonstone | 2.5 to 6.5 | Not suited. Wear as a pendant or earrings.\nJuly | Ruby | 9 | Suited\nAugust | Peridot | 6.5 to 7 | With care\nSeptember | Sapphire | 9 | Suited\nOctober | Opal or tourmaline | 5.5 to 7.5 | Tourmaline with care. Opal for occasions.\nNovember | Topaz or citrine | 7 to 8 | With care\nDecember | Tanzanite, turquoise or blue topaz | 5 to 8 | Blue topaz with care. Tanzanite and turquoise for occasions."
+          }
+        },
+        "b02": {
+          "type": "heading",
+          "settings": {
+            "heading": "A harder stone in the same colour"
+          }
+        },
+        "b03": {
+          "type": "text",
+          "settings": {
+            "body": "<p>Sapphire comes in almost every colour at a hardness of 9. Where a birthstone is too soft for a ring worn every day, a sapphire of the same colour is the harder choice: pale blue for aquamarine, green for emerald or peridot, purple for amethyst, yellow for citrine.</p>"
+          }
+        },
+        "b04": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ways to wear a birthstone"
+          }
+        },
+        "b05": {
+          "type": "text",
+          "settings": {
+            "body": "<ul><li>As the centre stone of a ring. <a href=\"/pages/gemstone-hardness-and-wear\">See hardness and daily wear.</a></li><li>As one stone among diamonds in an eternity ring, for the birth of a child.</li><li>Set inside the band of a wedding ring, where it is protected.</li><li>In a pendant or earrings, where any stone can be worn.</li></ul><p>A birthstone ring is made to order. See <a href=\"/collections/gemstones\">our gemstones</a> and <a href=\"/pages/design-your-own-ring\">Design Your Own Ring</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05"
+      ],
+      "settings": {
+        "guide": "stones",
+        "heading": "Birthstones",
+        "description": "The birthstone for each month, its hardness, and whether it suits a ring worn every day.",
+        "chapter": 13
+      }
+    }
+  },
+  "order": [
+    "chapter"
+  ]
+}

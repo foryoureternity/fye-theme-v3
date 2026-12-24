@@ -175,7 +175,7 @@
             "title": "Diamond Education",
             "desc": "The whole diamond library, in reading order.",
             "cta": "Read more",
-            "link": "/pages/diamond-education"
+            "link": "/pages/diamond-and-gemstone-guide"
           }
         },
         "l2": {
@@ -185,7 +185,7 @@
             "title": "Gemstone Education",
             "desc": "Colour, durability, treatments and which stones suit daily wear.",
             "cta": "Read more",
-            "link": "/pages/gemstone-education"
+            "link": "/pages/choosing-a-coloured-gemstone"
           }
         },
         "l3": {
@@ -195,7 +195,7 @@
             "title": "The Four Cs",
             "desc": "Cut, colour, clarity and carat, ranked by what you will notice.",
             "cta": "Read more",
-            "link": "/pages/diamond-4cs"
+            "link": "/pages/diamond-four-cs"
           }
         },
         "l4": {
@@ -205,7 +205,7 @@
             "title": "Diamond Shapes",
             "desc": "Eleven cuts, and which suits which hand.",
             "cta": "Read more",
-            "link": "/pages/diamond-shapes"
+            "link": "/pages/diamond-shapes-guide"
           }
         }
       },

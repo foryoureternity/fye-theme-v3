@@ -499,7 +499,7 @@
         "eyebrow": "Before You Choose a Setting",
         "heading": "Check What the Stone Can Take",
         "body": "<p>Hardness is not toughness, and the two are constantly confused. Our coloured stone guide covers the Mohs scale, which stones survive daily wear, and which need protecting.</p>",
-        "link": "/pages/gemstone-education",
+        "link": "/pages/choosing-a-coloured-gemstone",
         "link_label": "Read about stone durability"
       }
     },
@@ -612,7 +612,7 @@
             "title": "Find the Right Metal",
             "desc": "Platinum, white, yellow and rose gold, and how each wears.",
             "cta": "Read more",
-            "link": "/pages/find-the-right-metal"
+            "link": "/pages/engagement-ring-metals"
           }
         },
         "r2": {
@@ -622,7 +622,7 @@
             "title": "The Four Cs",
             "desc": "Cut, colour, clarity and carat, and where to spend first.",
             "cta": "Read more",
-            "link": "/pages/diamond-4cs"
+            "link": "/pages/diamond-four-cs"
           }
         },
         "r3": {

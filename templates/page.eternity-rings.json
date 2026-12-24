@@ -210,7 +210,7 @@
           "type": "accor_item",
           "settings": {
             "title": "Full or half eternity: which should I choose?",
-            "content": "<p>Half, for most people. A half eternity ring has stones across the top and a plain back, so it can be resized, sits flat beside a wedding ring and keeps the stones away from knocks. A full eternity ring is set all the way round, sparkles from every angle and usually cannot be resized, so it suits a finger whose size is settled. Our <a href=\"/pages/eternity-ring-coverage\">coverage guide</a> compares them in full.</p>"
+            "content": "<p>Half, for most people. A half eternity ring has stones across the top and a plain back, so it can be resized, sits flat beside a wedding ring and keeps the stones away from knocks. A full eternity ring is set all the way round, sparkles from every angle and usually cannot be resized, so it suits a finger whose size is settled. Our <a href=\"/pages/half-or-full-eternity-ring\">coverage guide</a> compares them in full.</p>"
           }
         },
         "q2": {
@@ -224,7 +224,7 @@
           "type": "accor_item",
           "settings": {
             "title": "Which finger is an eternity ring worn on?",
-            "content": "<p>Most wear it on the left ring finger, stacked with the wedding ring nearest the hand, the engagement ring next and the eternity ring on top. Others wear it alone on the right hand. See <a href=\"/pages/eternity-ring-stacking\">wearing an eternity ring in a stack</a>. If it will sit against other rings, tell us which, so we size and shape it to fit beside them.</p>"
+            "content": "<p>Most wear it on the left ring finger, stacked with the wedding ring nearest the hand, the engagement ring next and the eternity ring on top. Others wear it alone on the right hand. See <a href=\"/pages/wearing-an-eternity-ring\">wearing an eternity ring in a stack</a>. If it will sit against other rings, tell us which, so we size and shape it to fit beside them.</p>"
           }
         },
         "q4": {
@@ -238,14 +238,14 @@
           "type": "accor_item",
           "settings": {
             "title": "Which setting is most secure for daily wear?",
-            "content": "<p>Rub-over, where a rim of metal surrounds each stone, is the most protective, with channel settings close behind. Claw settings show the most light and benefit from a regular check of the claws, which we do free of charge for life. Fine claw and grain settings hold small stones in a slim line and suit narrow rings. Our <a href=\"/pages/stone-settings\">settings guide</a> compares them all.</p>"
+            "content": "<p>Rub-over, where a rim of metal surrounds each stone, is the most protective, with channel settings close behind. Claw settings show the most light and benefit from a regular check of the claws, which we do free of charge for life. Fine claw and grain settings hold small stones in a slim line and suit narrow rings. Our <a href=\"/pages/eternity-ring-settings\">settings guide</a> compares them all.</p>"
           }
         },
         "q6": {
           "type": "accor_item",
           "settings": {
             "title": "What carat weight should an eternity ring be?",
-            "content": "<p>The carat figure is the total of every stone. A half eternity ring of 0.25ct to 0.50ct reads as a fine, wearable band; 1ct and above is a statement. Keep the stones smaller than the centre stone of an engagement ring it sits beside, so the two do not compete. Every listing shows total weight and stone size, and our <a href=\"/pages/stone-layout\">guide to stone layout</a> shows how the two relate.</p>"
+            "content": "<p>The carat figure is the total of every stone. A half eternity ring of 0.25ct to 0.50ct reads as a fine, wearable band; 1ct and above is a statement. Keep the stones smaller than the centre stone of an engagement ring it sits beside, so the two do not compete. Every listing shows total weight and stone size, and our <a href=\"/pages/eternity-ring-stones\">guide to stone layout</a> shows how the two relate.</p>"
           }
         },
         "q7": {
@@ -492,7 +492,7 @@
         "top_heading": "Shop by diamond shape",
         "heading_mb": "Shop by diamond shape",
         "head_btn_label": "Compare the shapes",
-        "mobile_view_all_link": "shopify://pages/diamond-shapes",
+        "mobile_view_all_link": "shopify://pages/diamond-shapes-guide",
         "col_dk": 8,
         "band": "ivory"
       }

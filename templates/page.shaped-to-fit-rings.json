@@ -33,14 +33,6 @@
         "use_specify_image": true
       }
     },
-    "nav_top": {
-      "type": "fye-chapter-nav",
-      "settings": {
-        "band": "ivory",
-        "show_prev_next": false,
-        "emit_breadcrumbs": true
-      }
-    },
     "intro": {
       "type": "fye-rich-text",
       "settings": {
@@ -234,7 +226,7 @@
         "eyebrow": "The Better Outcome",
         "heading": "Design the Pair Together From the Start",
         "body": "<p>Shaping a band to an existing ring is always more work than designing the two together. If you have not yet commissioned the engagement ring and you know a matching band matters, say so now. Designed as a pair from the start, the two sit together better than any later shaping can achieve.</p>",
-        "link": "/pages/wedding-band-pairing",
+        "link": "/pages/wedding-ring-beside-engagement-ring",
         "link_label": "Read about pairing"
       }
     },
@@ -295,14 +287,6 @@
         "heading": "Shaped Band Questions"
       }
     },
-    "nav_bottom": {
-      "type": "fye-chapter-nav",
-      "settings": {
-        "band": "ivory",
-        "show_prev_next": true,
-        "emit_breadcrumbs": false
-      }
-    },
     "guide": {
       "type": "fye-guide-download",
       "blocks": {
@@ -339,7 +323,7 @@
             "title": "Pairing With the Engagement Ring",
             "desc": "Straight, shaped or fitted, and how to tell which you need.",
             "cta": "Read more",
-            "link": "/pages/wedding-band-pairing"
+            "link": "/pages/wedding-ring-beside-engagement-ring"
           }
         },
         "r2": {
@@ -359,7 +343,7 @@
             "title": "Profiles, Width and Feel",
             "desc": "The cross-sections a shaped band can be made in.",
             "cta": "Read more",
-            "link": "/pages/ring-profiles-and-widths"
+            "link": "/pages/wedding-ring-profiles"
           }
         },
         "r4": {
@@ -389,7 +373,6 @@
   },
   "order": [
     "heading",
-    "nav_top",
     "intro",
     "when",
     "levels",
@@ -397,84 +380,7 @@
     "tradeoffs",
     "xref",
     "faq",
-    "nav_bottom",
     "guide",
     "related"
   ]
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

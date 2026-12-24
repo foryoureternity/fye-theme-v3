@@ -4517,3 +4517,16 @@ Ship: `./tools/fye ship "Guide chapter templates for five guides"`.
   templates (page.<hub handle>.json) are kept so a hub can be switched back.
 - After this ships, the six `-preview` pages are unpublished and redirected to the hubs.
 Ship: `./tools/fye ship "Guides live: start pages at their real addresses"`.
+
+## 24/12/2026: Old guide chapters archived; theme links point at the new chapters (Ed: "archive the old ones")
+- Store, done by Claude with Ed's yes: 45 old chapter pages unpublished, each with a 301 to the new chapter that covers
+  it; the six `-preview` start pages unpublished and redirected to the hubs; seven links in four menus (footer-diamonds,
+  mega-edu, mega-jewellery, mega-learn) pointed at the new pages. The list is in the project doc
+  claude/guides-archive-plan.md.
+- Theme: 69 links in 17 files changed from the old chapter addresses to the new ones (ring landing pages, Guides &
+  Advice, Ring Settings, Consultations, About, Hallmarking, fye-pdx-ring, fye-buybox-centre, llms.txt).
+- Kept as pages in their own right: find-your-ring-size, shaped-to-fit-rings, create-your-own-ring, ethical-sourcing.
+  Their two fye-chapter-nav sections are removed, since the guides they belonged to no longer run through them.
+- The 45 old chapter templates, the six old hub templates and fye-chapter-nav are left in the theme, unused, so any
+  page can be republished as it was.
+Ship: `./tools/fye push "Guides: point links at the new chapters"`.

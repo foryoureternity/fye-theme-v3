@@ -44,14 +44,6 @@
         "use_specify_image": true
       }
     },
-    "nav_top": {
-      "type": "fye-chapter-nav",
-      "settings": {
-        "band": "ivory",
-        "show_prev_next": false,
-        "emit_breadcrumbs": true
-      }
-    },
     "intro": {
       "type": "fye-rich-text",
       "settings": {
@@ -341,14 +333,6 @@
         "heading": "Process Questions We Are Asked Most"
       }
     },
-    "nav_bottom": {
-      "type": "fye-chapter-nav",
-      "settings": {
-        "band": "ivory",
-        "show_prev_next": true,
-        "emit_breadcrumbs": false
-      }
-    },
     "guide": {
       "type": "fye-guide-download",
       "blocks": {
@@ -385,7 +369,7 @@
             "title": "Heirlooms and Reused Stones",
             "desc": "Resetting a family stone into something new.",
             "cta": "Read more",
-            "link": "/pages/heirloom-stones"
+            "link": "/pages/design-your-own-ring"
           }
         },
         "r2": {
@@ -395,7 +379,7 @@
             "title": "Engraving and Personalisation",
             "desc": "The details that make a ring specifically theirs.",
             "cta": "Read more",
-            "link": "/pages/ring-engraving"
+            "link": "/pages/wedding-ring-finishes-and-engraving"
           }
         },
         "r3": {
@@ -435,7 +419,7 @@
   },
   "order": [
     "heading",
-    "nav_top", "fye_answer",
+    "fye_answer",
     "intro",
     "steps",
     "timing",
@@ -443,159 +427,7 @@
     "included",
     "edits",
     "faq",
-    "nav_bottom",
     "guide",
     "related"
   ]
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

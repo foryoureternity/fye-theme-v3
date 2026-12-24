@@ -250,7 +250,7 @@
         "top_heading": "Shop by diamond shape",
         "heading_mb": "Shop by diamond shape",
         "head_btn_label": "Compare all ten shapes",
-        "mobile_view_all_link": "shopify://pages/diamond-shapes",
+        "mobile_view_all_link": "shopify://pages/diamond-shapes-guide",
         "col_dk": 10,
         "band": "ivory"
       }
@@ -446,7 +446,7 @@
           "type": "accor_item",
           "settings": {
             "title": "How much should I spend on an engagement ring?",
-            "content": "<p>As much as you are comfortable with, and no more. The three months' salary rule was an advertising slogan, not advice. The setting, the stone's size and whether it is natural or lab-grown decide most of the price; our <a href=\"/pages/engagement-ring-budget\">budget guide</a> shows how to divide it. We will always tell you where money makes a visible difference and where it does not.</p>"
+            "content": "<p>As much as you are comfortable with, and no more. The three months' salary rule was an advertising slogan, not advice. The setting, the stone's size and whether it is natural or lab-grown decide most of the price; our <a href=\"/pages/engagement-ring-guide\">budget guide</a> shows how to divide it. We will always tell you where money makes a visible difference and where it does not.</p>"
           }
         },
         "q2": {
@@ -460,14 +460,14 @@
           "type": "accor_item",
           "settings": {
             "title": "Lab-grown or natural diamond?",
-            "content": "<p>Both are diamond. One formed in the earth, the other was grown in a laboratory. They look the same, and both come with GIA or IGI certificates. Lab-grown costs less per carat, so the same spend buys a larger or higher-grade stone. Natural diamonds are rarer. Neither is right for everyone; we show both side by side, and our <a href=\"/pages/lab-grown-diamonds\">comparison</a> goes through the differences.</p>"
+            "content": "<p>Both are diamond. One formed in the earth, the other was grown in a laboratory. They look the same, and both come with GIA or IGI certificates. Lab-grown costs less per carat, so the same spend buys a larger or higher-grade stone. Natural diamonds are rarer. Neither is right for everyone; we show both side by side, and our <a href=\"/pages/natural-and-lab-grown-diamonds\">comparison</a> goes through the differences.</p>"
           }
         },
         "q4": {
           "type": "accor_item",
           "settings": {
             "title": "Which diamond shape looks biggest?",
-            "content": "<p>Elongated shapes, oval, pear and marquise, look larger than a round of the same carat because more of the weight sits in the visible face. Round brilliants show the most sparkle; emerald and Asscher cuts show clarity and need a cleaner stone. Our <a href=\"/pages/diamond-shapes\">diamond shapes page</a> compares them all.</p>"
+            "content": "<p>Elongated shapes, oval, pear and marquise, look larger than a round of the same carat because more of the weight sits in the visible face. Round brilliants show the most sparkle; emerald and Asscher cuts show clarity and need a cleaner stone. Our <a href=\"/pages/diamond-shapes-guide\">diamond shapes page</a> compares them all.</p>"
           }
         },
         "q5": {
@@ -577,7 +577,7 @@
         "band": "ivory",
         "narrow": true,
         "heading": "What are you choosing between?",
-        "body": "<p>Every engagement ring on this page is made to order in our London workshop in platinum or gold, in styles from solitaire and halo to trilogy and toi et moi, with ten diamond shapes or a coloured gemstone at the centre. Centre diamonds are natural or lab-grown, each GIA or IGI certified, and every price is fixed before we make. Rings take 3 to 4 weeks; bespoke designs 2 to 5 weeks.</p><p>Read the <a href=\"/pages/engagement-ring-guide\">Engagement Ring Guide</a>, <a href=\"/pages/diamond-4cs\">the 4Cs explained</a> and our <a href=\"/pages/engagement-ring-budget\">note on budget</a>, look through our <a href=\"/pages/jewellery-gallery\">past pieces</a>, or <a href=\"/pages/london-consultation\">book a free consultation</a>.</p>",
+        "body": "<p>Every engagement ring on this page is made to order in our London workshop in platinum or gold, in styles from solitaire and halo to trilogy and toi et moi, with ten diamond shapes or a coloured gemstone at the centre. Centre diamonds are natural or lab-grown, each GIA or IGI certified, and every price is fixed before we make. Rings take 3 to 4 weeks; bespoke designs 2 to 5 weeks.</p><p>Read the <a href=\"/pages/engagement-ring-guide\">Engagement Ring Guide</a>, <a href=\"/pages/diamond-four-cs\">the 4Cs explained</a> and our <a href=\"/pages/engagement-ring-guide\">note on budget</a>, look through our <a href=\"/pages/jewellery-gallery\">past pieces</a>, or <a href=\"/pages/london-consultation\">book a free consultation</a>.</p>",
         "variant": "default",
         "eyebrow": "Start here"
       }
@@ -678,7 +678,7 @@
         "col1_width": 0,
         "narrow": true,
         "band": "ivory",
-        "note": "The full comparison is on our <a href=\"/pages/lab-grown-diamonds\">natural and lab-grown diamonds page</a>."
+        "note": "The full comparison is on our <a href=\"/pages/natural-and-lab-grown-diamonds\">natural and lab-grown diamonds page</a>."
       }
     },
     "pricenote_eng": {

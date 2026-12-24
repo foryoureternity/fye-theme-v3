@@ -44,14 +44,6 @@
         "use_specify_image": true
       }
     },
-    "nav_top": {
-      "type": "fye-chapter-nav",
-      "settings": {
-        "band": "ivory",
-        "show_prev_next": false,
-        "emit_breadcrumbs": true
-      }
-    },
     "intro": {
       "type": "fye-rich-text",
       "settings": {
@@ -95,7 +87,7 @@
           "settings": {
             "number": "04",
             "heading": "Recycled and reclaimed metals",
-            "body": "<p>Sourcing is not only about the stone. Precious metals can be recycled and reclaimed rather than newly mined, and we use recycled and responsibly sourced precious metals as our standard approach.</p><p>Reusing gold or platinum from an existing piece is one of the most sustainable choices available, and it is often the most meaningful one too. See our <a href=\"/pages/heirloom-stones\">heirloom and reused stones</a> guide.</p>"
+            "body": "<p>Sourcing is not only about the stone. Precious metals can be recycled and reclaimed rather than newly mined, and we use recycled and responsibly sourced precious metals as our standard approach.</p><p>Reusing gold or platinum from an existing piece is one of the most sustainable choices available, and it is often the most meaningful one too. See our <a href=\"/pages/design-your-own-ring\">heirloom and reused stones</a> guide.</p>"
           }
         }
       },
@@ -250,14 +242,6 @@
         "emit_schema": true
       }
     },
-    "nav_bottom": {
-      "type": "fye-chapter-nav",
-      "settings": {
-        "band": "ivory",
-        "show_prev_next": true,
-        "emit_breadcrumbs": false
-      }
-    },
     "guide": {
       "type": "fye-guide-download",
       "blocks": {
@@ -294,7 +278,7 @@
             "title": "Certificates and Reports",
             "desc": "What a grading report confirms, and what it cannot.",
             "cta": "Read more",
-            "link": "/pages/diamond-certification"
+            "link": "/pages/diamond-certificates"
           }
         },
         "r2": {
@@ -304,7 +288,7 @@
             "title": "Natural vs Lab-Grown",
             "desc": "The origin question, set out honestly.",
             "cta": "Read more",
-            "link": "/pages/lab-grown-diamonds"
+            "link": "/pages/natural-and-lab-grown-diamonds"
           }
         },
         "r3": {
@@ -324,7 +308,7 @@
             "title": "Diamond Education",
             "desc": "All eight diamond guides in one place.",
             "cta": "Back to the hub",
-            "link": "/pages/diamond-education"
+            "link": "/pages/diamond-and-gemstone-guide"
           }
         }
       },
@@ -344,165 +328,13 @@
   },
   "order": [
     "heading",
-    "nav_top", "fye_answer",
+    "fye_answer",
     "intro",
     "pillars",
     "promise",
     "ask",
     "faq",
-    "nav_bottom",
     "guide",
     "related"
   ]
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

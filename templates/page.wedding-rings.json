@@ -215,7 +215,7 @@
           "type": "accor_item",
           "settings": {
             "title": "Which wedding ring profile is the most comfortable?",
-            "content": "<p>Court, rounded on the inside and the outside, is the most popular for that reason: it slides over the knuckle and does not catch. D-shape is flat inside and domed outside, slimmer on the finger. Flat and flat court are more modern and suit wider rings. Our <a href=\"/pages/ring-profiles-and-widths\">guide to profiles, width and feel</a> shows all nine in cross-section.</p>"
+            "content": "<p>Court, rounded on the inside and the outside, is the most popular for that reason: it slides over the knuckle and does not catch. D-shape is flat inside and domed outside, slimmer on the finger. Flat and flat court are more modern and suit wider rings. Our <a href=\"/pages/wedding-ring-profiles\">guide to profiles, width and feel</a> shows all nine in cross-section.</p>"
           }
         },
         "q2": {
@@ -250,14 +250,14 @@
           "type": "accor_item",
           "settings": {
             "title": "Do our wedding rings need to match?",
-            "content": "<p>No. Many couples choose the same profile and metal in different widths; others choose two different rings. Our page on <a href=\"/pages/matched-or-independent\">matched or independent rings</a> compares the options. If you want them to match, we make the pair together so the finish and colour are identical, and we can engrave both.</p>"
+            "content": "<p>No. Many couples choose the same profile and metal in different widths; others choose two different rings. Our page on <a href=\"/pages/first-wedding-ring\">matched or independent rings</a> compares the options. If you want them to match, we make the pair together so the finish and colour are identical, and we can engrave both.</p>"
           }
         },
         "q7": {
           "type": "accor_item",
           "settings": {
             "title": "Can you engrave our wedding rings?",
-            "content": "<p>Yes: initials, a date, a short phrase or a signature on the inside of the band. We send a proof before anything is engraved, and hand engraving adds about a week. See our <a href=\"/pages/ring-engraving\">ring engraving page</a> for the options.</p>"
+            "content": "<p>Yes: initials, a date, a short phrase or a signature on the inside of the band. We send a proof before anything is engraved, and hand engraving adds about a week. See our <a href=\"/pages/wedding-ring-finishes-and-engraving\">ring engraving page</a> for the options.</p>"
           }
         },
         "q8": {
@@ -519,7 +519,7 @@
         "col1_width": 0,
         "narrow": true,
         "band": "ivory",
-        "note": "The full comparison is in our guide to <a href=\"/pages/find-the-right-metal\">finding the right metal</a>."
+        "note": "The full comparison is in our guide to <a href=\"/pages/engagement-ring-metals\">finding the right metal</a>."
       }
     }
   },
